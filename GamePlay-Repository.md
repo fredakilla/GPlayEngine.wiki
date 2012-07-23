@@ -14,15 +14,16 @@ Here are the steps to create your development environment from our 'next' branch
 1. Create your own developer fork.
 Use the **Fork** button on the github website.
 
-2. Checkout the 'next' branch.
-**git checkout next**
+2. Checkout the 'next' branch:
+`git checkout next`
 
-3. Add 'upstream' remote to
-**git remote add upstream https://github.com/blackberry/GamePlay.git**
+3. Add 'upstream' remote:
+`git remote add upstream https://github.com/blackberry/GamePlay.git`
 
-To pull adhoc changes from the main blackberry/Gameplay 'next' branch.
-**git pull upstream next**
+## Pull from blackberry/GamePlay 'next'
+To pull adhoc changes from the main blackberry/Gameplay 'next' branch:
+`git pull upstream next`
 
-## Submitting your changes
+## Submit your changes
 Use the [Pull Request](https://github.com/blackberry/GamePlay/pull/new/next) page from the website. All submitted changes should be from your fork'ed next branch to the blackberry/GamePlay 'next' branch. 
  
