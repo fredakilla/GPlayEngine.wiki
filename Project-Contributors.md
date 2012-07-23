@@ -1,6 +1,6 @@
 The [gameplay3d.org](http://www.gameplay3d.org) project would like to build a strong 3D indie community working together supporting cross-platform gaming.
 
-## Develoeprs Welcome! 
+## Developers Welcome! 
 If you are interested in contributing to the project, send me an email and fill our the standard agreement form below. 
 You can send the email to me (Sean Paul Taylor/seanpaultaylor) at setaylor@rim.com. I will find some issues/features that we have which you are interested in to work on in one of the 'next' milestones.
 
