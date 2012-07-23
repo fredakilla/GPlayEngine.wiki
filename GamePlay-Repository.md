@@ -12,7 +12,7 @@ To develop on a [issue/feature](https://github.com/blackberry/GamePlay/issues?mi
 Here are the steps to create your development environment from our 'next' branch for developement on the next release milestone:
 
 1. Create your own developer fork.
-Use the **Fork **button on the github website.
+Use the **Fork** button on the github website.
 
 2. Checkout the 'next' branch.
 **git checkout next**
@@ -24,5 +24,5 @@ To pull adhoc changes from the main blackberry/Gameplay 'next' branch.
 **git pull upstream next**
 
 ## Submitting your changes
-Use the "Pull Request" page from the website. All submitted changes should be from your fork'ed next branch to the blackberry/GamePlay 'next' branch. 
+Use the [Pull Request](https://github.com/blackberry/GamePlay/pull/new/next) page from the website. All submitted changes should be from your fork'ed next branch to the blackberry/GamePlay 'next' branch. 
  
