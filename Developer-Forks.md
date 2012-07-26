@@ -31,8 +31,8 @@ If a major issue is found after the release is published to master. All changes 
 
 If you've made a commit into your 'next' already, but believe it is a change that should be patched into the 'master' you should cherry pick that commit into the 'master' branch on your own developer fork. Here you should perform testing on the change before making a pull request into 'master'. To perform a cherry pick, you can do the following:
 
-``git checkout master
-``git cherry-pick [commit identifier]
+`git checkout master`
+`git cherry-pick [commit identifier]`
 
 Note: Before running the cherry-pick command you should ensure that there are no modifications to the HEAD commit on your master branch.
 
