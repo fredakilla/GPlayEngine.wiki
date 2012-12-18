@@ -1,14 +1,15 @@
 # Branches
-The project repository has 2 developer branches 'master' and 'next' branches. There is also a 'gh_pages' which is only used for doxygen api-docs.
+The project repository has 2 developer branches, 'master' and 'next'. The 'gh_pages' branch is only used for doxygen api-docs.
 
 ## 'master' branch
-This contains the latest stable release of the software that has been released.
+This branch contains the latest stable release of the software that has been released.
+
 ## 'next' branch
-This contains the next version of the branch we are working towards. This is the branch you will work of of.
+This branch contains the next version we are working towards. This is the branch you will work off of.
 
 # Developer Fork setup
-To develop on a [issue/feature](https://github.com/blackberry/GamePlay/issues?milestone=&page=1&state=open) in a given [milestone](https://github.com/blackberry/GamePlay/issues/milestones) you must first setup your local fork.
-Here are the steps to create your development environment from our 'next' branch for developement on the next release milestone:
+To develop on an [issue or feature](https://github.com/blackberry/GamePlay/issues?milestone=&page=1&state=open) in a given [milestone](https://github.com/blackberry/GamePlay/issues/milestones) you must first setup your local fork.
+Here are the steps to create your development environment from our 'next' branch for development on the next release milestone:
 
 1. Create your own developer fork.
 Use the **Fork** button on the github website.
@@ -19,15 +20,15 @@ Use the **Fork** button on the github website.
 3. Add 'upstream' remote:
 `git remote add upstream https://github.com/blackberry/GamePlay.git`
 
-# Pull'ing from 'upstream'
+# Pulling from 'upstream'
 To pull adhoc changes from the main blackberry/Gameplay 'next' branch into your developer fork:
 `git pull upstream next`
 
 # Submitting changes (Pull Requests)
-All submitted changes should be from your fork'ed next branch. Use the **Pull Request** page from the website to make a request to take you request changes into the blackberry/GamePlay 'next' branch. 
+All submitted changes should be from your forked next branch. Use the **Pull Request** page from the website to make a request to pull your requested changes into the blackberry/GamePlay 'next' branch. 
 
 # Patching
-If a major issue is found after the release is published to master. All changes need to be completed in developer forks on the 'master' branch. Once accepted and integrated as a patch. The change will also be pull by the integrator the 'next' branch and merged if required in next.
+If a major issue is found after the release is published to master. All changes need to be completed in developer forks on the 'master' branch. Once accepted and integrated as a patch, the change will be pulled by the integrator into the 'next' branch and merged if required in next.
 
 If you've made a commit into your 'next' already, but believe it is a change that should be patched into the 'master' you should cherry pick that commit into the 'master' branch on your own developer fork. Here you should perform testing on the change before making a pull request into 'master'. To perform a cherry pick, you can do the following:
 
