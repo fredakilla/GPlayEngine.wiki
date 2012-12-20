@@ -3,7 +3,7 @@ Website: [gameplay3d.org](http://gameplay3d.org)
 ## Documentation
 * [Developer Guides](http://gameplay3d.org/docs.php)
 * [API Reference](http://gameplay3d.org/api.php)
-* [File Format Reference](http://blackberry.github.com/GamePlay/docs/file-formats.pdf) (PDF)
+* [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.pdf) (PDF)
 
 ## Setup Guides
 * [BlackBerry Native SDK](BlackBerry-Setup) (BlackBerry 10 and PlayBook)
