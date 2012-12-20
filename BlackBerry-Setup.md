@@ -1,4 +1,3 @@
-
 This page explains how to setup the BlackBerry Native SDK in order to compile gameplay for BlackBerry 10 and/or BlackBerry PlayBook.
 
 Read the official [BlackBerry Native SDK Getting Started Guide](http://developer.blackberry.com/native/documentation/bb10/getting_started.html) if you get stuck.
@@ -49,7 +48,7 @@ To compile for the simulator, set the Build Configuration to "Simulator" for eac
 ## Enable Development Mode
 
 ### For a device
-On your device: `Settings > Security > Development Mode> Use Development Mode`
+On your device: `Settings > Security > Development Mode > Use Development Mode`
 
 ### For the simulator
 The simulator should be in development mode by default.
