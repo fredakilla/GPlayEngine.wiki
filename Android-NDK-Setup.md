@@ -1,0 +1,49 @@
+This page explains how to compile gameplay for Android devices on Windows 7.
+
+## Install Tools
+
+### Install the Android SDK
+1. [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
+1. Make sure `<android-sdk-path>/tools` and `<android-sdk-path>/platform-tools` are added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
+
+### Install the Android NDK
+1. [Download and install the Android NDK](http://developer.android.com/tools/sdk/ndk/index.html).
+1. [Follow these instructions](http://developer.android.com/tools/sdk/ndk/overview.html).
+1. Make sure `<android-ndk-path>` is added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
+
+### Install Apache Ant
+1. [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
+1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
+
+### Install Cygwin
+1. [Download and install Cygwin](http://cygwin.com/install.html)
+1. Select and add the package `make: The GNU version of the 'make' utility` during installation.
+1. Rename **awk.exe** to something else (awk_.exe for example) in `<android-ndk-path>/prebuilt/windows/bin`. This is to prevent the Android build system from being confused by the cygwin's awk.
+
+## Building the gameplay library
+
+1. Open the Cygwin terminal.
+1. Change directory to 
+`<gameplay-root>/gameplay/android`
+1. Run the following command to generate the needed files to build the project: 
+`android.bat update project -t 1 -p . -s`
+1. Build the gameplay library:
+`ndk-build`
+
+## Building a sample game
+1. Open the Cygwin terminal.
+1. Change directory to
+`<gameplay-root/gameplay-samples/sampleXX-XXXXX>/android`
+1. Run this command to generate the needed files to build the project: 
+`android.bat update project -t 1 -p . -s`
+1. Build the gameplay sample: 
+`ndk-build`
+
+## Troubleshooting
+
+### Android NDK permissions errors
+If you see an error like `./obj/local/armeabi/libpng.a: No such file: Permission denied`, make sure that the `*.a` files have read permission by running:
+`chmod +r obj/local/armeabi/*.a`
+
+### Device not detected
+If `ant debug install` does not work, ensure your device is being detected properly by running `adb devices`. If no devices are reported, try downloading the correct USB drivers from you phone manufacturer's website. ([OEM Drivers](http://developer.android.com/tools/extras/oem-usb.html#Drivers))
