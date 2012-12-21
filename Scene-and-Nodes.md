@@ -43,13 +43,13 @@ There are a variety of components you can attach to the `gameplay::Node` class:
 </table>
 
 A typical flow will have you loading/building a large scene representing all the components needed in the game level. This is done once during `Game::initialize()`. For every call to the `Game::update()` method, the code will update changes to the nodes and attached components based on events such as user input . Then the application will traverse the scene and render the parts in the scene that are visible from scene's active camera.
-Exporting a 3-D scene from Autodesk Maya/Max
+
+## Exporting a 3-D scene from Autodesk Maya/Max
 
 If you want to export 3-D scenes, use the native FBX Export (for FBX) or DAE_FBX Export (for COLLADA).
 
- 
+![Seymour model in Maya](img/maya_seymour.jpg)
 
- 
 ## Exporting a 3-D scene from Blender
 
 Blender supports exporting to the COLLADA and FBX file formats.
