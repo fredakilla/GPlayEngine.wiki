@@ -12,6 +12,24 @@ Website: [gameplay3d.org](http://gameplay3d.org)
 * [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 * [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
 
+## Development Guide
+ - Overview
+ - Compiling framework
+ - Assets and authoring
+ - [Game Class](https://github.com/blackberry/GamePlay/wiki/Game-Class)
+ - [Input and sensors](https://github.com/blackberry/GamePlay/wiki/Input-and-Sensors)
+ - [Sprites and fonts](https://github.com/blackberry/GamePlay/wiki/Sprites-and-Fonts)
+ - [Scene and Nodes](https://github.com/blackberry/GamePlay/wiki/Scene-and-Nodes)
+ - Model and mesh
+ - Lights
+ - Materials and Shaders
+ - Particle emitters
+ - Physics
+ - [Animation](https://github.com/blackberry/GamePlay/wiki/Animation)
+ - [Audio](https://github.com/blackberry/GamePlay/wiki/Audio)
+ - User Interface
+ - [Scripting](https://github.com/blackberry/GamePlay/wiki/Scripting)
+
 ## Contributing
 * [Contributor Agreement](https://github.com/blackberry/GamePlay/wiki/Contributing)
 * [Developer Forks](https://github.com/blackberry/GamePlay/wiki/Developer Forks)
