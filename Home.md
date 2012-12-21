@@ -7,9 +7,9 @@ Website: [gameplay3d.org](http://gameplay3d.org)
 
 ## Setup
 * [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
-* [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows 7)
-* [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (iPad and iPhone)
-* [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android tablets and devices)
+* [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
+* [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOSX, iOS)
+* [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 * [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
 
 ## Contributing
