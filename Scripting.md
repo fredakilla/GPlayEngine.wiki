@@ -2,9 +2,9 @@ The gameplay framework has a full set of Lua script bindings allowing users to w
 
 ## Writing Lua scripts
 
-To write Lua scripts, you can use any text editor or IDE. If Visual Studio is your editor of choice, it is recommended that you install the Lua Language Support extension, which adds syntax highlighting to the editor (available here: http://vslua.codeplex.com/).
+To write Lua scripts, you can use any text editor or IDE. If Visual Studio is your editor of choice, it is recommended that you install the [Lua Language Support extension](http://vslua.codeplex.com/), which adds syntax highlighting to the editor.
 
-To generate your own bindings, you will need to download and install Doxygen (available here: http://www.doxygen.org).
+To generate your own bindings, you will need to download and install [Doxygen](http://www.doxygen.org).
 
 ## Lua Basics
 
@@ -45,7 +45,6 @@ protected:
     void finalize() {};
     void update(float elapsedTime) {};
     void render(float elapsedTime) {};
- 
 };
 ```
 
@@ -68,3 +67,101 @@ addScriptEvent("notify", "i");
 ```
 
 The supported format identifiers for passed parameters are as follows:
+
+<table cellspacing=0 cellpadding=0>
+ <tr>
+  <th align=left>Format</th>
+  <th align=left>Parameter Type (result)</th>
+ </tr>
+ <tr>
+  <td>c, h, i, l</td>
+  <td>Signed Integer (int)</td>
+ </tr>
+ <tr>
+  <td>u</td>
+  <td>Unsigned Integer (unsigned int)</td>
+ </tr>
+ <tr>
+  <td>b</td>
+  <td>Boolean (bool) </td>
+ </tr>
+ <tr>
+  <td>f, d</td>
+  <td>Floating Point (double)</td>
+ </tr>
+ <tr>
+  <td>s</td>
+  <td>String (char*)</td>
+ </tr>
+ <tr>
+  <td>p</td>
+  <td>Pointer (void*)</td>
+ </tr>
+ <tr>
+  <td>[x]</td>
+  <td>Enum Value [x]</td>
+ </tr>
+ <tr>
+  <td>&lt;x&gt;</td>
+  <td>Object References/Pointers &lt;x&gt;</td>
+ </tr>
+</table>
+
+This step is usually done either in the constructor of the class or in a class initialization function. Next, the class will want to fire the event so that the script callback functions are actually called. This code is placed wherever it makes sense (depending on what the actual event is) and looks like so:
+
+```c++
+fireScriptEvent<void>("notify", 14);
+```
+
+The template argument corresponds to the return type of the callback function, the first parameter is the name of the event to fire, and the remaining arguments are the parameters to the actual callback function: in this case, the integer that is passed to the notify callback. To see a full example of a class that derives from `gameplay::ScriptTarget` within gameplay, take a look at the `gameplay::Control` class.
+
+## Tips using Lua with gameplay
+
+<ul>
+<li>To do integer like comparisons or casts on a number variable x in Lua, use math.floor(x).</li>
+<li>Make sure all your member function calls use ':' instead of '.'</li>
+<li>Remember to access all gameplay variables, including static and global variables with '()' on the end of the name.</li>
+<li>Primitive data type arrays and object arrays are both inefficient when created in Lua and passed to C++, so try to minimize this.</li>
+<li>There is no reasonable way to unload a Lua script; thus, the recommended usage pattern is to put each script's variables and functions inside a table (see Lua technical note 7 at <a href="http://www.lua.org/notes/ltn007.html">http://www.lua.org/notes/ltn007.html</a>). i.e.
+
+```lua
+-- If you want to load the module at most once, add a line like this.
+if Module then return end
+-- Declare the module Module.
+Module = {}
+
+-- Declare a variable within the module.
+Module.a = 47
+
+-- Declare a function within the module.
+function Module.myFunc()
+    return Module.a + 17
+end
+
+-- Cleanup function; call when done with this module.
+function cleanupModule()
+    Module = nil
+end
+```
+
+Note: you can't pass an enumeration value to a function that doesn't explicitly take an enumeration type (i.e. Control::setTextColor, which takes an unsigned char). In these cases, you need to look up the enumeration values and pass them directly.</li>
+<li>On any function that returns a pointer that is owned by the user calling that function (i.e. a create() function), add @script{create} as the last line of its Doxygen comments.</li>
+<li>On any function, variable, class, struct, enum, etc. that should not be accessible from Lua (except for things that are static to a .cpp file, which are already ignored), add @script{ignore} to its Doxygen comments.</li>
+<li>On any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.</li>
+</ul>
+
+## Generating user defined script bindings
+
+The following instructions detail how to generate Lua script bindings for your own project. Note: this requires doxygen to be installed.
+
+1. Copy the gameplay-luagen.doxyfile file to your project's root directory (and rename it). Then, either manually using a text editor or using the Doxywizard tool, go to the INPUT section and ensure both that the path to gameplay's 'src' folder is valid (relative to where the doxyfile is) and that your own source folder is added.
+2. Run doxygen using the above doxyfile from your project's root directory. For example, run `doxygen my-project.doxyfile` from the command line or run Doxygen using the Doxywizard application.
+3. Create a 'lua' folder inside your source folder.
+4. Run gameplay-luagen using the following command (make sure you have a trailing '/' for the output directory (second) parameter):
+```
+path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml path-to-your-source/lua/ <your-project-name-here>
+```
+Note: the parameter <your-project-name-here> is used as the namespace that the bindings are generated within. This can be anything you want except for "gameplay".
+5. Ensure that your project has "path-to-gameplay/gameplay/src/lua" in its include path.
+6. Add the generated Lua script bindings (.h/.cpp) files from path-to-your-source/lua to your project.
+7. Compile and run - now you can use your own classes from Lua scripts.
