@@ -5,7 +5,7 @@ Website: [gameplay3d.org](http://gameplay3d.org)
 * [API Reference](http://gameplay3d.org/api.php)
 * [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.pdf) (PDF)
 
-## Setup Guides
+## Setup
 * [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
 * [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows 7)
 * [Apple Xcode 4.3.2](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (iPad and iPhone)
