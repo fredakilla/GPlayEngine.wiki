@@ -57,17 +57,15 @@ Blender supports exporting to the COLLADA and FBX file formats.
 - `File > Export > Autodesk FBX (.fbx)`
 - `File > Export > COLLADA (.dae)`
 
- 
-
 If you run into problems when using COLLADA files from Blender, try re-importing the COLLADA file back into Blender or Maya software to see if there is a problem with the exported model.
 
 ## Binary encoding a scene
 
-Run gameplay-encoder with no arguments to see the usage information and supported arguments. 
+Run gameplay-encoder with no arguments to see the usage information and supported arguments.
+
 ```
 Usage: gameplay-encoder [options] <filepath>
 ```
- 
 
 **Example**
 
@@ -79,7 +77,7 @@ gameplay-encoder duck.dae
 
 ## Encoding an FBX file
 
-To convert an FBX file to a gameplay binary file, you must install the FBX SDK and set the preprocessor directive USE_FBX. See the instructions in the gameplay-encoder README on GitHub.
+To convert an FBX file to a gameplay binary file, you must install the FBX SDK and set the preprocessor directive USE_FBX. See the instructions in the [gameplay-encoder README on GitHub](https://github.com/blackberry/GamePlay/tree/master/gameplay-encoder).
 
 ## Loading a scene
 
