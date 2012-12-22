@@ -19,7 +19,7 @@ local v = Vector2.new(1.0, 3.7)
 
 ## Game – Script Event Callbacks
 
-In order to write a game primarily using Lua scripts, one must register for the main game events (initialize, update, render, and finalize), along with the desired input event handlers. To do this, you must edit the ‘scripts’ section of the game’s game.config file. If the user has a Lua script with functions for the four major events and functions that handle the key and touch input, the ‘scripts’ section would look something like this:
+In order to write a game primarily using Lua scripts, one must register for the main game events (initialize, update, render, and finalize), along with the desired input event handlers. To do this, you must edit the ‘scripts' section of the game's `game.config` file. If the user has a Lua script with functions for the four major events and functions that handle the key and touch input, the ‘scripts' section would look something like this:
 
 ```
 scripts
@@ -56,11 +56,11 @@ MyScriptGame.cpp
 MyScriptGame game;
 ```
 
-The sample does not require any other C++ implementation. For a complete sample game using the techniques described above, see sample05-lua as one-to-one mapping of sample00-mesh with a box instead of a duck. It also has some additional scripting code showcasing AIAgent and AIStates.
+The sample does not require any other C++ implementation. For a complete sample game using the techniques described above, see [sample05-lua](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample05-lua) as one-to-one mapping of sample00-mesh with a box instead of a duck. It also has some additional scripting code showcasing AIAgent and AIStates.
 
 ## Extending ScriptTarget 
 
-To add scriptable events to your own class, you simply derive from the class `gameplay::ScriptTarget` and add the required function calls. First, to define the scriptable events that are supported for the class, we call addScriptEvent with the name of the event and, optionally (depending on if the callback takes arguments or not), the parameter string for a valid script callback function for that event (the parameter string follows the format of the parameter string argument to `ScriptController::executeFunction`). For example, to add a ‘notify’ event that passes an integer to the callback, we would do the following:
+To add scriptable events to your own class, you simply derive from the class `gameplay::ScriptTarget` and add the required function calls. First, to define the scriptable events that are supported for the class, we call `addScriptEvent` with the name of the event and, optionally (depending on if the callback takes arguments or not), the parameter string for a valid script callback function for that event (the parameter string follows the format of the parameter string argument to `ScriptController::executeFunction`). For example, to add a ‘notify' event that passes an integer to the callback, we would do the following:
 
 ```lua
 addScriptEvent("notify", "i");
@@ -144,7 +144,7 @@ function cleanupModule()
 end
 ```
 
-Note: you can't pass an enumeration value to a function that doesn't explicitly take an enumeration type (i.e. Control::setTextColor, which takes an unsigned char). In these cases, you need to look up the enumeration values and pass them directly.</li>
+<b>Note:</b> you can't pass an enumeration value to a function that doesn't explicitly take an enumeration type (i.e. Control::setTextColor, which takes an unsigned char). In these cases, you need to look up the enumeration values and pass them directly.</li>
 <li>On any function that returns a pointer that is owned by the user calling that function (i.e. a create() function), add @script{create} as the last line of its Doxygen comments.</li>
 <li>On any function, variable, class, struct, enum, etc. that should not be accessible from Lua (except for things that are static to a .cpp file, which are already ignored), add @script{ignore} to its Doxygen comments.</li>
 <li>On any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.</li>
@@ -162,6 +162,6 @@ The following instructions detail how to generate Lua script bindings for your o
 path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml path-to-your-source/lua/ <your-project-name-here>
 ```
 Note: the parameter <your-project-name-here> is used as the namespace that the bindings are generated within. This can be anything you want except for "gameplay".
-5. Ensure that your project has "path-to-gameplay/gameplay/src/lua" in its include path.
+5. Ensure that your project has `path-to-gameplay/gameplay/src/lua` in its include path.
 6. Add the generated Lua script bindings (.h/.cpp) files from path-to-your-source/lua to your project.
 7. Compile and run - now you can use your own classes from Lua scripts.
