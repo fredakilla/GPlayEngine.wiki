@@ -1,4 +1,5 @@
-Website: [gameplay3d.org](http://gameplay3d.org)
+- [Website](http://gameplay3d.org)
+- [Forums](http://www.gameplay3d.org/forums/)
 
 ## References
 - [API Reference](http://gameplay3d.org/api.php)
@@ -37,6 +38,3 @@ Website: [gameplay3d.org](http://gameplay3d.org)
 ## Contributing
 - [Contributor Agreement](https://github.com/blackberry/GamePlay/wiki/Contributing)
 - [Developer Forks](https://github.com/blackberry/GamePlay/wiki/Developer Forks)
-
-## Community
-- [Forums](http://www.gameplay3d.org/forums/)
