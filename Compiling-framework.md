@@ -1,10 +1,10 @@
 To build the gameplay library, tools, and samples as well as write your own games, you will have to install and use the platform specific tools listed below. These are the supported development environments for each specific operating system as a target platform.
 
-<table>
+<table width="90%">
 <tr>
-  <th align=left>Desktop OS</th>
-  <th align=left>Tool</th>
-  <th align=left>Development environment</th>
+  <th align="left" width="33%">Desktop OS</th>
+  <th align="left" width="33%">Tool</th>
+  <th align="left">Development environment</th>
 </tr>
 <tr>
   <td>Microsoft Windows 7</td>
@@ -18,16 +18,11 @@ To build the gameplay library, tools, and samples as well as write your own game
 </tr>
 </table>
 
-<table>
+<table width="90%">
 <tr>
-  <th align=left></th>
-  <th align=left></th>
-  <th align=left></th>
-</tr>
-<tr>
-  <td>Mobile OS</td>
-  <td>Tool</td>
-  <td>Development environment</td>
+  <th align="left" width="33%">Mobile OS</th>
+  <th align="left" width="33%">Tool</th>
+  <th align="left">Development environment</th>
 </tr>
 <tr>
   <td>BlackBerry PlayBook OS 2.0</td>
@@ -52,8 +47,8 @@ Included in the project repository are the following notable folder and files:
 
 <table>
 <tr>
-  <th align=left>Folder/Files</th>
-  <th align=left>Description</th>
+  <th align="left">Folder/Files</th>
+  <th align="left">Description</th>
 </tr>
 <tr>
   <td>/bin</td>
@@ -107,15 +102,22 @@ Included in the project repository are the following notable folder and files:
 
 ## Getting started on desktop
 
-The quickest way to get started using the gameplay framework and tools is to simply start working in one of the desktop environments. You could use Microsoft Visual Studio 2010 Express, Professional on a Windows 7 operating system, or Xcode 4.3.2 on an Apple Mac OS X operating system. Then just open either the Microsoft Visual Studio solution or Xcode workspace, and build and run the projects. These solutions/workspaces are set up by default to build all the projects needed and to run the samples you have selected as active.
+The quickest way to get started using the gameplay framework and tools is to simply start working in one of the desktop environments. 
 
-Voila! You now have one of several simple, interactive samples running on your desktop environment, which you can explore and become more familiar with.
+You could use:
+
+- Microsoft Visual Studio 2010 Express (or Professional) on a Windows
+- Xcode on Apple Mac OS X
+
+Just open either `gameplay.sln` or `gameplay.xcworkspace`.These solutions/workspaces are set up by default to build all the projects needed and to run the samples you have selected as active.
 
 ## Game samples
 
 The gameplay-docs folder contains additional tutorial documentation for our gameplay-samples. These are intended to go into more detail for designing and coding games written using the framework. They all have a good starting point but have intentionally been left incomplete. This gives you the opportunity to change the samples, and complete them to make them more fun to interact and play with. They provide good building blocks and are a basis for you to explore various features in the framework. You can utilize code snippets from the samples to help speed up the development cycle in your own games.
 
 ## API reference
+
+- [API Reference](http://gameplay3d.org/api.php)
 
 We firmly believe in making a very intuitive set of APIs that are as straight-forward and as consistent as possible. However, all of the classes in the framework have been well documented with Doxygen formatting. The classes will be updated and improved iteratively throughout each release. This is to help you learn about what classes or sets of functions can be used and the recommended practices in using them.
 
@@ -125,9 +127,9 @@ You should consider reading the latest versions of the API reference from the pr
 
 Now that you are up and running on one of the desktop environments, we recommend you take this seriously and go mobile! In today's mobile game market, cross-platform development is a reality. It is quite simple and easy to use the gameplay framework to target a wider device audience. Start by downloading the native development kit for one of the various supported mobile operating system targets or set them all up.
 
-## Mobile setup instructions
+## Setup instructions
 
-Listed below are the basic setup instructions for downloading and installing the supported mobile platform and development environments for gameplay.
+Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
 
 * [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
 * [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
