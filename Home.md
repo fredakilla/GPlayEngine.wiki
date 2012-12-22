@@ -31,9 +31,9 @@
  - [Scripting](https://github.com/blackberry/GamePlay/wiki/Scripting)
 
 ## Samples
-- [Longboard Sample](http://blackberry.github.com/GamePlay/docs/sample01-longboard.pdf)
-- [Spaceship Sample](http://blackberry.github.com/GamePlay/docs/sample02-spaceship.pdf)
-- [Character Sample](http://blackberry.github.com/GamePlay/docs/sample03-character.pdf)
+- [Longboard Sample](http://blackberry.github.com/GamePlay/docs/sample01-longboard.pdf) (PDF)
+- [Spaceship Sample](http://blackberry.github.com/GamePlay/docs/sample02-spaceship.pdf) (PDF)
+- [Character Sample](http://blackberry.github.com/GamePlay/docs/sample03-character.pdf) (PDF)
 
 ## Contributing
 - [Contributor Agreement](https://github.com/blackberry/GamePlay/wiki/Contributing)
