@@ -1,5 +1,7 @@
 In this tutorial, we're going to have a close look at a sample game that simulates a longboard moving along the pavement. The application should take input from the player and provide some sort of visual and audible feedback. How would you design and build this game? Here, we'll discuss one approach.
 
+<p align="center"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/longboard_playbook.png" alt="Longboard screenshot" /></p>
+
 The Longboard sample uses the gameplay library, which is a set of C++ classes that are designed to help you get started creating native games for the tablet. Although the classes in the gameplay library are designed to make it particularly easy to create games for the tablet, they are also designed to make it easy to port your games to other platforms.
 
 You will learn to:
@@ -11,12 +13,16 @@ You will learn to:
 
 For this game, the longboard doesn't appear to move until the player provides input to control the longboard's speed or tilt. Tilting the device along the x-axis controls the speed of the board and tilting it along the z-axis (like a steering wheel) controls the direction of the board. If we wanted to sketch this out on paper, it would look like: 
 
+<p align="center"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/longboard_drawing.png" alt="Longboard drawing" /></p>
+
 To keep the game simple, it will not track time, score, or apply any sort of limitation on the player. The longboard will simply move according to the player's inputs and visual and audible feedback will be provided.
 
 ### The longboard
 
+<img align="right" src="https://raw.github.com/wiki/blackberry/GamePlay/img/longboard_sprites.png" alt="Longboard board" />
+
 The longboard itself is broken up into two components, the deck and the wheels. We will make a decision here to create graphics files that represent these elements and apply them to game objects (meshes) programmatically. The position and shape of these objects will be adjusted during game time to give the appearance of motion and speed without actually moving them in 3-D space.
-We will also apply a gradient to the overall scene to create an interesting lighting effect that focuses attention on the longboard. 
+We will also apply a gradient to the overall scene to create an interesting lighting effect that focuses attention on the longboard.
 
 ### The ground
 
