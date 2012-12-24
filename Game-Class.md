@@ -5,6 +5,7 @@ There are four methods you must implement to get started in writing your own gam
 ```c++
 #include "gameplay.h"
 using namespace gameplay;
+
 class MyGame : public Game
 {
     void initialize();
