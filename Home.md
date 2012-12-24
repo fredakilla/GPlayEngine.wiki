@@ -6,11 +6,12 @@
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.pdf) (PDF)
 
 ## Setup
-- [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
 - [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOSX, iOS)
-- [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 - [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
+- [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
+- [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
+
 
 ## Development Guide
  - [Overview](https://github.com/blackberry/GamePlay/wiki/Overview)
