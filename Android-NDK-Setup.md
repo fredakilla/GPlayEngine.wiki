@@ -39,7 +39,7 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 1. Build the gameplay sample: 
 `ndk-build`
 
-## Load a sample game
+## Loading a sample game
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
