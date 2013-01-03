@@ -39,11 +39,19 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 1. Build the gameplay sample: 
 `ndk-build`
 
+## Load a sample game
+
+Make sure developer mode is enabled and USB debugging is turned on.
+
+1. Change directory to
+`<gameplay-root/gameplay-samples/sampleXX-XXXXX>/android`
+1. Install the app: `ant debug install`
+
 ## Troubleshooting
+
+### Device not detected
+If `ant debug install` does not work, ensure your device is being detected properly by running `adb devices`. If no devices are reported, try downloading the correct USB drivers from you phone manufacturer's website. ([OEM Drivers](http://developer.android.com/tools/extras/oem-usb.html#Drivers))
 
 ### Android NDK permissions errors
 If you see an error like `./obj/local/armeabi/libpng.a: No such file: Permission denied`, make sure that the `*.a` files have read permission by running:
 `chmod +r obj/local/armeabi/*.a`
-
-### Device not detected
-If `ant debug install` does not work, ensure your device is being detected properly by running `adb devices`. If no devices are reported, try downloading the correct USB drivers from you phone manufacturer's website. ([OEM Drivers](http://developer.android.com/tools/extras/oem-usb.html#Drivers))
