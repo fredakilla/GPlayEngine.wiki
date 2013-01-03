@@ -1,4 +1,3 @@
-
 The `gameplay::Font` class is used to draw 2D ASCII text. Unicode is currently not supported.
 
 ##Converting a TrueType Font to a "GamePlay Binary File"
@@ -14,6 +13,8 @@ You must convert the TrueType Font to a "GamePlay Binary File" and include the `
 - The gameplay-encoder will output a `.gpb` file.
 
 - Copy the `.gpb` file to your game's resource directory.
+
+**Note:** Pre-compiled versions of gameplay-encoder is available under [GamePlay/bin](https://github.com/blackberry/GamePlay/tree/master/bin).
 
 ## Drawing a font at runtime
 
@@ -44,5 +45,9 @@ void MyGame::finalize()
 }
 ```
 
-## Other Examples
-All of the samples use `gameplay::Font::drawText` to render the framerate.
+## Batching
+
+It is possible to call `Font::drawText()` multiple times between `Font::start()` and `Font::end()` in order to draw different text in different places with the same font.
+
+## Examples
+All of the samples use `Font::drawText()` to render the framerate.
