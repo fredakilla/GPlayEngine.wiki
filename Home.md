@@ -1,3 +1,7 @@
+# GamePlay Wiki
+
+<img align="right" src="https://raw.github.com/wiki/blackberry/GamePlay/img/logo.png" alt="gameplay" />
+
 - [Website](http://gameplay3d.org)
 - [Forums](http://www.gameplay3d.org/forums/)
 
