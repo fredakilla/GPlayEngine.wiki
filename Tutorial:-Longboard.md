@@ -1,3 +1,5 @@
+**Source Code:** [sample01-longboard](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample01-longboard/src)
+
 In this tutorial, we're going to have a close look at a sample game that simulates a longboard moving along the pavement. The application should take input from the player and provide some sort of visual and audible feedback. How would you design and build this game? Here, we'll discuss one approach.
 
 <p align="center"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/longboard_playbook.png" alt="Longboard screenshot" /></p>
