@@ -30,7 +30,7 @@
  - [Animation](https://github.com/blackberry/GamePlay/wiki/Animation)
  - [Audio](https://github.com/blackberry/GamePlay/wiki/Audio)
  - [User Interface](https://github.com/blackberry/GamePlay/wiki/User-Interface)
- - [Scripting](https://github.com/blackberry/GamePlay/wiki/Scripting)
+ - [Scripting with Lua](https://github.com/blackberry/GamePlay/wiki/Scripting)
 
 ## Samples
 - [Longboard Sample](http://blackberry.github.com/GamePlay/docs/sample01-longboard.pdf) (PDF)
