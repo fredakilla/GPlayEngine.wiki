@@ -41,6 +41,10 @@ Some of the `SpriteBatch::draw()` methods take a Z coordinate. If you want `Spri
 spriteBatch->getStateBlock()->setDepthTest(true);
 ```
 
+## Custom Projection (Billboards)
+
+`SpriteBatch` uses an orthographic projection by default but you can specify a different projection matrix using `SpriteBatch::setProjectionMatrix()`. This can be used to draw _billboards_.
+
 ## Example
 
 - [gameplay-tests/src/SpriteBatchTest.cpp](https://github.com/blackberry/GamePlay/blob/master/gameplay-tests/src/SpriteBatchTest.cpp)
