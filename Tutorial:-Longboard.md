@@ -165,8 +165,7 @@ void main()
 We also set the render state of the ground material using the `setStateBlock()` function. After specifying the material of the ground, we specify its texture. The gameplay framework provides a Texture class that is designed to make this really easy. We just construct a Texture object, groundTexture, by specifying the location of a PNG file that we want to apply to the mesh. The second parameter, a Boolean, indicates whether or not mipmaps should be generated. Mipmaps are precalculated, resized versions of the original texture image. Using mipmapping speeds up rendering and reduces artifacts caused by anti-aliasing. 
 
 ```c++
-Texture::Sampler* groundSampler = groundMaterial->getParameter("u_diffuseTexture")->
-                                                  setValue("res/asphalt.png", true);
+Texture::Sampler* groundSampler = groundMaterial->getParameter("u_diffuseTexture")->setValue("res/asphalt.png", true);
 ```
 
 Next, we set the wrap mode of the texture. The first true parameter specifies that the texture should repeat horizontally, the second true parameter says to also repeat vertically. This allows the ground texture to fill the screen. 
@@ -178,8 +177,7 @@ groundSampler->setWrapMode(Texture::REPEAT, Texture::REPEAT);
 Next, we set other texture characteristics for the material that we just created. 
 
 ```c++
-groundMaterial->getParameter("u_worldViewProjectionMatrix")->setValue(
-                                                  &_groundWorldViewProjectionMatrix);
+groundMaterial->getParameter("u_worldViewProjectionMatrix")->setValue(&_groundWorldViewProjectionMatrix);
 groundMaterial->getParameter("u_textureRepeat")->setValue(Vector2(WORLD_SIZE/2, WORLD_SIZE/2));
 groundMaterial->getParameter("u_textureOffset")->setValue(&_groundUVTransform);
 ```
@@ -233,8 +231,7 @@ To look after direction, we create a Matrix object. We then use the createRotati
 
 ```c++
 static Matrix rotMat;
-Matrix::createRotationY(MATH_DEG_TO_RAD((TURN_RATE_MAX_MS * elapsedTime) *
-                        (roll / ROLL_MAX) * throttle), &rotMat);
+Matrix::createRotationY(MATH_DEG_TO_RAD((TURN_RATE_MAX_MS * elapsedTime) * (roll / ROLL_MAX) * throttle), &rotMat);
 rotMat.transformVector(&_direction);
 _direction.normalize();
 ```
