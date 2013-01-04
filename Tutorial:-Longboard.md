@@ -295,3 +295,4 @@ So that's it, the game has been set up, updated, and rendered and is now ready t
 
 The gameplay library is designed to make it really easy to create simple games. After you understand how the Longboard sample is put together, try changing some things. Start with simple stuff, such as the texture files or some of the constants. When you really have the hang of things, try creating your own game from scratch using Longboard nearby as a cheat sheet. Have fun! 
 
+**Source Code:** [sample01-longboard](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample01-longboard/src)
