@@ -228,8 +228,8 @@ for (unsigned int i = 0, count = nodes.size(); i < count; ++i)
 {
     Node* pGround = nodes[i];
     material = pGround->getModel()->setMaterial("res/shaders/colored.vert",
-                                                "res/shaders/colored.frag"
-					       "SPECULAR");
+                                                "res/shaders/colored.frag",
+                                                "SPECULAR");
     material->getParameter("u_diffuseColor")->setValue(Vector4(0.280584f, 0.5584863f, 0.6928f, 1.0f));
     initializeMaterial(material, true, true);
 }
@@ -244,8 +244,8 @@ for (unsigned int i = 0, count = nodes.size(); i < count; ++i)
 {
     Node* pRoof = nodes[i];
     material = pRoof->getModel()->setMaterial("res/shaders/colored.vert",
-                                              "res/shaders/colored.frag"
-					     "SPECULAR");
+                                              "res/shaders/colored.frag",
+                                              "SPECULAR");
 
     material->getParameter("u_diffuseColor")->setValue(Vector4(0.280584f, 0.5584863f, 0.6928f, 1.0f));
     initializeMaterial(material, true, true);
@@ -423,8 +423,7 @@ if (_pushing)
     // the touch point. We will use this vector to apply a "pushing" force to the 
     // space ship, similar to what happens when you hold a magnet close to an object 
     // with opposite polarity.
-    Vector2 pushForce((shipCenterScreen.x - _pushPoint.x),
-                     -(shipCenterScreen.y - _pushPoint.y));
+    Vector2 pushForce((shipCenterScreen.x - _pushPoint.x), -(shipCenterScreen.y - _pushPoint.y));
         
     // Transform the vector so that a smaller magnitude emits a larger 
     // force and applying the maximum touch distance.
@@ -720,3 +719,5 @@ After you've run the game a few times, try changing a few things in the code. Se
 - Change some of the game's constants and equations to apply different physics to the spaceship.
 - Use different shaders and textures to mix up the look of the game.
 - Explore the different types of inputs (for example, inverting the controls can provide a different challenge or using a finger press can stop the spaceship completely). 
+
+**Source Code:** [sample02-spaceship](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample02-spaceship/src)
