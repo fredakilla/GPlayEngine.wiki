@@ -336,8 +336,7 @@ void CharacterGame::initialize()
  
     // Update the aspect ratio for our scene's camera 
     // to match the current device resolution.
-    _scene->getActiveCamera()->setAspectRatio((float)getWidth() / 
-                                              (float)getHeight());
+    _scene->getActiveCamera()->setAspectRatio((float)getWidth() / (float)getHeight());
  
     // Initialize the physics character.
     initializeCharacter();
@@ -460,8 +459,7 @@ void CharacterGame::update(float elapsedTime)
  
         // Orient the character relative to the camera
         // so he faces the direction we want to move.
-        const Matrix& cameraMatrix = _scene->getActiveCamera()->getNode()->
-                                                                getWorldMatrix();
+        const Matrix& cameraMatrix = _scene->getActiveCamera()->getNode()->getWorldMatrix();
         Vector3 cameraRight, cameraForward;
         cameraMatrix.getRightVector(&cameraRight);
         cameraMatrix.getForwardVector(&cameraForward);
@@ -545,8 +543,7 @@ bool CharacterGame::drawScene(Node* node, bool transparent)
 This game is touch input only, so we will override the Game::touchEvent() method to process the different types of touch inputs.
 
 ```c++
-void CharacterGame::touchEvent(Touch::TouchEvent evt, int x, int y, 
-                               unsigned int contactIndex);
+void CharacterGame::touchEvent(Touch::TouchEvent evt, int x, int y, unsigned int contactIndex);
 ```
 
 The `touchEvent()` function is able to handle three types of TouchEvent:
