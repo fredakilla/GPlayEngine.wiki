@@ -1,6 +1,5 @@
 
-### Contents
----
+**Contents**
 * [Writing Lua scripts](#Writing_Lua_scripts)
 * [Lua Basics](#Lua_Basics)
 * Game – Script Event Callbacks
