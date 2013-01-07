@@ -1,5 +1,4 @@
-
-**Contents**
+<p align="center">Contents</p>
 * [Writing Lua scripts](#Writing_Lua_scripts)
 * [Lua Basics](#Lua_Basics)
 * Game – Script Event Callbacks
