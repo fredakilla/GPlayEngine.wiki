@@ -1,12 +1,12 @@
 The gameplay framework has a full set of Lua script bindings allowing users to write the majority of their game completely from scripts. Also included is an open-source tool that can be used to generate bindings for user-defined classes (including classes that depend on features and technology of the gameplay framework itself).
 
-## Writing Lua scripts
+## <a name="Writing_Lua_scripts"/>Writing Lua scripts
 
 To write Lua scripts, you can use any text editor or IDE. If Visual Studio is your editor of choice, it is recommended that you install the [Lua Language Support extension](http://vslua.codeplex.com/), which adds syntax highlighting to the editor.
 
 To generate your own bindings, you will need to download and install [Doxygen](http://www.doxygen.org).
 
-## Lua Basics
+## <a name="Lua_Basics"/>Lua Basics
 
 For an introductory look at scripting with Lua, including basic language features, visit http://www.lua.org/pil/. Note that the documentation available at this link is aimed at Lua 5.0 and will contain some outdated APIs. However, the basic usage of the language remains the same.
 
