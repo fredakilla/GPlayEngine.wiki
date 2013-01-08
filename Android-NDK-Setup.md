@@ -20,13 +20,39 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 1. Select and add the package `make: The GNU version of the 'make' utility` during installation.
 1. Rename **awk.exe** to something else (awk_.exe for example) in `<android-ndk-path>/prebuilt/windows/bin`. This is to prevent the Android build system from being confused by the cygwin's awk.
 
+## Choose your Android target
+
+```
+android.bat list targets
+```
+
+This will print the available Android targets. Remember the id of the target you wish to target (such as Android 2.3.3). You will need the id in the next part.
+
+```
+Available Android targets:
+----------
+id: 1 or "android-10"
+     Name: Android 2.3.3
+     API level: 10
+     Revision: 2
+----------
+id: 3 or "android-13"
+     Name: Android 3.2
+     API level: 13
+     Revision: 1
+...
+```
+
 ## Building the gameplay library
 
 1. Open the Cygwin terminal.
 1. Change directory to 
 `<gameplay-root>/gameplay/android`
 1. Run the following command to generate the needed files to build the project: 
-`android.bat update project -t 1 -p . -s`
+
+    `android.bat update project -t 1 -p . -s`
+
+    Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-10"`.
 1. Build the gameplay library:
 `ndk-build`
 
@@ -35,7 +61,10 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 1. Change directory to
 `<gameplay-root/gameplay-samples/sampleXX-XXXXX>/android`
 1. Run this command to generate the needed files to build the project: 
-`android.bat update project -t 1 -p . -s`
+
+    `android.bat update project -t 1 -p . -s`
+
+    Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-10"`.
 1. Build the gameplay sample: 
 `ndk-build`
 
