@@ -3,6 +3,7 @@
 ## Controlling a character!
 Object models are the building blocks of any game. They define how the game looks, and they're also fun to create. Sometimes though, you want to take your game to the next level. Adding animations and physics will allow you to put objects into your game that move realistically, adding depth and character to your game.
 
+<p align="center"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/character/character_playbook.png" alt="PlayBook with character screenshot" /></p>
  
 This tutorial will show you how to create, animate, and control a character in a game. It will look at the key steps of the modeling pipeline, from creating a model in a design tool, animating it, and importing it into an application using the gameplay library (https://github.com/blackberry/gameplay). Gameplay provides tools and APIs that make the process of importing and controlling your fully realized model easy and effective. It is recommended that you read the gameplay Development Guide before following this tutorial.
 
@@ -20,6 +21,7 @@ This tutorial is presented using the Autodesk Maya (http://usa.autodesk.com/maya
 
 A game isn't a game without cool visual elements that bring the player into the environment. One of the ways to keep a player interested in the game is to have a character that represents them, such as an avatar. To illustrate how you can create a character, we will take this funky guy here, named StevieGee, and bring him into a simple game:
 
+![Character Model](https://raw.github.com/wiki/blackberry/GamePlay/img/character/boy.png)
  
 The content creation process for bringing StevieGee into the game is as follows:
 
@@ -43,17 +45,27 @@ Typically, each surface on an object model is represented by a network of shapes
 
 The higher the amount of polygons, the more detailed you can make your objects. For this tutorial, we use the relatively simple StevieGee mesh.
 
+<p align="center">
+<img src="https://raw.github.com/wiki/blackberry/GamePlay/img/character/wireframe.png" alt="wireframe" />
+<img src="https://raw.github.com/wiki/blackberry/GamePlay/img/character/diagram.png" alt="diagram" />
+</p>
+
 Of course, there are more ingredients involved in making a mesh look good, such as applying textures, materials, and lighting to the polygons, but we'll talk about those later in the tutorial. While we haven't gone into a lot of detail about creating meshes here (that could take several tutorials!), you can search the web to find your own content. There are plenty of freely available models out there, so it's just a matter of finding what you want. For now, we need to make the StevieGee mesh 
 move, so that the player can interact with him in the game.
+
+![Wireframe maya](https://raw.github.com/wiki/blackberry/GamePlay/img/character/wireframe_maya.png)
 
 ### Binding the skeleton to the mesh
 
 To make a mesh move, you need to give it a framework that defines which parts of the mesh are moveable and how those parts can be adjusted. A skeleton is used to define this framework. Just like a real human body, a mesh's skeleton has bones that define immovable sections and joints that define articulation points between bones. You set the position and rotation limits of joints on the skeleton so that they rotate in a convincing manner and, when they are animated in the game, you adjust these values to give the appearance of movement.
 
+![Model showing joints](https://raw.github.com/wiki/blackberry/GamePlay/img/character/bones.png)
 
 You combine the character's mesh with the character's skeleton through a process called binding. Binding a skeleton to a mesh defines a controlling mechanism that is used to deform the mesh according to the bone and joint properties of the skeleton. This means that when StevieGee's arm moves, you'll get the vertices and sides of the polygons around his elbow stretching or contracting, giving the appearance of realism. Usually the modeling tool calculates the deformation as part of the animation process, but you can further tweak how it looks. One such adjustment is to switch between the techniques used for binding, such as rigid and smooth binding. Here we'll use smooth binding because it allows for more than one joint in the skeleton to influence each vertex in the mesh, giving you a more realistic mesh deformation.
 
 In Maya, the options used to smooth bind the skeleton to the mesh are located under the Animation view. Once in the Animation view, select both the model's mesh and skeleton. Then from the menu bar select Skin > Bind Skin > Smooth Bind and click the box next to Smooth Bind to bring up the Smooth Bind Options. To apply the bind, click the Bind Skin button in the Smooth Bind Options window.
+
+![Smooth Bind Options](https://raw.github.com/wiki/blackberry/GamePlay/img/character/smooth_binding.png)
 
 Note: Our GPU shader programs only support a maximum of four weighted influences per joint.
 
@@ -66,6 +78,8 @@ Now, you have bound the skeleton to the mesh, but when you move the joints, the 
 Now that StevieGee looks good, and has a backbone, it's time to get him moving. The act of animating a mesh is essentially defining a path that each joint in the mesh's skeleton can take for a particular movement. "Snapshots" are taken along that path to store as the skeleton's different states, and these can be played back to re-create the movement. Each snapshot is referred to as a frame and when a set of frames is played in sequence, you get an animation.
 
 The rate at which frames are played back define how the animation looks and it is highly dependent on the medium where the animation is being played (television, film, video game, etc.). Typical frame rates are 24 or 30 frames per second (fps). The higher the frame rate, the more intensive the resource usage is. Because of this, it is typical for an animation to define keyframes. Keyframes are a subset of an animation's total amount of frames and specify the mesh's attributes at specific points in time. The application that does the rendering will generate the intermediate values between keyframes so the object moves smoothly and consistently. The more keyframes you have, the more you are directing the renderer along a specific path, so it takes a bit of experimentation to find the right balance between keyframes and performance. Keyframe animation is more traditional than some newer methods, like inverse kinematics, but it works for our purposes.
+
+![Mesh joints in maya](https://raw.github.com/wiki/blackberry/GamePlay/img/character/bones_maya.png)
 
 For StevieGee, we have defined five animation clips corresponding to his joints:
 - Idle 
@@ -139,6 +153,8 @@ a)	Geometry > Triangulate
 b)	Geometry > Tangents and Binormals
 5)	Name your file, and click Export All.
 
+![Export FBX](https://raw.github.com/wiki/blackberry/GamePlay/img/character/export_fbx.png)
+
 ### Export to COLLADA
 
 Using Maya 2012 or newer you can export using the native DAE_FBX Export. 
@@ -157,7 +173,9 @@ b)	Triangulate
 c)	Polygon meshes
 d)	Joints and skin
 e)	Animations
-5)	Name your scene and click Export All or Export Selection.
+5)	Name your scene and click **Export All** or **Export Selection**.
+
+![Export COLLADA](https://raw.github.com/wiki/blackberry/GamePlay/img/character/export_collada.png)
 
 ### Encode your asset to .GPB
 
