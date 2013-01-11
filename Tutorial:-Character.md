@@ -67,11 +67,11 @@ In Maya, the options used to smooth bind the skeleton to the mesh are located un
 
 ![Smooth Bind Options](https://raw.github.com/wiki/blackberry/GamePlay/img/character/smooth_binding.png)
 
-Note: Our GPU shader programs only support a maximum of four weighted influences per joint.
+**Note:** Our GPU shader programs only support a maximum of four weighted influences per joint.
 
 For more information on these properties, please visit the Smooth Bind section in the Maya User Guide.
 
-Now, you have bound the skeleton to the mesh, but when you move the joints, the mesh might not deform in a realistic manner. This is where influence objects come into play. Influence objects are customized shapes you add to the skeleton to define deformation points beyond the joints. For example, you can position a spherical influence object near StevieGee's elbow so that the mesh bulges out as you move the joint. This can take a lot of fine-tuning and experimenting, but you'll see the results can add a lot to the overall impression of the model.
+Now, you have bound the skeleton to the mesh, but when you move the joints, the mesh might not deform in a realistic manner. This is where _influence objects_ come into play. Influence objects are customized shapes you add to the skeleton to define deformation points beyond the joints. For example, you can position a spherical influence object near StevieGee's elbow so that the mesh bulges out as you move the joint. This can take a lot of fine-tuning and experimenting, but you'll see the results can add a lot to the overall impression of the model.
 
 ### Animating the character
 
@@ -87,7 +87,7 @@ For StevieGee, we have defined five animation clips corresponding to his joints:
 - Run 
 - Jump 
 
-It is essential to create your animations in place. This makes it easier to bring your animations into your game. To do this, ensure that you've selected the root or hip joints. Typically, you create the complete set of animations for your mesh sequentially along one timeline. The animations can then be indexed by frame and broken up into multiple animation clips. For example, we have set up StevieGee's animation so his idle pose is at frame 29 and his walk animation is from frame 42 to 66. Once you have defined these clips in your modeling tool, you can export them to an .animation file for use by your application. You can see these definitions in the boy.animation file located in the /res project directory. More information will be provided on the .animation file later in this document.
+It is essential to create your animations in place. This makes it easier to bring your animations into your game. To do this, ensure that you've selected the root or hip joints. Typically, you create the complete set of animations for your mesh sequentially along one timeline. The animations can then be indexed by frame and broken up into multiple animation clips. For example, we have set up StevieGee's animation so his idle pose is at frame 29 and his walk animation is from frame 42 to 66. Once you have defined these clips in your modeling tool, you can export them to an `.animation` file for use by your application. You can see these definitions in the `boy.animation` file located in the /res project directory. More information will be provided on the `.animation` file later in this document.
 
 ### Lighting the character
 
@@ -129,12 +129,12 @@ material boyShadow : texturedTransparent
 }
 ```
 
-For more information on the properties contained within a .material file, please consult the Materials and shaders section of the gameplay Development Guide.
+For more information on the properties contained within a `.material` file, please consult the Materials and shaders section of the gameplay Development Guide.
 
 Using the gameplay library, your game can load these material files dynamically at runtime, like this: 
 
 ```c++
-Material* meshMaterial = model->setMaterial("res /scene.material");
+Material* meshMaterial = model->setMaterial("res/scene.material");
 ```
 
 ## Export and encode your assets
@@ -146,8 +146,8 @@ Two commonly used exchange formats for digital assets are FBX and COLLADA. FBX i
 ### FBX Export
 
 1. If you don't already have the latest FBX plug-in for Maya, you will need to download and install it in order to export to FBX. Please go to http://www.autodesk.com/fbx-downloads to download and install it.
-2. To export your scene to .fbx, click **File > Export All** or **Export Selection**
-3. Change the **Files of type:** to **FBX export**. 
+2. To export your scene to `.fbx`, click **File > Export All** or **Export Selection**
+3. Change the **Files of type** to **FBX export**. 
 4. Ensure the following additional options are checked off:
     - Geometry > Triangulate
     - Geometry > Tangents and Binormals
@@ -164,9 +164,9 @@ Using Maya 2011 or earlier you can use the OpenCOLLADA plug-in for Maya.
 
 1. If you don't have the OpenCOLLADA plug-in for Maya, please go to http://opencollada.com/download.html and download and install the latest version of the plugin. To enable the plugin in Maya:
     - On the Window menu, click Settings/Preferences > Plug-in Manager.
-    - Ensure the checkboxes for Loaded and Auto load are selected beside COLLADAMaya.mll
-2. On the File menu, click Export All or Export Selection.
-3. In the Files of type section, choose OpenCOLLADA.
+    - Ensure the checkboxes for **Loaded** and **Auto load** are selected beside **COLLADAMaya.mll**
+2. On the **File** menu, click **Export All** or **Export Selection**.
+3. Change the **Files of type** to **OpenCOLLADA**.
 4. In the options section, make sure the following options are selected:
     - Bake transforms
     - Triangulate
@@ -179,7 +179,7 @@ Using Maya 2011 or earlier you can use the OpenCOLLADA plug-in for Maya.
 
 ### Encode your asset to .GPB
 
-Now that your model has been exported to a known format, there is one more step to complete in order to get it ready for use. Your model needs to be converted from the exported interchange format .FBX or .DAE into an efficient binary bundle format that the gameplay framework can use. To do this run `gameplay-encoder` with the required parameters.
+Now that your model has been exported to a known format, there is one more step to complete in order to get it ready for use. Your model needs to be converted from the exported interchange format `.FBX` or `.DAE` into an efficient binary bundle format that the gameplay framework can use. To do this run `gameplay-encoder` with the required parameters.
 
 ### Encoding from COLLADA (.DAE)
 
@@ -205,9 +205,9 @@ This encoding is necessary because the COLLADA, FBX, or, in the case of fonts, T
 
 ### .scene File
 
-The .scene file is used to specify the characteristics of the scene. The .scene file must include the path to the .GPB file that the scene's content is loaded from. Additionally, the .scene file can include information about the active camera, physics properties, such as collision objects and constraints, animations, and various node attachments, such as particle emitters, audio sources. Also materials are not transferred from the exported data into the encoded file. This is since the materials used in the 3-D tools like Maya are not in a format that is useable in GLSL and cross-platform.
+The `.scene` file is used to specify the characteristics of the scene. The `.scene` file must include the path to the `.GPB` file that the scene's content is loaded from. Additionally, the `.scene` file can include information about the active camera, physics properties, such as collision objects and constraints, animations, and various node attachments, such as particle emitters, audio sources. Also materials are not transferred from the exported data into the encoded file. This is since the materials used in the 3-D tools like Maya are not in a format that is useable in GLSL and cross-platform.
 
-Here is the .scene file for our sample:
+Here is the `.scene` file for our sample:
 
 ```
 scene
@@ -246,7 +246,7 @@ scene
 }
 ```
 
-(For the full sample please refer to res/scene.scene)
+(For the full sample please refer to `res/scene.scene`)
 
 As you can see, we make use of node attachments like materials and rigid bodies. We also specify the global gravity constant to be applied within the scene. You can also define your physics constraints between rigid bodies here. The gameplay framework supports hinge, fixed, socket, spring, and generic six-degree-of-freedom type constraints.
 
@@ -256,19 +256,19 @@ For more information on this, please consult the gameplay Development Guide.
 
 ### .material File
 
-The .material file is used to specify the techniques used to render the various materials within your scene. As you can see in the .scene file, the .material file is referenced in various nodes followed with a hash-tag. This simply states that the material for the node should utilize the technique with the specified namespace defined in the .material file. For more information on the .material file please consult the gameplay Development Guide.
+The `.material` file is used to specify the techniques used to render the various materials within your scene. As you can see in the `.scene` file, the `.material` file is referenced in various nodes followed with a hash-tag. This simply states that the material for the node should utilize the technique with the specified namespace defined in the `.material` file. For more information on the `.material` file please consult the gameplay Development Guide.
 
-For the reference sample please refer to res/scene.material.
+For the reference sample please refer to `res/scene.material`.
 
 ### .physics File
 
-The .physics file is used to define the rigid body objects within the scene. Collision objects are used to represent the geometry of the objects within your scene in the physics world. They serve as a definition of how each object interacts with other objects in the world. The physics system in gameplay supports rigid bodies, ghost objects and characters. The can be represented with shapes such as collision objects of type box, sphere, capsule, mesh and terrain height field. All complex rigid bodies should be defined in the .physics file. For more information on the .physics file please consult the gameplay Development Guide.
+The `.physics` file is used to define the rigid body objects within the scene. Collision objects are used to represent the geometry of the objects within your scene in the physics world. They serve as a definition of how each object interacts with other objects in the world. The physics system in gameplay supports rigid bodies, ghost objects and characters. The can be represented with shapes such as collision objects of type box, sphere, capsule, mesh and terrain height field. All complex rigid bodies should be defined in the `.physics` file. For more information on the `.physics` file please consult the gameplay Development Guide.
 
 For the reference sample please refer to res/scene.physics.
 
 ### .animation File
 
-The .animation file is used to define how you break up the animations of your scene into separate animation clips. We identify the animation by its ID and then namespace the clips we're going to define for the animation. At the very least for each clip definition you must include the 'begin' and the 'end' frame. Here we have also included the repeatCount property to specify how many times the animation clip should repeat. We have used the INDEFINITE flag for cycle animations like walk, and run, and a repeat once for one-off animations like jump. Additionally, you could define properties on the clip, such as speed.
+The `.animation` file is used to define how you break up the animations of your scene into separate animation clips. We identify the animation by its ID and then namespace the clips we're going to define for the animation. At the very least for each clip definition you must include the 'begin' and the 'end' frame. Here we have also included the repeatCount property to specify how many times the animation clip should repeat. We have used the INDEFINITE flag for cycle animations like walk, and run, and a repeat once for one-off animations like jump. Additionally, you could define properties on the clip, such as speed.
 
 ```
 animation boyAnimation
@@ -310,7 +310,7 @@ Finally, you can bring you can bring your animation clips into your game as foll
 _animation->createClips("res/boy.animation");
 ```
 
-For more information on the .animation file please consult the gameplay Development Guide.
+For more information on the `.animation` file please consult the gameplay Development Guide.
 
 ## Loading game content
 
@@ -321,7 +321,7 @@ Before we get into the actual code of the game, let's look at what we're trying 
 
 Pretty simple, right? To create the game, we'll follow the standard lifecycle used for any game: initialize, update, render and finalize. The gameplay library provides the underlying framework for your application, so all you need to worry about at runtime is overriding the appropriate functions and callbacks to handle inputs. These methods are called automatically by the gameplay library at the application's frame rate. This allows you, as the game developer, to cleanly separate code for both handling updates to your game state and to render/draw your games visuals using a variety of built-in graphics classes.
 
-The first thing you should do is subclass Game in CharacterGame.h :
+The first thing you should do is subclass Game in `CharacterGame.h` :
 
 ```
 class CharacterGame: public Game, public AnimationClip::Listener
@@ -364,7 +364,7 @@ void CharacterGame::initialize()
 }
 ```
 
-In this method, the first thing we do is load the .scene into the application using the `cene::load(const char*)` function. As stated earlier, the scene file contains the references to the gameplay binary to load, as well as the active camera, animations, material definitions, physics properties and various node attachments.
+In this method, the first thing we do is load the `.scene` into the application using the `cene::load(const char*)` function. As stated earlier, the scene file contains the references to the gameplay binary to load, as well as the active camera, animations, material definitions, physics properties and various node attachments.
 
 ```c++
 _scene = Scene::load("res/scene.scene");
@@ -376,7 +376,7 @@ In order for the player to have a viewport into the scene, we need to define a c
 _scene->getActiveCamera()->setAspectRatio((float)getWidth() / (float)getHeight());
 ```
 
-Next, we call `CharacterGame::initializeCharacter()`, where we obtain the PhysicsCharacter object for StevieGee along with the nodes for his mesh and his shadow. Then we store alpha parameter from StevieGee's material to allow us to draw him partially transparent when the camera is close up. Following that, we get the clips defined in boy.animation and load them into the `_animation` class variable. The last thing this method does is set the default animation to that defined by idle and sets it to play in an indefinite loop.
+Next, we call `CharacterGame::initializeCharacter()`, where we obtain the PhysicsCharacter object for StevieGee along with the nodes for his mesh and his shadow. Then we store alpha parameter from StevieGee's material to allow us to draw him partially transparent when the camera is close up. Following that, we get the clips defined in `boy.animation` and load them into the `_animation` class variable. The last thing this method does is set the default animation to that defined by idle and sets it to play in an indefinite loop.
 
 ```c++
 void CharacterGame::initializeCharacter()
@@ -409,7 +409,7 @@ void CharacterGame::initializeCharacter()
 
 The PhysicsCharacter class is a convenience class that is used to control the movement and collisions of a character model within a game. It interacts with the physics system to handle gravity or any collisions, as well as controlling the character's movements. For additional information on PhysicsCharacter please consult the gameplay Development Guide.
 
-Using the scene.scene file (see previous snippet) and the scene.physics file, we also define a collision object for the camera node. This will help position the camera so that it does not become occluded by a wall or some other object in the scene.
+Using the `scene.scene` file (see previous snippet) and the `scene.physics` file, we also define a collision object for the camera node. This will help position the camera so that it does not become occluded by a wall or some other object in the scene.
 
 ```
 ...
