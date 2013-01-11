@@ -28,7 +28,7 @@ Import the gameplay projects:
 * `Browse...`
 * Choose the base gameplay directory
 * Select all of the gameplay projects
-* Finish
+* `Finish`
 
 ## Set the Build Configuration (if using the simulator)
 
