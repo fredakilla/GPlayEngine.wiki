@@ -63,7 +63,7 @@ To make a mesh move, you need to give it a framework that defines which parts of
 
 You combine the character's mesh with the character's skeleton through a process called binding. Binding a skeleton to a mesh defines a controlling mechanism that is used to deform the mesh according to the bone and joint properties of the skeleton. This means that when StevieGee's arm moves, you'll get the vertices and sides of the polygons around his elbow stretching or contracting, giving the appearance of realism. Usually the modeling tool calculates the deformation as part of the animation process, but you can further tweak how it looks. One such adjustment is to switch between the techniques used for binding, such as rigid and smooth binding. Here we'll use smooth binding because it allows for more than one joint in the skeleton to influence each vertex in the mesh, giving you a more realistic mesh deformation.
 
-In Maya, the options used to smooth bind the skeleton to the mesh are located under the Animation view. Once in the Animation view, select both the model's mesh and skeleton. Then from the menu bar select Skin > Bind Skin > Smooth Bind and click the box next to Smooth Bind to bring up the Smooth Bind Options. To apply the bind, click the Bind Skin button in the Smooth Bind Options window.
+In Maya, the options used to smooth bind the skeleton to the mesh are located under the **Animation** view. Once in the **Animation** view, select both the model's mesh and skeleton. Then from the menu bar select `Skin > Bind Skin > Smooth Bind` and click the box next to **Smooth Bind** to bring up the Smooth Bind Options. To apply the bind, click the **Bind Skin** button in the **Smooth Bind Options** window.
 
 ![Smooth Bind Options](https://raw.github.com/wiki/blackberry/GamePlay/img/character/smooth_binding.png)
 
@@ -145,13 +145,13 @@ Two commonly used exchange formats for digital assets are FBX and COLLADA. FBX i
 
 ### FBX Export
 
-1)	If you don't already have the latest FBX plug-in for Maya, you will need to download and install it in order to export to FBX. Please go to http://www.autodesk.com/fbx-downloads to download and install it.
-2)	To export your scene to .fbx, click File > Export All or Export Selection
-3)	Change the Files of type: to FBX export. 
-4)	Ensure the following additional options are checked off:
-a)	Geometry > Triangulate
-b)	Geometry > Tangents and Binormals
-5)	Name your file, and click Export All.
+1. If you don't already have the latest FBX plug-in for Maya, you will need to download and install it in order to export to FBX. Please go to http://www.autodesk.com/fbx-downloads to download and install it.
+2. To export your scene to .fbx, click **File > Export All** or **Export Selection**
+3. Change the **Files of type:** to **FBX export**. 
+4. Ensure the following additional options are checked off:
+    - Geometry > Triangulate
+    - Geometry > Tangents and Binormals
+5. Name your file, and click **Export All**.
 
 ![Export FBX](https://raw.github.com/wiki/blackberry/GamePlay/img/character/export_fbx.png)
 
@@ -162,18 +162,18 @@ Using Maya 2012 or newer you can export using the native DAE_FBX Export.
 
 Using Maya 2011 or earlier you can use the OpenCOLLADA plug-in for Maya.
 
-1)	If you don't have the OpenCOLLADA plug-in for Maya, please go to http://opencollada.com/download.html and download and install the latest version of the plugin. To enable the plugin in Maya:
-a)	On the Window menu, click Settings/Preferences > Plug-in Manager.
-b)	Ensure the checkboxes for Loaded and Auto load are selected beside COLLADAMaya.mll
-2)	On the File menu, click Export All or Export Selection.
-3)	In the Files of type section, choose OpenCOLLADA.
-4)	In the options section, make sure the following options are selected:
-a)	Bake transforms
-b)	Triangulate
-c)	Polygon meshes
-d)	Joints and skin
-e)	Animations
-5)	Name your scene and click **Export All** or **Export Selection**.
+1. If you don't have the OpenCOLLADA plug-in for Maya, please go to http://opencollada.com/download.html and download and install the latest version of the plugin. To enable the plugin in Maya:
+    - On the Window menu, click Settings/Preferences > Plug-in Manager.
+    - Ensure the checkboxes for Loaded and Auto load are selected beside COLLADAMaya.mll
+2. On the File menu, click Export All or Export Selection.
+3. In the Files of type section, choose OpenCOLLADA.
+4. In the options section, make sure the following options are selected:
+    - Bake transforms
+    - Triangulate
+    - Polygon meshes
+    - Joints and skin
+    - Animations
+5. Name your scene and click **Export All** or **Export Selection**.
 
 ![Export COLLADA](https://raw.github.com/wiki/blackberry/GamePlay/img/character/export_collada.png)
 
@@ -309,7 +309,7 @@ Finally, you can bring you can bring your animation clips into your game as foll
 ```c++
 _animation->createClips("res/boy.animation");
 ```
-	
+
 For more information on the .animation file please consult the gameplay Development Guide.
 
 ## Loading game content
