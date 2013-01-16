@@ -36,7 +36,7 @@
  - [User Interface](https://github.com/blackberry/GamePlay/wiki/User-Interface)
  - [Scripting with Lua](https://github.com/blackberry/GamePlay/wiki/Scripting)
 
-## Samples
+## Tutorials
 - [Longboard Sample](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
 - [Spaceship Sample](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Spaceship)
 - [Character Sample](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Character)
