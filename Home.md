@@ -34,7 +34,7 @@
  - [Animation](https://github.com/blackberry/GamePlay/wiki/Animation)
  - [Audio](https://github.com/blackberry/GamePlay/wiki/Audio)
  - [User Interface](https://github.com/blackberry/GamePlay/wiki/User-Interface)
- - [Scripting with Lua](https://github.com/blackberry/GamePlay/wiki/Scripting)
+ - [Scripting with Lua](https://github.com/blackberry/GamePlay/wiki/Scripting with Lua)
 
 ## Tutorials
 - [Longboard](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
