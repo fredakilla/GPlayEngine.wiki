@@ -7,7 +7,7 @@
 
 ## References
 - [API Reference](http://gameplay3d.org/api.php)
-- [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.pdf) (PDF)
+- [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
 ## Setup
 - [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
