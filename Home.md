@@ -37,9 +37,9 @@
  - [Scripting with Lua](https://github.com/blackberry/GamePlay/wiki/Scripting)
 
 ## Tutorials
-- [Longboard Sample](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
-- [Spaceship Sample](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Spaceship)
-- [Character Sample](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Character)
+- [Longboard](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
+- [Spaceship](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Spaceship)
+- [Character](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Character)
 
 ## Contributing
 - [Contributor Agreement](https://github.com/blackberry/GamePlay/wiki/Contributing)
