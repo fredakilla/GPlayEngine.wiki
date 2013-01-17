@@ -36,7 +36,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 </tr>
 <tr>
   <td>Android 2.3+</td>
-  <td>Android NDK 7</td>
+  <td>Android NDK 8</td>
   <td>Windows 7, MacOS X</td>
 </tr>
 <tr>
