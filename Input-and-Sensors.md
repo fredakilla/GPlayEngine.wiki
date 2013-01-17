@@ -10,6 +10,7 @@ class MyGame : public Game
     void touchEvent(Touch::TouchEvent evt, int x, int y, unsigned int contactIndex);
     bool mouseEvent(Mouse::MouseEvent evt, int x, int y);
     void getAccelerometerValues(float* pitch, float* roll);
+    // ...
 };
 ```
 
