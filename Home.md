@@ -23,7 +23,7 @@
  - [Assets and authoring](https://github.com/blackberry/GamePlay/wiki/Assets-and-authoring)
  - [Game Class](https://github.com/blackberry/GamePlay/wiki/Game-Class)
  - [Input and sensors](https://github.com/blackberry/GamePlay/wiki/Input-and-Sensors)
- - [Text Rendering](https://github.com/blackberry/GamePlay/wiki/Text-Rendering)
+ - [Text and Fonts](https://github.com/blackberry/GamePlay/wiki/Text-and-Fonts)
  - [Sprites](https://github.com/blackberry/GamePlay/wiki/Sprites)
  - [Scene and Nodes](https://github.com/blackberry/GamePlay/wiki/Scene-and-Nodes)
  - [Model and Mesh](https://github.com/blackberry/GamePlay/wiki/Model-and-Mesh)
