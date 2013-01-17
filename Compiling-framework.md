@@ -30,9 +30,9 @@ To build the gameplay library, tools, and samples as well as write your own game
   <th align="left">Development environment</th>
 </tr>
 <tr>
-  <td>BlackBerry 10 and PlayBook OS 2.0</td>
+  <td>BlackBerry 10 and PlayBook</td>
   <td>BlackBerry Native SDK</td>
-  <td>Windows 7, MacOS X</td>
+  <td>Windows 7, MacOS X, Linux</td>
 </tr>
 <tr>
   <td>Android 2.3</td>
