@@ -14,7 +14,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 <tr>
   <td>Apple MacOS X</td>
   <td>Xcode 4</td>
-  <td>Mac OS X</td>
+  <td>MacOS X</td>
 </tr>
 <tr>
   <td>Ubuntu Linux 12</td>
@@ -108,7 +108,7 @@ The quickest way to get started using the gameplay framework and tools is to sim
 You could use:
 
 - Microsoft Visual Studio 2010 Express (or Professional) on a Windows
-- Xcode on Apple Mac OS X
+- Xcode on Apple MacOS X
 
 Just open either `gameplay.sln` or `gameplay.xcworkspace`.These solutions/workspaces are set up by default to build all the projects needed and to run the samples you have selected as active.
 
