@@ -27,17 +27,17 @@ To build the gameplay library, tools, and samples as well as write your own game
 <tr>
   <td>BlackBerry PlayBook OS 2.0</td>
   <td>BlackBerry Native SDK 2.0</td>
-  <td>Windows 7, Mac OS X</td>
+  <td>Windows 7, MacOSX</td>
 </tr>
 <tr>
   <td>Android 2.3</td>
   <td>Android NDK 7</td>
-  <td>Windows 7, Mac OS X</td>
+  <td>Windows 7, MacOSX</td>
 </tr>
 <tr>
   <td>iOS 5.1</td>
   <td>Xcode 4.3.2</td>
-  <td>Mac OS X</td>
+  <td>MacOSX</td>
 </tr>
 </table>
 
@@ -65,10 +65,6 @@ Included in the project repository are the following notable folder and files:
 <tr>
   <td>/gameplay-api</td>
   <td>Doxygen API Reference</td>
-</tr>
-<tr>
-  <td>/gameplay-docs</td>
-  <td>Documentation guides and tutorials</td>
 </tr>
 <tr>
   <td>/gameplay-encoder</td>
