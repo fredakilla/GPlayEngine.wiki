@@ -3,7 +3,7 @@
 ## Controlling a character!
 Object models are the building blocks of any game. They define how the game looks, and they're also fun to create. Sometimes though, you want to take your game to the next level. Adding animations and physics will allow you to put objects into your game that move realistically, adding depth and character to your game.
 
-<p align="center"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/character/character_playbook.png" alt="PlayBook with character screenshot" /></p>
+<p align="left"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/character/character_playbook.png" alt="PlayBook with character screenshot" /></p>
  
 This tutorial will show you how to create, animate, and control a character in a game. It will look at the key steps of the modeling pipeline, from creating a model in a design tool, animating it, and importing it into an application using the gameplay library (https://github.com/blackberry/gameplay). Gameplay provides tools and APIs that make the process of importing and controlling your fully realized model easy and effective. It is recommended that you read the gameplay Development Guide before following this tutorial.
 
