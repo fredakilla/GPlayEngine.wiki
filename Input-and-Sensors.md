@@ -59,10 +59,16 @@ Some platforms support gestures. `Game::isGestureSupported()` can be used to det
 
 You can call `Game::getAccelerometerValues()` and pass in pointers to parameters that will be populated with the current sensor values for the accelerometer.
 
-## Menu Event
-
-`Game::menuEvent` is called when a menu event occurs. Some platforms have a special menu event, such as swiping down from the top bevel on PlayBook.
-
 ## Gamepad
 
-TODO
+You can listen for Gamepad events via `Game::gamepadEvent(Gamepad* gamepad)`, this will return you a gamepad that has been connected or disconected which you can manage yourself. 
+You can also use a game.config file to define a virtual gamepad from a UI form that would typically be used on mobile devices. The form contains joystick and button controls with data bindings to the appropriate button mappings defined in an enumeration in the Gamepad class.
+
+Ex. game.config
+
+```c++
+gamepads
+{
+    form = res/common/gamepad.form
+}
+```
