@@ -16,7 +16,7 @@
 - [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
 - [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 
-
+<a name="Development_Guide"></a>
 ## Development Guide
  - [Overview](https://github.com/blackberry/GamePlay/wiki/Overview)
  - [Compiling framework](https://github.com/blackberry/GamePlay/wiki/Compiling-framework)
