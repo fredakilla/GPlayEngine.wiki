@@ -80,12 +80,16 @@ Included in the project repository are the following notable folder and files:
   <td>Lua script bindings generator tool</td>
 </tr>
 <tr>
-  <td>/gameplay-template</td>
-  <td>Game samples template project files</td>
-</tr>
-<tr>
   <td>/gameplay-samples</td>
   <td>Game samples</td>
+</tr>
+<tr>
+  <td>/gameplay-tests</td>
+  <td>Framework tests</td>
+</tr>
+<tr>
+  <td>/gameplay-template</td>
+  <td>Game samples template project files</td>
 </tr>
 <tr>
   <td>gameplay.xcworkspace</td>
@@ -107,7 +111,7 @@ The quickest way to get started using the gameplay framework and tools is to sim
 
 You could use:
 
-- Microsoft Visual Studio 2010 Express (or Professional) on a Windows
+- Microsoft Visual Studio 2010 Express or Professional on a Windows 7
 - Xcode on Apple MacOS X
 
 Just open either `gameplay.sln` or `gameplay.xcworkspace`.These solutions/workspaces are set up by default to build all the projects needed and to run the samples you have selected as active.
@@ -133,10 +137,10 @@ Now that you are up and running on one of the desktop environments, we recommend
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
 
 * [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
-* [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
-* [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOSX, iOS)
+* [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows 7)
+* [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
 * [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
-* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
+* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu 12)
 
 ## Mobile platform considerations
 
