@@ -2,7 +2,7 @@
 
 In this tutorial, we're going to have a close look at a sample game that simulates a longboard moving along the pavement. The application should take input from the player and provide some sort of visual and audible feedback. How would you design and build this game? Here, we'll discuss one approach.
 
-<p align="center"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/longboard_playbook.png" alt="Longboard screenshot" /></p>
+<p align="left"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/longboard_playbook.png" alt="Longboard screenshot" /></p>
 
 The Longboard sample uses the gameplay library, which is a set of C++ classes that are designed to help you get started creating native games for the tablet. Although the classes in the gameplay library are designed to make it particularly easy to create games for the tablet, they are also designed to make it easy to port your games to other platforms.
 
