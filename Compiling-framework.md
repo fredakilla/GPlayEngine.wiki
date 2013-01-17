@@ -35,7 +35,7 @@ To build the gameplay library, tools, and samples as well as write your own game
   <td>Windows 7, MacOS X, Ubuntu Linux 12</td>
 </tr>
 <tr>
-  <td>Android 2.3</td>
+  <td>Android 2.3+</td>
   <td>Android NDK 7</td>
   <td>Windows 7, MacOS X</td>
 </tr>
