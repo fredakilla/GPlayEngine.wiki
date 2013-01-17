@@ -12,9 +12,14 @@ To build the gameplay library, tools, and samples as well as write your own game
   <td>Windows 7</td>
 </tr>
 <tr>
-  <td>Apple Mac OS X</td>
+  <td>Apple MacOS X</td>
   <td>Xcode 4.3.2</td>
   <td>Mac OS X</td>
+</tr>
+<tr>
+  <td>Linux</td>
+  <td>Eclipse CDT</td>
+  <td>Ubuntu Linux 12</td>
 </tr>
 </table>
 
