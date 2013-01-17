@@ -16,7 +16,7 @@ You must convert the TrueType Font to a "GamePlay Binary File" and include the `
 
 **Note:** Pre-compiled versions of gameplay-encoder is available under [GamePlay/bin](https://github.com/blackberry/GamePlay/tree/master/bin).
 
-## Drawing a font at runtime
+## Drawing text with a Font
 
 ```c++
 void MyGame::initialize()
