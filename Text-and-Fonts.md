@@ -1,4 +1,6 @@
-The `gameplay::Font` class is used to draw 2D ASCII text. Unicode is currently not supported.
+The `gameplay::Font` class is used to draw 2D ASCII text. 
+
+**Note:** Unicode is currently not supported.
 
 ##Converting a TrueType font to a "GamePlay Bundle" file
 
