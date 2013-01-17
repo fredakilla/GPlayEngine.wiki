@@ -41,4 +41,4 @@ Use the `gameplay::Bundle` class from your C++ game source code to load your enc
 
 ## Release mode assets
 
-When releasing your game title, all of the images should be optimized and converted to the compressed texture format that is supported by OpenGL (ES). Audio should be encoded to save space on storage. 
+When releasing your game title, all of the images should be optimized and converted to the compressed texture format that is supported by OpenGL and OpenGL ES. Audio should be encoded to compressed OGG format to save space on storage to.
