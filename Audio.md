@@ -2,7 +2,7 @@ You can integrate 3-D audio into your game using the audio services supported by
 
 ## Creating an AudioSource
 
-An AudioSource can be created from audio files or from a `.audio` property file. Ogg audio files are compressed, so they use less memory than `.wav` files.
+An AudioSource can be created from audio files or from a `.audio` property file. You can either use`.ogg` audio files that are compressed and that use less memory. You can also use larger uncompressed PCM `.wav` files.
 
 ```c++
 AudioSource* wheelsSound = AudioSource::create("res/longboard.wav");
