@@ -26,7 +26,7 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 android.bat list targets
 ```
 
-This will print the available Android targets. Remember the id of the target you wish to target (such as Android 2.3.3). You will need the id in the next part.
+This will print the available Android targets. Remember the id of the target you wish to target (such as Android 2.3.3). You will need the id in the next part. Gameplay requires at least version 2.3.3.
 
 ```
 Available Android targets:
