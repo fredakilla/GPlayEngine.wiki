@@ -61,7 +61,7 @@ You can call `Game::getAccelerometerValues()` and pass in pointers to parameters
 
 ## Gamepad
 
-You can listen for Gamepad events via `Game::gamepadEvent(Gamepad* gamepad)`, this will return you a gamepad that has been connected or disconected which you can manage yourself. 
+You can listen for gamepad events via `Game::gamepadEvent(Gamepad* gamepad)`, this will return you a `gameplay::Gamepad` instance that has been connected or disconected which you can manage yourself. 
 You can also use a game.config file to define a virtual gamepad from a UI form that would typically be used on mobile devices. The form contains joystick and button controls with data bindings to the appropriate button mappings defined in an enumeration in the Gamepad class.
 
 Ex. game.config
