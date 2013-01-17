@@ -13,7 +13,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 </tr>
 <tr>
   <td>Apple MacOS X</td>
-  <td>Xcode 4.3.2</td>
+  <td>Xcode 4</td>
   <td>Mac OS X</td>
 </tr>
 <tr>
