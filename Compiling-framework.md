@@ -18,7 +18,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 </tr>
 <tr>
   <td>Linux</td>
-  <td>Eclipse CDT</td>
+  <td>CMake</td>
   <td>Ubuntu Linux 12</td>
 </tr>
 </table>
