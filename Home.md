@@ -5,10 +5,12 @@
 - [Website](http://gameplay3d.org)
 - [Forums](http://www.gameplay3d.org/forums/)
 
+<a name="References"></a>
 ## References
 - [API Reference](http://gameplay3d.org/api.php)
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
+<a name="Setup"></a>
 ## Setup
 - [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
@@ -36,11 +38,13 @@
  - [User Interface](https://github.com/blackberry/GamePlay/wiki/User-Interface)
  - [Scripting with Lua](https://github.com/blackberry/GamePlay/wiki/Scripting)
 
+<a name="Tutorials"></a>
 ## Tutorials
 - [Longboard](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
 - [Spaceship](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Spaceship)
 - [Character](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Character)
 
+<a name="Contributing"></a>
 ## Contributing
 - [Contributor Agreement](https://github.com/blackberry/GamePlay/wiki/Contributing)
 - [Developer Forks](https://github.com/blackberry/GamePlay/wiki/Developer Forks)
