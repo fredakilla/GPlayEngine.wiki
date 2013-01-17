@@ -45,9 +45,10 @@ void MyGame::finalize()
 }
 ```
 
-## Batching
+## Batching Glyphs and Words
 
-It is possible to call `Font::drawText()` multiple times between `Font::start()` and `Font::end()` in order to draw different text in different places with the same font.
+It is possible to call `Font::drawText()` multiple times between `Font::start()` and `Font::finish()` in order to draw different text in different places with the same font.
 
 ## Examples
+
 All of the samples use `Font::drawText()` to render the framerate.
