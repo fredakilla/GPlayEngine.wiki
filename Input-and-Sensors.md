@@ -5,10 +5,15 @@ By creating your game and extending `gameplay::Game`, you'll be able to add all 
 using namespace gameplay;
 class MyGame : public Game
 {
-    // ...
+    // Input events
     void keyEvent(Keyboard::KeyEvent evt, int key);
     void touchEvent(Touch::TouchEvent evt, int x, int y, unsigned int contactIndex);
     bool mouseEvent(Mouse::MouseEvent evt, int x, int y);
+    void gamepadEvent(Gamepad::GamepadEvent evt, Gamepad* gamepad);
+    
+    // Input methods
+    void displayKeyboard(bool display);
+    void registerGesture(Gesture::GestureEvent evt);
     void getAccelerometerValues(float* pitch, float* roll);
     // ...
 };
