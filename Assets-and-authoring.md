@@ -15,7 +15,7 @@ Although these formats are popular and have the widest support in tooling option
 The gameplay-encoder executable tool comes pre-built for Windows 7, MacOS X and Linux. They can be found in the `<gameplay-root>/bin folders`. The general usage is:
 
 ```
-gameplay-encoder <options> [file(s)]
+Usage: gameplay-encoder [options] <file(s)>
 ```
 
 ## Building gameplay-encoder
