@@ -17,9 +17,9 @@ To build the gameplay library, tools, and samples as well as write your own game
   <td>MacOS X</td>
 </tr>
 <tr>
-  <td>Ubuntu Linux 12</td>
+  <td>Linux Ubuntu 12</td>
   <td>CMake</td>
-  <td>Ubuntu Linux 12</td>
+  <td>Linux Ubuntu 12</td>
 </tr>
 </table>
 
@@ -32,7 +32,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 <tr>
   <td>BlackBerry 10 and PlayBook</td>
   <td>BlackBerry Native SDK</td>
-  <td>Windows 7, MacOS X, Ubuntu Linux 12</td>
+  <td>Windows 7, MacOS X, Linux Ubuntu 12</td>
 </tr>
 <tr>
   <td>Android 2.3+</td>
