@@ -40,7 +40,7 @@ To build the gameplay library, tools, and samples as well as write your own game
   <td>Windows 7, MacOS X</td>
 </tr>
 <tr>
-  <td>iOS 5</td>
+  <td>iOS 5+</td>
   <td>Xcode 4</td>
   <td>MacOS X</td>
 </tr>
