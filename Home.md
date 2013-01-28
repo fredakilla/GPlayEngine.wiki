@@ -7,7 +7,7 @@
 
 <a name="References"></a>
 ## References
-- [API Reference](http://gameplay3d.org/api.php)
+- [API Reference](http://blackberry.github.com/GamePlay/api/index.html)
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
 <a name="Setup"></a>
