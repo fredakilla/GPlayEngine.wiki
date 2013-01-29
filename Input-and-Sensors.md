@@ -61,14 +61,33 @@ You can call `Game::getAccelerometerValues()` and pass in pointers to parameters
 
 ## Gamepad
 
-You can listen for gamepad events via `Game::gamepadEvent(Gamepad* gamepad)`, this will return you a `gameplay::Gamepad` instance that has been connected or disconected which you can manage yourself. 
-You can also use a game.config file to define a virtual gamepad from a UI form that would typically be used on mobile devices. The form contains joystick and button controls with data bindings to the appropriate button mappings defined in an enumeration in the Gamepad class.
+You can listen for gamepad events via `Game::gamepadEvent(Gamepad::GamepadEvent evt, Gamepad* gamepad)`.  This will return you a pointer to a `gameplay::Gamepad` instance that has been connected or disconnected.  You can then poll the gamepad's state each frame within your game's `update()` method.
 
-Ex. game.config
+You can also use a game.config file to define one or more virtual gamepads from a UI form.  These virtual gamepads are typically used on mobile devices when a gamepad is not connected -- instead, a touch screen is used to interact with the form.  The form contains joystick and button controls with data bindings to the appropriate button mappings defined in the Gamepad class.
+
+Ex. within game.config:
 
 ```c++
-gamepads
+gamepad playerOne
 {
-    form = res/common/gamepad.form
+    form = res/common/gamepadP1.form
+}
+
+gamepad playerTwo
+{
+    form = res/common/gamepadP2.form
 }
 ```
+
+This will create two gamepads at startup.  A connected event will be triggered for each virtual gamepad when it is created.  Both the Character and Racer samples make use of gamepad events, using virtual gamepads if no physical device is available, so you can take a look at their source code to see how we're currently handling input.
+
+### Using XInput Gamepads in Windows
+
+Gamepad support in Windows is implemented using XInput.  By default, this functionality is not enabled, as building gameplay with XInput support turned on requires the [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812).  With that installed, you'll need to add a few things to the property pages of the 'gameplay' project.
+
+- Add USE_XINPUT to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`.
+- Under `Configuration Properties -> Librarian -> General`
+    - Add "XInput.lib" as an Additional Dependency
+    - Add the path to the DirectX SDK's "Lib\x86" directory (wherever you installed it) to Additional Library Directories.
+
+Once you've done that, you should receive connect and disconnect events from XInput-compatible controllers.  You can poll the state of these using the Gamepad class just as you would a virtual gamepad or a gamepad on any other platform.
