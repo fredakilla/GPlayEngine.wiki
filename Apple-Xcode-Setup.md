@@ -1,4 +1,4 @@
-Apple Xcode 4.5.2 (MaoOX X, iOS devices)
+Apple Xcode 4.5.2 (MacOS X, iOS devices)
 
 1. [Download and install Apple Xcode 4](https://developer.apple.com/xcode/)
 2. Open **gameplay.xcworkspace**.
