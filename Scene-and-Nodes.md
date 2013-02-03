@@ -37,6 +37,11 @@ There are a variety of components you can attach to the `gameplay::Node` class:
 </tr>
 
 <tr>
+  <td>gameplay::Terrain</td>
+  <td>Use to represent a height map based terrain.</td>
+</tr>
+
+<tr>
   <td>gameplay::AudioSource</td>
   <td>Use to represent a source where audio is being played from.</td>
 </tr>
