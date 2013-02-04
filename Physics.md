@@ -15,6 +15,7 @@ There are 3 types of collision objects:
 - PhysicsRigidBody
 - PhysicsGhostObject
 - PhysicsCharacter
+- PhyiscsVehicle
 
 ## PhysicsRigidBody
 
