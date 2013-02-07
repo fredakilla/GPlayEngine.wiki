@@ -68,7 +68,7 @@ Path: gameplay-samples
     ...
 ```
 
-## Adding the new project
+## Adding and running the new project
 
 ### Windows (Visual Studio)
 
