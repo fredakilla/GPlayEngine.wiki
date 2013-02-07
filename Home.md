@@ -40,6 +40,7 @@
 
 <a name="Tutorials"></a>
 ## Tutorials
+- [Creating a new project](https://github.com/blackberry/GamePlay/wiki/Creating-a-new-project)
 - [Longboard](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
 - [Spaceship](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Spaceship)
 - [Character](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Character)
