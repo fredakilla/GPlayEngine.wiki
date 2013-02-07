@@ -5,11 +5,6 @@
 - [Website](http://gameplay3d.org)
 - [Forums](http://www.gameplay3d.org/forums/)
 
-### How to search this wiki
-
-To search this wiki using Google, include this string in your search:
-[`site:https://github.com/blackberry/GamePlay/wiki`](http://www.google.ca/#hl=en&output=search&q=site:%2F%2Fhttps%3A%2F%2Fgithub.com%2Fblackberry%2FGamePlay%2Fwiki)
-
 <a name="References"></a>
 ## References
 - [API Reference](http://blackberry.github.com/GamePlay/api/index.html)
@@ -54,3 +49,8 @@ To search this wiki using Google, include this string in your search:
 ## Contributing
 - [Contributor Agreement](https://github.com/blackberry/GamePlay/wiki/Contributing)
 - [Developer Forks](https://github.com/blackberry/GamePlay/wiki/Developer Forks)
+
+## How to search this wiki
+
+To search this wiki using Google, include this string in your search:
+[`site:https://github.com/blackberry/GamePlay/wiki`](http://www.google.ca/#hl=en&output=search&q=site:%2F%2Fhttps%3A%2F%2Fgithub.com%2Fblackberry%2FGamePlay%2Fwiki)
