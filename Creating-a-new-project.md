@@ -68,18 +68,20 @@ Path: gameplay-samples
     ...
 ```
 
-## Windows (Visual Studio)
+## Adding the new project
+
+### Windows (Visual Studio)
 
 The simplest way to run the project on Windows is to add the Visual Studio project to the existing `gameplay.sln` solution, set the "gameplay" project as a dependency (right-click on the new project, click "Project Dependencies…", and select the "gameplay" project), and then build and run.
 
-## BlackBerry (Momentics)
+### BlackBerry (Momentics)
 
 Similarly, the easiest way to run the project on BlackBerry is import the new project into a QNX Momentics IDE workspace that already contains the gameplay project, set the "gameplay" project as a dependency (right-click the new project, click "Properties", go to "Project References", and select the "gameplay" project), and then build and run. (Note: make sure that both projects are set to the same Build Configuration.) 
 
-## Mac (Xcode)
+### Mac (Xcode)
 
 To run the project on Mac, simply open the Xcode project and build and run.
 
-## Android
+### Android
 
 To run the project on Android from Windows, use the steps described above for running the samples.
