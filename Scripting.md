@@ -159,7 +159,7 @@ The following instructions detail how to generate Lua script bindings for your o
 3. Create a 'lua' folder inside your source folder.
 4. Run gameplay-luagen using the following command (make sure you have a trailing '/' for the output directory (second) parameter):
 ```
-path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml path-to-your-source/lua/ <your-project-name-here>
+path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml/ path-to-your-source/lua/ <your-project-name-here>
 ```
 Note: the parameter <your-project-name-here> is used as the namespace that the bindings are generated within. This can be anything you want except for "gameplay".
 5. Ensure that your project has `path-to-gameplay/gameplay/src/lua` in its include path.
