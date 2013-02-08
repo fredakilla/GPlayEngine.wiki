@@ -23,6 +23,8 @@ A rigid body is an idealized, infinitely hard, non-deformable solid object. Rigi
 
 A PhysicsRigidBody can be set to be a kinematic rigid body. A kinematic rigid body is an object that is not simulated by the physics system, and instead has its transform driven manually.
 
+A note regarding the **mass** of a rigid body: In GamePlay, a mass value of zero causes the object to be immovable. This value is reserved by the underlying physics engine for making objects static, (albeit admittedly counter-intuitive).
+
 ### Create a PhysicsRigidBody
 
 To create a rigid body, first you need to know what kind of shape you want to simulate. The physics system supports boxes, spheres, meshes, capsules, and terrain height fields. For basic shapes, such as boxes and spheres, you can programmatically create the rigid bodies by calling `Node::setCollisionObject()` and passing in the desired shape type.
