@@ -165,3 +165,13 @@ Note: the parameter <your-project-name-here> is used as the namespace that the b
 5. Ensure that your project has `path-to-gameplay/gameplay/src/lua` in its include path.
 6. Add the generated Lua script bindings (.h/.cpp) files from path-to-your-source/lua to your project.
 7. Compile and run - now you can use your own classes from Lua scripts.
+
+## Disabling the lua bindings
+
+You can disable the lua bindings by adding the `#define` directive `NO_LUA_BINDINGS` and deleting the directory `gameplay/src/lua`.
+
+* Add `NO_LUA_BINDINGS` to the Preprocessor Definitions for the gameplay project
+* Delete `gameplay/src/lua`
+* Remove `gameplay/src/lua` from your project (in Visual Studio and/or Xcode)
+
+This will prevent the gameplay lua binding functions from being registered on startup. However, lua will still be running. If you want to completely remove lua, you can remove `_lua = luaL_newstate();` from `ScriptController.cpp` and resolve any compilation errors.
