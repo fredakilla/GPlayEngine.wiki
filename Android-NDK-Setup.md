@@ -100,3 +100,17 @@ If your program crashed then the log file will contain the stack trace without s
 ```html
 ndk-stack -sym C:\Git\gaming\GamePlay\gameplay-samples\sample00-mesh\android\obj\local\armeabi -dump d:\logcat.txt
 ```
+
+<a name="How_to_build_in_ARM_mode"></a>
+## How to build in ARM mode (instead of thumb mode)
+
+- Open `Android.mk` in [`gameplay/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/gameplay/android/jni/Android.mk)
+- Open `Android.mk` in each of the games you want to compile in ARM mode. 
+    
+    (Example: [`gameplay-samples/sample00-mesh/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/gameplay-samples/sample00-mesh/android/jni/Android.mk))
+- Below `LOCAL_STATIC_LIBRARIES`, add the following line:
+    ```
+    LOCAL_ARM_MODE := arm
+    ```
+
+Note: You will have to re-run android.bat update (....) to update the build settings.
