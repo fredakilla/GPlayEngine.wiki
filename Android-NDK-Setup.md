@@ -84,3 +84,19 @@ If `ant debug install` does not work, ensure your device is being detected prope
 ### Android NDK permissions errors
 If you see an error like `./obj/local/armeabi/libpng.a: No such file: Permission denied`, make sure that the `*.a` files have read permission by running:
 `chmod +r obj/local/armeabi/*.a`
+
+<a name="Debugging"></a>
+### Debugging
+Use `logcat` to capture the log file from the device.
+
+```
+adb logcat -d > logcat.txt
+```
+
+If your program crashed then the log file will contain the stack trace without symbols. Use `ndk-stack` to make the stack trace readable.
+
+`-sym` points to the directory that contains the symbols while `-dump` points to the log file.
+
+```html
+ndk-stack -sym C:\Git\gaming\GamePlay\gameplay-samples\sample00-mesh\android\obj\local\armeabi -dump d:\logcat.txt
+```
