@@ -85,7 +85,7 @@ This will create two gamepads at startup.  A connected event will be triggered f
 
 Gamepad support in Windows is implemented using XInput.  By default, this functionality is not enabled, as building gameplay with XInput support turned on requires the [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812).  With that installed, you'll need to add a few things to the property pages of the 'gameplay' project.
 
-- Add `USE_XINPUT` to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`.
+- Add `USE_XINPUT` to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`
 - Under `Configuration Properties -> Librarian -> General`
     - Add `XInput.lib` as an Additional Dependency
     - Add the path to the DirectX SDK's `Lib\x86` directory (wherever you installed it) to Additional Library Directories. 
