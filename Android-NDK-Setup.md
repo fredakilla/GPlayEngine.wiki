@@ -113,4 +113,4 @@ ndk-stack -sym C:\Git\gaming\GamePlay\gameplay-samples\sample00-mesh\android\obj
     LOCAL_ARM_MODE := arm
     ```
 
-Note: You will have to re-run android.bat update (....) to update the build settings.
+Note: You will have to re-run android.bat update (....) to update the build settings. ([More information](http://www.gameplay3d.org/forums/viewtopic.php?f=7&t=464))
