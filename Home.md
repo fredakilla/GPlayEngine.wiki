@@ -10,6 +10,9 @@
 - [API Reference](http://blackberry.github.com/GamePlay/api/index.html)
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
+## External Dependencies
+- [Installing the Cross-platform Dependencies](Installing-the-Cross-platform-Dependencies)
+
 <a name="Setup"></a>
 ## Setup
 - [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
