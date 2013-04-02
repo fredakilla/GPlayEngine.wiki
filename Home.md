@@ -11,7 +11,7 @@
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
 ## External Dependencies
-- [Installing the Cross-platform Dependencies](Installing-the-Cross-platform-Dependencies)
+- [Installing the Cross-platform Dependencies](wiki/Installing-the-Cross-platform-Dependencies)
 
 <a name="Setup"></a>
 ## Setup
