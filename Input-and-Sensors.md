@@ -59,6 +59,12 @@ Some platforms support gestures. `Game::isGestureSupported()` can be used to det
 
 You can call `Game::getAccelerometerValues()` and pass in pointers to parameters that will be populated with the current sensor values for the accelerometer.
 
+Despite its name, implementations of `Game::getAccelerometerValues()` on the various platforms are
+at liberty to utilize data from other sensors as well. Gyro data may be incorporated _in fusion with_ accelerometer data to improve transient response for a better indication of device orientation.
+Therefore `Game::getAccelerometerValues()` is to be used as an indicator of device orientation
+rather than strictly net acceleration. For games that need to distinguish between acceleration
+and device rotation rate, the current plan is to introduce separate functions for each.
+
 ## Gamepad
 
 You can listen for gamepad events via `Game::gamepadEvent(Gamepad::GamepadEvent evt, Gamepad* gamepad)`.  This will return you a pointer to a `gameplay::Gamepad` instance that has been connected or disconnected.  You can then poll the gamepad's state each frame within your game's `update()` method.
