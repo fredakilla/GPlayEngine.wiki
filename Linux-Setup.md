@@ -1,6 +1,7 @@
 ### Ubuntu 12
 ```
-sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev
+sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev curl
+./install.sh
 mkdir build
 cd build
 cmake ..
