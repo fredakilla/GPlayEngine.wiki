@@ -7,3 +7,8 @@ cd build
 cmake ..
 make
 ```
+
+### How to install git on Ubuntu
+```
+sudo apt-get install git
+```
