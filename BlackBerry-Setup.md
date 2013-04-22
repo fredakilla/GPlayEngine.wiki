@@ -2,6 +2,12 @@ This page explains how to setup the BlackBerry Native SDK in order to compile ga
 
 Read the official [BlackBerry Native SDK Getting Started Guide](http://developer.blackberry.com/native/documentation/bb10/getting_started.html) if you get stuck.
 
+## Install the Cross-platform Dependencies
+
+If you are building from the 'next' branch, you will have to download the dependencies separately. 
+
+* [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
+
 ## Download the SDK
 
 Available for [Windows](http://developer.blackberry.com/native/download/?os=windows#blackberry10), [Mac](http://developer.blackberry.com/native/download/?os=mac#blackberry10) and [Linux](http://developer.blackberry.com/native/download/?os=linux#blackberry10).
@@ -28,6 +34,7 @@ Import the gameplay projects:
 * `Browse...`
 * Choose the base gameplay directory
 * Select all of the gameplay projects
+* Do not select `Copy projects into workspace`
 * `Finish`
 
 ## Set the Build Configuration (if using the simulator)
