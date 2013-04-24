@@ -8,7 +8,6 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 
 ### Install the Android NDK
 1. [Download and install the Android NDK](http://developer.android.com/tools/sdk/ndk/index.html).
-1. [Follow these instructions](http://developer.android.com/tools/sdk/ndk/overview.html).
 1. Make sure `<android-ndk-path>` is added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 ### Install Apache Ant
