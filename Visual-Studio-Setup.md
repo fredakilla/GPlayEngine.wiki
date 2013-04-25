@@ -1,6 +1,6 @@
 This page explains how to compile the gameplay samples using Windows 7 and Visual Studio 2010 Express or Profession. Visual Studio 2012 is currently not supported.
 
-## Install Visual Studio 2010 Express or Professional
+## Install Visual Studio 2010 Express
 - [Install Visual C++ Express 2010](http://www.microsoft.com/visualstudio/eng/downloads#d-2010-express)
 
 ## Building
