@@ -8,11 +8,14 @@ from the top-level directory of your GamePlay repository:
 
     install.bat
 
-### Installing on Mac or Linux
-To install the dependencies on Mac or Linux, run the following
+### Installing on Mac
+To install the dependencies on Mac, run the following
 from the top-level directory of your GamePlay repository:
 
     ./install.sh
+
+### Installing on Linux
+See [Linux Setup](Linux-Setup).
 
 ### Details
 These scripts will create 2 new folders called `bin` and `external-deps`.
@@ -30,4 +33,3 @@ On Windows:
 On Mac and Linux:
 
     ./install.sh branchname
-
