@@ -22,10 +22,10 @@ These scripts will create 2 new folders called `bin` and `external-deps`.
 The scripts use HTTP to download a ZIP archive and extract the contents
 into the appropriate folders.
 
-At the time of writing, these scripts exist in the `next` branch only and
-will get merged into `master` with the upcoming release.
-By default, the script downloads the ZIP archive for the current branch
-(`next`). To override this, specify the branch name argument as follows.
+At the time of writing, these scripts exist in the `next` branch and have now been
+merged into `master` as part of the 1.7.0 release.
+By default, the script downloads the ZIP archive for the current branch.
+To override this, specify the branch name argument as follows.
 On Windows:
 
     install.bat branchname
