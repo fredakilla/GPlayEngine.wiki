@@ -4,7 +4,7 @@ Read the official [BlackBerry Native SDK Getting Started Guide](http://developer
 
 ## Install the Cross-platform Dependencies
 
-If you are building from the 'next' branch, you will have to download the dependencies separately. 
+Before you get started you will have to download the dependencies separately. 
 
 * [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
 
