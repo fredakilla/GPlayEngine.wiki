@@ -14,7 +14,7 @@
 - [Installing the Cross-platform Dependencies](wiki/Installing-the-Cross-platform-Dependencies)
 
 <a name="Setup"></a>
-## Setup
+## Setup Development Environment
 - [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
 - [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
