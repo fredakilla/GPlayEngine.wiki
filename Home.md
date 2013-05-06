@@ -10,7 +10,7 @@
 - [API Reference](http://blackberry.github.com/GamePlay/api/index.html)
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
-## External Dependencies
+## Setup External Dependencies
 - [Installing the Cross-platform Dependencies](wiki/Installing-the-Cross-platform-Dependencies)
 
 <a name="Setup"></a>
