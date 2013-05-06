@@ -2,7 +2,7 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
 
-### Ubuntu 12
+## Ubuntu 12
 Run the following from the top-level directory of your GamePlay repository:
 ```
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev curl
@@ -13,7 +13,7 @@ cmake ..
 make
 ```
 
-### How to install git on Ubuntu
+## How to install git on Ubuntu
 ```
 sudo apt-get install git
 ```
