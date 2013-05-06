@@ -8,7 +8,7 @@ Before you get started you will have to download the dependencies separately.
 
 * [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
 
-## Download the SDK
+## Download the BlackBerry Native SDK
 
 Available for [Windows](http://developer.blackberry.com/native/download/?os=windows#blackberry10), [Mac](http://developer.blackberry.com/native/download/?os=mac#blackberry10) and [Linux](http://developer.blackberry.com/native/download/?os=linux#blackberry10).
 
