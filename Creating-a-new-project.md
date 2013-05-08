@@ -62,7 +62,7 @@ Class name: TestGame
    a project folder named test will also
    be created inside this folder.
  
-Path: gameplay-samples
+Path: samples
  
     1 file copied.
     ...
