@@ -1,4 +1,6 @@
-This page explains how to compile the gameplay samples using Windows 7 and Visual Studio 2010 Express or Professional. Visual Studio 2012 is now use in the next branch.
+This page explains how to compile the gameplay samples using Windows 7 and Visual Studio 2010 Express or Professional. 
+
+Note: Visual Studio 2012 is now use in the next branch.
 
 ## Install the Cross-platform Dependencies
 Before you get started you will have to download the dependencies separately:
