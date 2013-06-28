@@ -16,9 +16,9 @@ Available for [Windows](http://developer.blackberry.com/native/download/?os=wind
 * [Download BlackBerry 10 Native SDK](http://developer.blackberry.com/native/download/)
 * (Optional) Download the BlackBerry 10 Simulator
 
-### For PlayBook: Install the BlackBerry PlayBook Native SDK 2.1
-* [Download BlackBerry Native SDK 2.1](http://developer.blackberry.com/native/download/#playbook)
-* (Optional) Download the BlackBerry Tablet Simulator 2.1
+### For PlayBook: Install the BlackBerry PlayBook Native SDK
+* [Download BlackBerry Native SDK](http://developer.blackberry.com/native/download/#playbook)
+* (Optional) Download the BlackBerry Tablet Simulator
 
 ## Get code signing keys and debug tokens
 Before you can deploy your game onto a device, you need to get signing keys. 
