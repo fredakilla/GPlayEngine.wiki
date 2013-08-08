@@ -25,6 +25,8 @@ Before you get started you will have to download the dependencies separately:
 
 ## Troubleshooting
 
+<img align="right" src="https://raw.github.com/wiki/blackberry/GamePlay/img/setup/StartUpProject.png" alt="Set as StartUp Project" />
+
 ### Unable to start program
 
 `Unable to start program 'C:\Git\gaming\GamePlay\windows\x86\Release\gameplay.lib'`
