@@ -20,3 +20,15 @@ Before you get started you will have to download the dependencies separately:
 - Right click the sample you want to run
 - `Set as StartUp Project`
 - `Debug > Start Debugging` (F5)
+
+***
+
+## Troubleshooting
+
+### Unable to start program
+
+`Unable to start program 'C:\Git\gaming\GamePlay\windows\x86\Release\gameplay.lib'`
+
+This error occurs when the gameplay library is set as the StartUp Project.
+
+To fix this, right click on of the application projects like `sample-browser` to choose `Set as StartUp Project.`
