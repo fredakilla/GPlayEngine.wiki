@@ -33,7 +33,7 @@ Before you get started you will have to download the dependencies separately:
 
 This error occurs when the gameplay library is set as the StartUp Project.
 
-To fix this, right click on one of the application projects like `sample-browser` and choose `Set as StartUp Project.`
+To fix this, right click on one of the application projects like `sample-browser` and choose `Set as StartUp Project`.
 
 ### I get an assertion failure when I run an exe directly but it works in Visual Studio
 
