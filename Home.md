@@ -1,6 +1,6 @@
 # GamePlay Wiki
 
-<img align="right" src="https://raw.github.com/wiki/blackberry/GamePlay/img/logo.png" alt="gameplay" />
+<img align="right" src="https://raw.github.com/wiki/blackberry/GamePlay/img/logo.png" alt="gameplay3d" />
 
 - [Website](http://gameplay3d.org)
 - [Forums](http://www.gameplay3d.org/forums/)
@@ -15,9 +15,9 @@
 
 <a name="Setup"></a>
 ## Setup Development Environment
-- [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
 - [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
+- [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
 - [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Linux)
 - [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 
