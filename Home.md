@@ -17,9 +17,9 @@
 ## Setup Development Environment
 - [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
-- [BlackBerry](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
+- [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
 - [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Linux)
-- [Android](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
+- [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 
 <a name="Development_Guide"></a>
 ## Development Guide
@@ -44,7 +44,6 @@
 <a name="Tutorials"></a>
 ## Tutorials
 - [Creating a new project](https://github.com/blackberry/GamePlay/wiki/Creating-a-new-project)
-- [Longboard](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Longboard)
 - [Spaceship](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Spaceship)
 - [Character](https://github.com/blackberry/GamePlay/wiki/Tutorial:-Character)
 
