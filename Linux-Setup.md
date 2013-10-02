@@ -5,7 +5,7 @@ sudo apt-get install git
 ## Install the Cross-platform Dependencies
 Before you get started you will have to download the dependencies separately:
 * [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
-
+```
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev curl
 ./install.sh
 ```
@@ -13,10 +13,8 @@ sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libop
 ## Building on Ubuntu
 Run the following from the top-level directory of your GamePlay repository:
 ```
-
 mkdir build
 cd build
 cmake ..
 make
 ```
-
