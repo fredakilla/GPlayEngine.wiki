@@ -19,3 +19,10 @@ cd build
 cmake ..
 make
 ```
+
+## Running a sample (Ex. sample-browser)
+Run the following from the top-level directory of your GamePlay repository:
+```
+cd build/sample/browser
+./sample-browser
+```
