@@ -62,7 +62,7 @@ id: 3 or "android-13"
 ## Building a sample game
 1. Open the Cygwin terminal.
 1. Change directory to
-`<gameplay-root/gameplay-samples/sampleXX-XXXXX>/android`
+`<gameplay-root/samples/sample-XXXXX>/android`
 1. Run this command to generate the needed files to build the project: 
 
     `android.bat update project -t 1 -p . -s`
@@ -76,7 +76,7 @@ id: 3 or "android-13"
 Make sure developer mode is enabled and USB debugging is turned on.
 
 1. Change directory to
-`<gameplay-root/gameplay-samples/sampleXX-XXXXX>/android`
+`<gameplay-root/samples/sample-XXXXX>/android`
 1. Install the app: `ant debug install`
 
 ## Troubleshooting
@@ -101,7 +101,7 @@ If your program crashed then the log file will contain the stack trace without s
 `-sym` points to the directory that contains the symbols while `-dump` points to the log file.
 
 ```html
-ndk-stack -sym C:\Git\gaming\GamePlay\gameplay-samples\sample00-mesh\android\obj\local\armeabi -dump d:\logcat.txt
+ndk-stack -sym C:\Git\gaming\GamePlay\samples\sample-mesh\android\obj\local\armeabi -dump d:\logcat.txt
 ```
 
 <a name="How_to_build_in_ARM_mode"></a>
@@ -110,7 +110,7 @@ ndk-stack -sym C:\Git\gaming\GamePlay\gameplay-samples\sample00-mesh\android\obj
 - Open `Android.mk` in [`gameplay/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/gameplay/android/jni/Android.mk)
 - Open `Android.mk` in each of the games you want to compile in ARM mode. 
     
-    (Example: [`gameplay-samples/sample00-mesh/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/gameplay-samples/sample00-mesh/android/jni/Android.mk))
+    (Example: [`gameplay-samples/sample00-mesh/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/samples/sample-mesh/android/jni/Android.mk))
 - Below `LOCAL_STATIC_LIBRARIES`, add the following line:
     ```
     LOCAL_ARM_MODE := arm
