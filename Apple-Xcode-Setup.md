@@ -2,7 +2,7 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
 
-## Apple Xcode 5.0 (MacOS X, iOS devices)
+## Apple Xcode 5.0 (MacOS X, iOS)
 
 1. [Download and install Apple Xcode 5](https://developer.apple.com/xcode/)
 2. Open **gameplay.xcworkspace**.
