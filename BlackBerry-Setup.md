@@ -19,10 +19,7 @@ Available for [Windows](http://developer.blackberry.com/native/download/?os=wind
 ## Get code signing keys and debug tokens
 Before you can deploy your game onto a device, you need to get signing keys. 
 
-* Read the [Getting Started Guide](http://developer.blackberry.com/native/documentation/bb10/getting_started.html) for the full instructions. 
-* Request signing keys using the [BlackBerry Keys Order Form](https://www.blackberry.com/SignedKeys/codesigning.html).
-
-Signing keys are not required to deploy to the simulator.
+* Read the [Getting Started Guide](http://developer.blackberry.com/native/documentation/core/getting_started.html) for the full instructions. 
 
 ## Run the Momentics IDE
 Import the gameplay projects: 
@@ -30,7 +27,7 @@ Import the gameplay projects:
 * `Browse...`
 * Choose the base gameplay directory
 * Select all of the gameplay projects
-* Do not select `Copy projects into workspace`
+* Do **not** select `Copy projects into workspace`
 * `Finish`
 
 ## Set the Build Configuration (if using the simulator)
