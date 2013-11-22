@@ -18,18 +18,4 @@ from the top-level directory of your GamePlay repository:
 See [Linux Setup](Linux-Setup).
 
 ### Details
-These scripts will create 2 new folders called `bin` and `external-deps`.
-The scripts use HTTP to download a ZIP archive and extract the contents
-into the appropriate folders.
-
-At the time of writing, these scripts exist in the `next` branch and have now been
-merged into `master` as part of the 1.7.0 release.
-By default, the script downloads the ZIP archive for the current branch.
-To override this, specify the branch name argument as follows.
-On Windows:
-
-    install.bat branchname
-
-On Mac and Linux:
-
-    ./install.sh branchname
+These scripts no longer take any parameters for the branch name and the proper gameplay-deps.zip is now associated in github as a release attachment zip file.
