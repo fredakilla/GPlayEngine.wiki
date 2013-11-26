@@ -1,4 +1,4 @@
-To create a new cross-platform game project, run the script `newproject`:
+To create a new cross-platform game project, run the script `newproject` from the repo root:
 - [newproject.bat](https://github.com/blackberry/GamePlay/blob/master/newproject.bat) (on Windows) 
 - [newproject.sh](https://github.com/blackberry/GamePlay/blob/master/newproject.sh) (on Mac or Linux). 
 
