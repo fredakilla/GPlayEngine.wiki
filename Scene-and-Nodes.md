@@ -57,18 +57,16 @@ A typical flow will have you loading/building a large scene representing all the
 
 ## Exporting a 3-D scene from Autodesk Maya/Max
 
-If you want to export 3-D scenes, use the native FBX Export (for FBX) or DAE_FBX Export (for COLLADA).
+If you want to export 3-D scenes, use the native FBX Export (for FBX).
 
 ![Seymour model in Maya](img/maya_seymour.jpg)
 
 ## Exporting a 3-D scene from Blender
 
-Blender supports exporting to the COLLADA and FBX file formats.
+Blender supports exporting to FBX file format.
 
 - `File > Export > Autodesk FBX (.fbx)`
-- `File > Export > COLLADA (.dae)`
 
-If you run into problems when using COLLADA files from Blender, try re-importing the COLLADA file back into Blender or Maya software to see if there is a problem with the exported model.
 
 ## Binary encoding a scene
 
@@ -80,10 +78,10 @@ Usage: gameplay-encoder [options] <filepath>
 
 **Example**
 
-Convert the COLLADA file duck.dae into gameplay binary file duck.gpb.
+Convert the FBX file duck.fbx into gameplay binary file duck.gpb.
 
 ```bash
-gameplay-encoder duck.dae
+gameplay-encoder duck.fbx
 ```
 
 ## Encoding an FBX file
