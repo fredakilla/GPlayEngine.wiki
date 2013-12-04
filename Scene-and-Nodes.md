@@ -144,7 +144,7 @@ void MyGame::render(float elapsedTime)
     clear(CLEAR_COLOR_DEPTH, Vector4::zero(), 1.0f, 0);
  
     // Visit all the nodes in the scene, drawing the models/mesh.
-    _scene->visit(this, &MeshGame::drawScene);
+    _scene->visit(this, &MyGame::drawScene);
 }
  
 bool MyGame::drawScene(Node* node, void* cookie)
