@@ -86,7 +86,7 @@ gameplay-encoder duck.fbx
 
 ## Encoding an FBX file
 
-To convert an FBX file to a gameplay binary file, you must install the FBX SDK and set the preprocessor directive USE_FBX. See the instructions in the [gameplay-encoder README on GitHub](https://github.com/blackberry/GamePlay/tree/master/gameplay-encoder).
+To convert an FBX file to a gameplay binary file, you must install the FBX SDK and set the preprocessor directive USE_FBX. See the instructions in the [gameplay-encoder README on GitHub](https://github.com/blackberry/GamePlay/tree/master/tools/encoder).
 
 ## Loading a scene
 
