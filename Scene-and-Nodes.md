@@ -38,13 +38,19 @@ There are a variety of components you can attach to the `gameplay::Node` class:
 
 <tr>
   <td>gameplay::Terrain</td>
-  <td>Use to represent a height map based terrain.</td>
+  <td>Used to represent a height map based terrain.</td>
 </tr>
 
 <tr>
   <td>gameplay::AudioSource</td>
-  <td>Use to represent a source where audio is being played from.</td>
+  <td>Used to represent a source where audio is being played from.</td>
 </tr>
+
+<tr>
+  <td>gameplay::Form</td>
+  <td>Used to represent a user interface that can be in a scene.</td>
+</tr>
+
 </table>
 
 A typical flow will have you loading/building a large scene representing all the components needed in the game level. This is done once during `Game::initialize()`. For every call to the `Game::update()` method, the code will update changes to the nodes and attached components based on events such as user input . Then the application will traverse the scene and render the parts in the scene that are visible from scene's active camera.
