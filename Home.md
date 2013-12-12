@@ -18,8 +18,8 @@
 - [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
 - [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Linux)
-- [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
 - [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
+- [BlackBerry NDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
 
 <a name="Development_Guide"></a>
 ## Development Guide
