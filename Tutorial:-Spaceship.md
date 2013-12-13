@@ -720,4 +720,4 @@ After you've run the game a few times, try changing a few things in the code. Se
 - Use different shaders and textures to mix up the look of the game.
 - Explore the different types of inputs (for example, inverting the controls can provide a different challenge or using a finger press can stop the spaceship completely). 
 
-**Source Code:** [sample02-spaceship](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample02-spaceship/src)
+**Source Code:** [sample-spaceship](https://github.com/blackberry/GamePlay/tree/master/samples/spaceship/src)
