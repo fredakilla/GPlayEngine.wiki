@@ -1,4 +1,4 @@
-To build the gameplay library, tools, and samples as well as write your own games, you will have to install and use the platform specific tools listed. 
+To build the gameplay library, tools, and samples as well as write your own games, you will have to install and use the platform specific tools. 
 
 ## Install the Cross-platform Dependencies
 Before you get started you will have to download the dependencies separately:
