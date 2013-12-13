@@ -22,10 +22,6 @@ Usage: gameplay-encoder [options] <file(s)>
 
 Even though the gameplay-encoder tool comes pre-built, you make want to customize it and built it again yourself. To build the gameplay-encoder project, open the gameplay-encoder project in Visual Studio or XCode and build the executable. 
 
-## Building support for the FBX format
-
-Although the FBX format is supported by the gameplay-encoder tools, FBX is not allowed to be re-distributed as part of our framework. However, it is free for you to use. Simply download the [FBX SDK](http://usa.autodesk.com/fbx/) and then re-build the code in the gameplay-encoder using the USE_FBX preprocessor directive and ensure that you include the header and library paths in the project to the FBX SDK paths. [README.md in the gameplay-encoder](https://github.com/blackberry/GamePlay/blob/master/tools/encoder/README.md) directory explains how to compile with FBX enabled.
-
 ## Content pipeline
 
 The content pipeline for fonts and scenes works like this:
