@@ -30,9 +30,9 @@ To build the gameplay library, tools, and samples as well as write your own game
   <th align="left">Development environment</th>
 </tr>
 <tr>
-  <td>BlackBerry 10</td>
-  <td>BlackBerry NDK</td>
-  <td>Windows 7, MacOS X, Linux Ubuntu</td>
+  <td>iOS</td>
+  <td>Xcode</td>
+  <td>MacOS X</td>
 </tr>
 <tr>
   <td>Android</td>
@@ -40,9 +40,9 @@ To build the gameplay library, tools, and samples as well as write your own game
   <td>Windows 7, MacOS X</td>
 </tr>
 <tr>
-  <td>iOS</td>
-  <td>Xcode</td>
-  <td>MacOS X</td>
+  <td>BlackBerry 10</td>
+  <td>BlackBerry NDK</td>
+  <td>Windows 7, MacOS X, Linux Ubuntu</td>
 </tr>
 </table>
 
