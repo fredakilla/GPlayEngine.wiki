@@ -84,11 +84,11 @@ Included in the project repository are the following notable folder and files:
   <td>content authoring encoder and lua binding gerator</td>
 </tr>
 <tr>
-  <td>gameplay.sln</td>
-  <td>Microsoft Visual Studio solution</td>
+  <td>install.bat/.sh</td>
+  <td>Needed to download external-deps and bin files for developing.</td>
 </tr>
 <tr>
-  <td>gameplay-newproject.bat/.sh</td>
+  <td>newproject.bat/.sh</td>
   <td>New cross-platform project script</td>
 </tr>
 </table>
