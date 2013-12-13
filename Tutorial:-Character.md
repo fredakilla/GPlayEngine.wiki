@@ -155,46 +155,16 @@ Two commonly used exchange formats for digital assets are FBX and COLLADA. FBX i
 
 ![Export FBX](https://raw.github.com/wiki/blackberry/GamePlay/img/character/export_fbx.png)
 
-### Export to COLLADA
-
-Using Maya 2012 or newer you can export using the native DAE_FBX Export. 
-- **Note:** There is currently a limitation using this exporter due to a bug in the exporter where it does export more than one material on a single mesh (MeshParts). However this usually not recommended anyhow and causes impact on performance.
-
-Using Maya 2011 or earlier you can use the OpenCOLLADA plug-in for Maya.
-
-1. If you don't have the OpenCOLLADA plug-in for Maya, please go to http://opencollada.com/download.html and download and install the latest version of the plugin. To enable the plugin in Maya:
-    - On the Window menu, click Settings/Preferences > Plug-in Manager.
-    - Ensure the checkboxes for **Loaded** and **Auto load** are selected beside **COLLADAMaya.mll**
-2. On the **File** menu, click **Export All** or **Export Selection**.
-3. Change the **Files of type** to **OpenCOLLADA**.
-4. In the options section, make sure the following options are selected:
-    - Bake transforms
-    - Triangulate
-    - Polygon meshes
-    - Joints and skin
-    - Animations
-5. Name your scene and click **Export All** or **Export Selection**.
-
-![Export COLLADA](https://raw.github.com/wiki/blackberry/GamePlay/img/character/export_collada.png)
-
 ### Encode your asset to .GPB
 
 Now that your model has been exported to a known format, there is one more step to complete in order to get it ready for use. Your model needs to be converted from the exported interchange format `.FBX` or `.DAE` into an efficient binary bundle format that the gameplay framework can use. To do this run `gameplay-encoder` with the required parameters.
-
-### Encoding from COLLADA (.DAE)
-
-To encode your COLLADA scene file(.dae) into the gameplay binary format (.gpb), run the following command:
-
-```
-gameplay-encoder -g HIKCharacterNode_boy_Reference animations "../../gameplay-samples/sample-character/res/boy.fbx"
-```
 
 ### Encoding from FBX (.FBX)
 
 To encode your FBX scene file(.dae) into the gameplay binary format (.gpb), run the following command:
 
 ```
-gameplay-encoder -g HIKCharacterNode_boy_Reference animations "../../gameplay-samples/sample03-character/res/boy.fbx"
+gameplay-encoder -g HIKCharacterNode_boy_Reference animations "../../gameplay-samples/sample-character/res/boy.fbx"
 ```
 
 Encoding your FBX file is quite similar to encoding your DAE file. Let's take a look at some of the extra parameters passed into the encoder.
