@@ -4,6 +4,8 @@ To build the gameplay library, tools, and samples as well as write your own game
 Before you get started you will have to download the dependencies separately:
 * [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
 
+## Development Environments
+
 These are the supported development environments for each specific operating system as a target platform.
 
 <table width="90%">
