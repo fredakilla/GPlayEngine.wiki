@@ -6,7 +6,7 @@ A very practical way to ensure that you're being efficient is to always bundle a
 
 ## Using fonts and 3-D scenes
 
-For fonts and 3-D scenes, you will want to support industry-standard file formats, such as [TrueType](http://en.wikipedia.org/wiki/TrueType) for fonts and popular modern 3-D scene formats such as [COLLADA](https://collada.org/mediawiki/index.php/COLLADA_-_Digital_Asset_and_FX_Exchange_Schema) and the [FBX](http://usa.autodesk.com/fbx/) formats. 
+For fonts and 3-D scenes, you will want to support industry-standard file formats, such as [TrueType](http://en.wikipedia.org/wiki/TrueType) for fonts and popular 3-D scene formats such as [FBX](http://usa.autodesk.com/fbx/) formats. 
 
 Although these formats are popular and have the widest support in tooling options, they are not considered efficient runtime formats. The gameplay library requires that you convert these formats to its documented [gameplay bundle format](https://github.com/blackberry/GamePlay/blob/master/gameplay-encoder/gameplay-bundle.txt) (.gpb) using the [gameplay-encoder](https://github.com/blackberry/GamePlay/blob/master/gameplay-encoder) executable.
 
