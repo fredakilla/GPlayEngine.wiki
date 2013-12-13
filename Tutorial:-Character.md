@@ -551,4 +551,4 @@ Run the game a few times, try changing the code and see what you can come up wit
 - Add audio to the game for some atmospheric effects.
 Once you're comfortable with this, try finding new meshes on the web (or even create your own from scratch) and load them into the game. See what gameplay can do!
 
-**Source Code:** [sample03-character](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample03-character/src)
+**Source Code:** [sample-character](https://github.com/blackberry/GamePlay/tree/master/samples/character/src)
