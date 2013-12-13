@@ -31,7 +31,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 </tr>
 <tr>
   <td>BlackBerry 10</td>
-  <td>BlackBerry Native SDK</td>
+  <td>BlackBerry NDK</td>
   <td>Windows 7, MacOS X, Linux Ubuntu</td>
 </tr>
 <tr>
