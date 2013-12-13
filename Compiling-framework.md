@@ -56,6 +56,10 @@ Included in the project repository are the following notable folder and files:
   <th align="left">Description</th>
 </tr>
 <tr>
+  <td>/api</td>
+  <td>Doxygen API Reference</td>
+</tr>
+<tr>
   <td>/bin</td>
   <td>Precompiled binary tools</td>
 </tr>
@@ -68,32 +72,16 @@ Included in the project repository are the following notable folder and files:
   <td>The gameplay library</td>
 </tr>
 <tr>
-  <td>/gameplay-api</td>
-  <td>Doxygen API Reference</td>
-</tr>
-<tr>
-  <td>/gameplay-encoder</td>
-  <td>Game asset/content encoding tool</td>
-</tr>
-<tr>
-  <td>/gameplay-luagen</td>
-  <td>Lua script bindings generator tool</td>
-</tr>
-<tr>
-  <td>/gameplay-samples</td>
+  <td>/samples</td>
   <td>Game samples</td>
 </tr>
 <tr>
-  <td>/gameplay-tests</td>
-  <td>Framework tests</td>
-</tr>
-<tr>
-  <td>/gameplay-template</td>
+  <td>/template</td>
   <td>Game samples template project files</td>
 </tr>
 <tr>
-  <td>gameplay.xcworkspace</td>
-  <td>Xcode workspace</td>
+  <td>/tools</td>
+  <td>content authoring encoder and lua binding gerator</td>
 </tr>
 <tr>
   <td>gameplay.sln</td>
