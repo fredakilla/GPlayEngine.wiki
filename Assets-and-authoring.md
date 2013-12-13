@@ -30,7 +30,7 @@ Although the FBX format is supported by the gameplay-encoder tools, FBX is not a
 
 The content pipeline for fonts and scenes works like this:
 
-1. Take any TrueType fonts or COLLADA/FBX scene files.            
+1. Take any TrueType fonts or FBX scene files.            
 2. Run the gameplay-encoder executable passing in the font or scene file path and optional parameters to produce a gameplay binary version for the file (.gpb).          
 3. Bundle your game and include the gameplay binary file as a binary game asset.
 4. Load any binary game assets using the `gameplay::Bundle` class.                    
