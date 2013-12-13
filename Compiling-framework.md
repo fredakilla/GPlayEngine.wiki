@@ -19,7 +19,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 <tr>
   <td>Linux Ubuntu</td>
   <td>CMake</td>
-  <td>Linux Ubuntu</td>
+  <td>Linux</td>
 </tr>
 </table>
 
@@ -40,9 +40,9 @@ To build the gameplay library, tools, and samples as well as write your own game
   <td>Windows 7, MacOS X</td>
 </tr>
 <tr>
-  <td>BlackBerry 10</td>
+  <td>BlackBerry</td>
   <td>BlackBerry NDK</td>
-  <td>Windows 7, MacOS X, Linux Ubuntu</td>
+  <td>Windows 7, MacOS X, Linux</td>
 </tr>
 </table>
 
@@ -81,7 +81,7 @@ Included in the project repository are the following notable folder and files:
 </tr>
 <tr>
   <td>/tools</td>
-  <td>content authoring encoder and lua binding gerator</td>
+  <td>content authoring encoder and lua binding generator</td>
 </tr>
 <tr>
   <td>install.bat/.sh</td>
