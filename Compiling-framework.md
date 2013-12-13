@@ -54,6 +54,16 @@ These are the supported development environments for each specific operating sys
 </tr>
 </table>
 
+## Setup instructions
+
+Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
+* [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
+* [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
+* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
+* [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
+* [BlackBerry NDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
+## Mobile platform considerations
+
 ## Project repository
 
 Included in the project repository are the following notable folder and files: 
@@ -127,18 +137,6 @@ You should consider reading the latest versions of the API reference from the pr
 ## Getting started on mobile
 
 Now that you are up and running on one of the desktop environments, we recommend you take this seriously and go mobile! In today's mobile game market, cross-platform development is a reality. It is quite simple and easy to use the gameplay framework to target a wider device audience. Start by downloading the native development kit for one of the various supported mobile operating system targets or set them all up.
-
-## Setup instructions
-
-Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
-
-* [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
-* [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
-* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
-* [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
-* [BlackBerry NDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
-
-## Mobile platform considerations
 
 Ensure that you test early on the physical devices. Depending on the type of game you want to write and on your design ideas, you'll want to get some idea of what type of performance you'll get with the game plan and prototypes you are working towards. Be careful and do not to rely on desktop and mobile simulators as an indicator of performance or mobile device capabilities.
 
