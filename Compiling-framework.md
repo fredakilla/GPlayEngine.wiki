@@ -8,18 +8,18 @@ To build the gameplay library, tools, and samples as well as write your own game
 </tr>
 <tr>
   <td>Microsoft Windows 7</td>
-  <td>Visual Studio 2010</td>
+  <td>Visual Studio</td>
   <td>Windows 7</td>
 </tr>
 <tr>
   <td>Apple MacOS X</td>
-  <td>Xcode 4</td>
+  <td>Xcode</td>
   <td>MacOS X</td>
 </tr>
 <tr>
-  <td>Linux Ubuntu 12</td>
+  <td>Linux Ubuntu</td>
   <td>CMake</td>
-  <td>Linux Ubuntu 12</td>
+  <td>Linux Ubuntu</td>
 </tr>
 </table>
 
@@ -30,18 +30,18 @@ To build the gameplay library, tools, and samples as well as write your own game
   <th align="left">Development environment</th>
 </tr>
 <tr>
-  <td>BlackBerry 10 and PlayBook</td>
+  <td>BlackBerry 10</td>
   <td>BlackBerry Native SDK</td>
-  <td>Windows 7, MacOS X, Linux Ubuntu 12</td>
+  <td>Windows 7, MacOS X, Linux Ubuntu</td>
 </tr>
 <tr>
-  <td>Android 2.3+</td>
-  <td>Android NDK 8</td>
+  <td>Android</td>
+  <td>Android NDK</td>
   <td>Windows 7, MacOS X</td>
 </tr>
 <tr>
-  <td>iOS 5+</td>
-  <td>Xcode 4</td>
+  <td>iOS</td>
+  <td>Xcode</td>
   <td>MacOS X</td>
 </tr>
 </table>
