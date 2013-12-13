@@ -7,9 +7,9 @@ To build the gameplay library, tools, and samples as well as write your own game
   <th align="left">Development environment</th>
 </tr>
 <tr>
-  <td>Microsoft Windows 7</td>
+  <td>Microsoft Windows</td>
   <td>Visual Studio</td>
-  <td>Windows 7</td>
+  <td>Windows</td>
 </tr>
 <tr>
   <td>Apple MacOS X</td>
@@ -37,12 +37,12 @@ To build the gameplay library, tools, and samples as well as write your own game
 <tr>
   <td>Android</td>
   <td>Android NDK</td>
-  <td>Windows 7, MacOS X</td>
+  <td>Windows, MacOS X</td>
 </tr>
 <tr>
   <td>BlackBerry</td>
   <td>BlackBerry NDK</td>
-  <td>Windows 7, MacOS X, Linux</td>
+  <td>Windows, MacOS X, Linux</td>
 </tr>
 </table>
 
@@ -99,7 +99,7 @@ The quickest way to get started using the gameplay framework and tools is to sim
 
 You could use:
 
-- Microsoft Visual Studio Express or Professional on a Windows 7
+- Microsoft Visual Studio Express or Professional on a Windows
 - Xcode on Apple MacOS X
 
 Just open either `gameplay.sln` or `gameplay.xcworkspace`.These solutions/workspaces are set up by default to build all the projects needed and to run the samples you have selected as active.
@@ -124,7 +124,7 @@ Now that you are up and running on one of the desktop environments, we recommend
 
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
 
-* [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows 7)
+* [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 * [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
 * [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
 * [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
