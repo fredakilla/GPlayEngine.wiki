@@ -124,11 +124,11 @@ Now that you are up and running on one of the desktop environments, we recommend
 
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
 
-* [BlackBerry Native SDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry 10 and PlayBook)
-* [Visual Studio 2010](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows 7)
-* [Apple Xcode 4](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
+* [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows 7)
+* [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
 * [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
-* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu 12)
+* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
+* [BlackBerry NDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
 
 ## Mobile platform considerations
 
