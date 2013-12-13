@@ -1,4 +1,10 @@
-To build the gameplay library, tools, and samples as well as write your own games, you will have to install and use the platform specific tools listed below. These are the supported development environments for each specific operating system as a target platform.
+To build the gameplay library, tools, and samples as well as write your own games, you will have to install and use the platform specific tools listed below. 
+
+## Install the Cross-platform Dependencies
+Before you get started you will have to download the dependencies separately:
+* [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
+
+These are the supported development environments for each specific operating system as a target platform.
 
 <table width="90%">
 <tr>
