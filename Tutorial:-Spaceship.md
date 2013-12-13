@@ -98,7 +98,7 @@ Reviewing the game design, you can probably see a few elements that need to be c
 Gameplay supports the FBX digital asset exchange format and provides a tool to encode/convert FBX assets into the .gpb format that the framework understands. For the purposes of this tutorial, the spaceship and environment scene are included in one file (created in Maya) and the font used for the timer is in another file (using a standard TrueType font). The gameplay-encoder tool is used to convert these source files into the .gpb format, which can then be used programmatically from the game code, like this:
 
 ```c++
-_font = Font::create("res/airstrip28.gpb");
+_font = Font::create("res/airstrip.gpb");
 // ...
 _font->drawText("Click to Play Again", getWidth()/2 - 175, getHeight()/2 - 40, Vector4::one(), _font->getSize());
 ```
