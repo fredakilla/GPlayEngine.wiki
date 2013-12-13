@@ -62,7 +62,6 @@ Listed below are the basic setup instructions for downloading and installing the
 * [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
 * [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
 * [BlackBerry NDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
-## Mobile platform considerations
 
 ## Project repository
 
@@ -125,6 +124,8 @@ Just open either `gameplay.sln` or `gameplay.xcworkspace`.These solutions/worksp
 ## Getting started on mobile
 
 Now that you are up and running on one of the desktop environments, we recommend you take this seriously and go mobile! In today's mobile game market, cross-platform development is a reality. It is quite simple and easy to use the gameplay framework to target a wider device audience. Start by downloading the native development kit for one of the various supported mobile operating system targets or set them all up.
+
+## Mobile platform considerations
 
 Ensure that you test early on the physical devices. Depending on the type of game you want to write and on your design ideas, you'll want to get some idea of what type of performance you'll get with the game plan and prototypes you are working towards. Be careful and do not to rely on desktop and mobile simulators as an indicator of performance or mobile device capabilities.
 
