@@ -1,4 +1,4 @@
-**Source Code:** [sample02-spaceship](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample02-spaceship/src)
+**Source Code:** [sample-spaceship](https://github.com/blackberry/GamePlay/tree/master/samples/spaceship/src)
 
 Have you ever wanted to fly a spaceship? Or better yet, fly a spaceship in a race against time? Imagine how this would look and feel as a game: what kind of ship would you create and how would a player interact with it? This tutorial takes you through one possible approach using the gameplay library.
 
