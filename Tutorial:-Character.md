@@ -1,4 +1,4 @@
-**Source Code:** [sample03-character](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample03-character/src)
+**Source Code:** [sample-character](https://github.com/blackberry/GamePlay/tree/master/samples/character/src)
 
 ## Controlling a character!
 Object models are the building blocks of any game. They define how the game looks, and they're also fun to create. Sometimes though, you want to take your game to the next level. Adding animations and physics will allow you to put objects into your game that move realistically, adding depth and character to your game.
@@ -13,7 +13,7 @@ This tutorial will show you how to create, animate, and control a character in a
 - Encode assets for use in your game
 - Create the game!
 
-This tutorial also explains how the relevant pieces of the gameplay library work. It is suggested that readers follow along with the sample03-character sample available on GitHub.
+This tutorial also explains how the relevant pieces of the gameplay library work. It is suggested that readers follow along with the sample-character sample available on GitHub.
 
 This tutorial is presented using the Autodesk Maya (http://usa.autodesk.com/maya/) tool, however many other tools can be utilized to create for your game.
 
@@ -186,7 +186,7 @@ Now that your model has been exported to a known format, there is one more step 
 To encode your COLLADA scene file(.dae) into the gameplay binary format (.gpb), run the following command:
 
 ```
-gameplay-encoder -g HIKCharacterNode_boy_Reference animations "../../gameplay-samples/sample03-character/res/boy.dae"
+gameplay-encoder -g HIKCharacterNode_boy_Reference animations "../../gameplay-samples/sample-character/res/boy.fbx"
 ```
 
 ### Encoding from FBX (.FBX)
