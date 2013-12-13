@@ -106,7 +106,7 @@ _font->drawText("Click to Play Again", getWidth()/2 - 175, getHeight()/2 - 40, V
 You can use your own shaders and textures for object materials in the game, or you can use the ones that gameplay provides. These are located in gameplay-resources\res and can be used programmatically like this:
 
 ```c++
-material = _shipNode->getModel()->setMaterial("res/shaders/colored.vert", "res/shaders/colored.frag", "SPECULAR", 0);
+material = _shipNode->getModel()->setMaterial("res/shaders/colored.vert", "res/shaders/colored.frag", "SPECULAR;DIRECTIONAL_LIGHT_COUNT 1", 0);
 ```
 
 Examples of this usage appear in later sections. The spaceship's sound can be created using any sound editing tool and brought into the game like this: 
