@@ -1,4 +1,4 @@
-This page explains how to setup the BlackBerry Native SDK in order to compile gameplay for BlackBerry 10 and/or BlackBerry PlayBook.
+This page explains how to setup the BlackBerry Native SDK in order to compile gameplay for BlackBerry.
 
 Read the official [BlackBerry Native SDK Getting Started Guide](http://developer.blackberry.com/native/documentation/bb10/getting_started.html) if you get stuck.
 
