@@ -2,7 +2,7 @@ This page explains how to compile the gameplay samples using Windows 7 SP1 and V
 
 **Note**: Visual Studio 2013 is now used in the 'next' branch.
 
-## Install the Cross-platform Dependencies
+## Install External Dependencies
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
