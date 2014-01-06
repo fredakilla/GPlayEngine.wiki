@@ -2,7 +2,7 @@ This page explains how to compile gameplay for Android devices on Windows 7.
 
 ## Install the Cross-platform Dependencies
 Before you get started you will have to download the dependencies separately:
-* [Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
+* [Installing External Dependencies](Installing-External-Dependencies)
 
 ## Install Tools
 
