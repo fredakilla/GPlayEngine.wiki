@@ -4,7 +4,8 @@ sudo apt-get install git
 ```
 ## Install the Cross-platform Dependencies
 Before you get started you will have to download the dependencies separately:
-[Installing the Cross platform Dependencies](Installing-the-Cross-platform-Dependencies)
+
+* [Installing External Dependencies](Installing-External-Dependencies)
 
 ```
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev libgtk-2.0-dev curl libpcrecpp0:i386
