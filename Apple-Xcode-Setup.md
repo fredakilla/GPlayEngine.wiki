@@ -1,4 +1,4 @@
-## Install the Cross-platform Dependencies
+## Install External Dependencies
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
