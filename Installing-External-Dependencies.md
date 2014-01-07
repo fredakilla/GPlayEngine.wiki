@@ -11,6 +11,3 @@ Run the following command-line from the top-level directory of your GamePlay rep
 Run the following command-line from the top-level directory of your GamePlay repository:
 
     ./install.sh
-
-### Details
-These scripts no longer take any parameters for the branch name and the proper gameplay-deps.zip is now associated in github as a release attachment zip file.
