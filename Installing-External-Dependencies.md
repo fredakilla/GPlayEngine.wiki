@@ -11,3 +11,5 @@ Run the following command-line from the top-level directory of your GamePlay rep
 Run the following command-line from the top-level directory of your GamePlay repository:
 
     ./install.sh
+
+This script requires curl. See the setup instructions for [Linux](Linux-Setup) and [Mac](Apple-Xcode-Setup).
