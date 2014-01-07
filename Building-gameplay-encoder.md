@@ -4,7 +4,7 @@ To build the gameplay-encoder yourself, follow the instructions on this page.
 
 ## Building with FBX Support on Windows 7 using Visual Studio
 - Download and install the FBX SDK for Window VS2012: http://www.autodesk.com/fbx
-- The gameplay-encoder has been setup to look for the FBX SDK in the default installing directory `C:/Program Files/Autodesk/FBX/FBX SDK/2014.1`
+- The gameplay-encoder has been setup to look for the FBX SDK in the default installing directory `C:/Program Files/Autodesk/FBX/FBX SDK/2014.2`
   * Update the paths in `gameplay-encoder.vcxproj` if you did not install the FBX SDK in the default installation directory
 - Open `gameplay-encoder.sln` in Visual Studio
 - Build gameplay-encoder
