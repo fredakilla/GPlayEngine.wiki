@@ -1,6 +1,6 @@
 This page explains how to setup the BlackBerry Native SDK in order to compile gameplay for BlackBerry.
 
-Read the official [BlackBerry Native SDK Getting Started Guide](http://developer.blackberry.com/native/documentation/bb10/getting_started.html) if you get stuck.
+Read the official [BlackBerry Native SDK Getting Started Guide](http://developer.blackberry.com/native/documentation/core/getting_started.html) if you get stuck.
 
 ## Install External Dependencies
 
@@ -8,18 +8,18 @@ Before you get started you will have to download the dependencies separately.
 
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Download the BlackBerry 10.2 Native SDK
+## Download the BlackBerry Native SDK
 
 Available for [Windows](http://developer.blackberry.com/native/download/?os=windows#blackberry10), [Mac](http://developer.blackberry.com/native/download/?os=mac#blackberry10) and [Linux](http://developer.blackberry.com/native/download/?os=linux#blackberry10).
 
 ### Install the BlackBerry 10.2 Native SDK
-* [Download BlackBerry 10.2 Native SDK](http://developer.blackberry.com/native/download/)
+* [Download BlackBerry 10 Native SDK](http://developer.blackberry.com/native/downloads/)
 * (Optional) Download the BlackBerry 10 Simulator
 
 ## Get code signing keys and debug tokens
 Before you can deploy your game onto a device, you need to get signing keys. 
 
-* Read the [Getting Started Guide](http://developer.blackberry.com/native/documentation/core/getting_started.html) for the full instructions. 
+* Read how to [sign and publish your app](http://developer.blackberry.com/native/documentation/core/com.qnx.doc.native_sdk.quickstart/topic/sign_and_publish_your_app.html) in the [Getting Started Guide](http://developer.blackberry.com/native/documentation/core/getting_started.html) for the full instructions. 
 
 ## Run the Momentics IDE
 Import the gameplay projects: 
