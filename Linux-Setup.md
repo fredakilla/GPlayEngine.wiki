@@ -4,7 +4,7 @@ sudo apt-get install git
 ```
 ## Install External Dependencies
 
-```
+```bash
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev gtk-2.0-dev curl libpcrecpp0:i386
 ./install.sh
 ```
