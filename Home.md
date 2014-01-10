@@ -10,9 +10,6 @@
 - [API Reference](http://blackberry.github.com/GamePlay/api/index.html)
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
-## Setup - External Dependencies
-- [Installing External Dependencies](wiki/Installing-External-Dependencies)
-
 <a name="Setup"></a>
 ## Setup - Development Environment
 - [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
