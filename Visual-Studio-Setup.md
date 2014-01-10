@@ -1,8 +1,11 @@
 This page explains how to compile the gameplay samples using Windows 7 SP1 and Visual Studio Express or Professional. 
 
 ## Install External Dependencies
-Before you get started you will have to download the dependencies separately:
-* [Installing External Dependencies](Installing-External-Dependencies)
+Before attempting to build GamePlay, you will need to install the external dependencies using the script provided in the top-level directory of the GamePlay repository.
+
+```
+install.bat
+```
 
 ## Install Visual Studio 2013
 - [Install Visual C++ Express 2013](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-express)
@@ -29,6 +32,16 @@ Before you get started you will have to download the dependencies separately:
 This error occurs when the gameplay library is set as the StartUp Project.
 
 To fix this, right click on one of the application projects like `sample-browser` and choose `Set as StartUp Project`.
+
+### Cannot open include file: 'btBulletDynamicsCommon.h': No such file or directory
+
+Make sure you install the external dependencies by running `install.bat`.
+
+```bash
+base.h(123): fatal error C1083: Cannot open include file: 'btBulletDynamicsCommon.h': No such file or directory
+```
+
+
 
 ### I get an assertion failure when I run an exe directly but it works in Visual Studio
 
