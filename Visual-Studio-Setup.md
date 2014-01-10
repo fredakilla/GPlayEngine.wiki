@@ -8,7 +8,7 @@ install.bat
 ```
 
 ## Install Visual Studio 2013
-- [Install Visual C++ Express 2013](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-express)
+- [Install Visual Studio Express 2013 for Windows Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-express)
 
 ## Building
 - Open `gameplay.sln`
