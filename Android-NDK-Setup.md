@@ -18,11 +18,6 @@ Before you get started you will have to download the dependencies separately:
 1. [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
 1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
-### Install Cygwin
-1. [Download and install Cygwin](http://cygwin.com/install.html)
-1. Select and add the package `make: The GNU version of the 'make' utility` during installation.
-1. Rename **awk.exe** to something else (awk_.exe for example) in `<android-ndk-path>/prebuilt/windows/bin`. This is to prevent the Android build system from being confused by the cygwin's awk.
-
 ## Choose your Android target
 
 ```
