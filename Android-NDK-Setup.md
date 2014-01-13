@@ -43,7 +43,6 @@ id: 3 or "android-13"
 
 ## Building the gameplay library
 
-1. Open the Cygwin terminal.
 1. Change directory to 
 `<gameplay-root>/gameplay/android`
 1. Run the following command to generate the needed files to build the project: 
@@ -55,7 +54,6 @@ id: 3 or "android-13"
 `ndk-build`
 
 ## Building a sample game
-1. Open the Cygwin terminal.
 1. Change directory to
 `<gameplay-root/samples/sample-XXXXX>/android`
 1. Run this command to generate the needed files to build the project: 
