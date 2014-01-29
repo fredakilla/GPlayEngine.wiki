@@ -51,7 +51,8 @@ id: 3 or "android-13"
 
     Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-10"`.
 1. Build the gameplay library:
-`ndk-build`
+
+    `ndk-build`
 
 ## Building a sample game
 1. Change directory to
@@ -62,7 +63,8 @@ id: 3 or "android-13"
 
     Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-10"`.
 1. Build the gameplay sample: 
-`ndk-build`
+
+    `ndk-build`
 
 ## Loading a sample game
 
