@@ -25,7 +25,7 @@ Before you get started you will have to download the dependencies separately:
 1. Run the following command: 
 
 ```
-    `ant`
+    ant
 ```
 
 ## Customizing for a Target
