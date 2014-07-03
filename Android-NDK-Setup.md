@@ -18,7 +18,17 @@ Before you get started you will have to download the dependencies separately:
 1. [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
 1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
-## Choose your Android target
+### Building Library and Samples
+
+1. Change directory to:
+`<gameplay-root>`
+1. Run the following command: 
+
+```
+    `ant`
+```
+
+## Customizing for a Target
 
 ```
 android.bat list targets
@@ -41,7 +51,7 @@ id: 3 or "android-13"
 ...
 ```
 
-## Building the gameplay library
+## Building for an specific Android Target:
 
 1. Change directory to 
 `<gameplay-root>/gameplay/android`
@@ -66,7 +76,7 @@ id: 3 or "android-13"
 
     `ndk-build`
 
-## Loading a sample game
+## Packaging/Installing a sample game
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
