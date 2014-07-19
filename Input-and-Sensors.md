@@ -8,7 +8,7 @@ class MyGame : public Game
     // Input events
     void keyEvent(Keyboard::KeyEvent evt, int key);
     void touchEvent(Touch::TouchEvent evt, int x, int y, unsigned int contactIndex);
-    bool mouseEvent(Mouse::MouseEvent evt, int x, int y);
+    bool mouseEvent(Mouse::MouseEvent evt, int x, int y, int wheelDelta);
     void gamepadEvent(Gamepad::GamepadEvent evt, Gamepad* gamepad);
     
     // Input methods
