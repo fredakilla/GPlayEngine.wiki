@@ -117,38 +117,34 @@ The template argument corresponds to the return type of the callback function, t
 
 ## Tips using Lua with gameplay
 
-<ul>
-<li>To do integer like comparisons or casts on a number variable x in Lua, use math.floor(x).</li>
-<li>Make sure all your member function calls use ':' instead of '.'</li>
-<li>Remember to access all gameplay variables, including static and global variables with '()' on the end of the name.</li>
-<li>Primitive data type arrays and object arrays are both inefficient when created in Lua and passed to C++, so try to minimize this.</li>
-<li>There is no reasonable way to unload a Lua script; thus, the recommended usage pattern is to put each script's variables and functions inside a table (see Lua technical note 7 at <a href="http://www.lua.org/notes/ltn007.html">http://www.lua.org/notes/ltn007.html</a>). i.e.
+* To do integer like comparisons or casts on a number variable x in Lua, use math.floor(x).
+* Make sure all your member function calls use ':' instead of '.'
+* Remember to access all gameplay variables, including static and global variables with '()' on the end of the name.
+* Primitive data type arrays and object arrays are both inefficient when created in Lua and passed to C++, so try to minimize this.
+* There is no reasonable way to unload a Lua script; thus, the recommended usage pattern is to put each script's variables and functions inside a table (see Lua technical note 7 at <a href="http://www.lua.org/notes/ltn007.html">http://www.lua.org/notes/ltn007.html</a>). i.e.
+    ```lua
+    -- If you want to load the module at most once, add a line like this.
+    if Module then return end
+    -- Declare the module Module.
+    Module = {}
 
-```lua
--- If you want to load the module at most once, add a line like this.
-if Module then return end
--- Declare the module Module.
-Module = {}
+    -- Declare a variable within the module.
+    Module.a = 47
 
--- Declare a variable within the module.
-Module.a = 47
+    -- Declare a function within the module.
+    function Module.myFunc()
+        return Module.a + 17
+    end
 
--- Declare a function within the module.
-function Module.myFunc()
-    return Module.a + 17
-end
-
--- Cleanup function; call when done with this module.
-function cleanupModule()
-    Module = nil
-end
-```
-
-<b>Note:</b> you can't pass an enumeration value to a function that doesn't explicitly take an enumeration type (i.e. Control::setTextColor, which takes an unsigned char). In these cases, you need to look up the enumeration values and pass them directly.</li>
-<li>On any function that returns a pointer that is owned by the user calling that function (i.e. a create() function), add @script{create} as the last line of its Doxygen comments.</li>
-<li>On any function, variable, class, struct, enum, etc. that should not be accessible from Lua (except for things that are static to a .cpp file, which are already ignored), add @script{ignore} to its Doxygen comments.</li>
-<li>On any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.</li>
-</ul>
+    -- Cleanup function; call when done with this module.
+    function cleanupModule()
+        Module = nil
+    end
+    ```
+    **Note:** you can't pass an enumeration value to a function that doesn't explicitly take an enumeration type (i.e. Control::setTextColor, which takes an unsigned char). In these cases, you need to look up the enumeration values and pass them directly.
+* On any function that returns a pointer that is owned by the user calling that function (i.e. a create() function), add `@script{create}` as the last line of its Doxygen comments.
+* On any function, variable, class, struct, enum, etc. that should not be accessible from Lua (except for things that are static to a .cpp file, which are already ignored), add `@script{ignore}` to its Doxygen comments.
+* On any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.
 
 ## Generating user defined script bindings
 
