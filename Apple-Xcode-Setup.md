@@ -2,7 +2,7 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Apple Xcode 5.0 (MacOS X, iOS)
+## Apple Xcode (MacOS X, iOS)
 
 1. [Download and install Apple Xcode 5](https://developer.apple.com/xcode/)
 2. Open **gameplay.xcworkspace**.
