@@ -19,7 +19,7 @@ Run the following from the top-level directory of your GamePlay repository:
 mkdir build
 cd build
 cmake ..
-make
+make -j4
 ```
 
 ## Running a sample (Ex. sample-browser)
