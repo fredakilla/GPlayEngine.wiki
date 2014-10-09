@@ -1,5 +1,3 @@
-This page explains how to compile the gameplay samples using Windows 7 SP1 and Visual Studio Express or Professional. 
-
 ## Install External Dependencies
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
