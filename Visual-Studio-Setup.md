@@ -28,7 +28,7 @@ This error occurs when the gameplay library is set as the StartUp Project.
 
 To fix this, right click on one of the application projects like `sample-browser` and choose `Set as StartUp Project`.
 
-### Cannot open include file: 'btBulletDynamicsCommon.h': No such file or directory
+### Cannot open include file: 'btBulletDynamicsCommon.h'
 
 Make sure you install the external dependencies by running `install.bat`.
 
@@ -38,7 +38,7 @@ base.h(123): fatal error C1083: Cannot open include file: 'btBulletDynamicsCommo
 
 
 
-### I get an assertion failure when I run an exe directly but it works in Visual Studio
+### Assertion failure when I run an exe directly but it works in Visual Studio
 
 If you are running the exe from the Debug or Release directory then your game probably can't find your resource files. Each Visual Studio project has a "Working Directory" property (`Project -> Properties -> Debugging`), which is usually set to the base directory of your project `$(ProjectDir)`. An easy solution would be to copy your exe to your base directory. 
 
