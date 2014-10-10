@@ -11,7 +11,7 @@
 - [File Formats Reference](http://blackberry.github.com/GamePlay/docs/file-formats.html)
 
 <a name="Setup"></a>
-## Development Environment (Setup)
+## Setup
 - [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
 - [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
 - [Cmake](https://github.com/blackberry/GamePlay/wiki/CMake Setup - Linux) (Linux)
