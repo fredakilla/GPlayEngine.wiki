@@ -157,7 +157,7 @@ FBX is the interchange format between popular Autodesk tools like Maya, 3ds Max,
 
 ### Encode your asset to .GPB
 
-Now that your model has been exported to a known format, there is one more step to complete in order to get it ready for use. Your model needs to be converted from the exported interchange format `.FBX` or `.DAE` into an efficient binary bundle format that the gameplay framework can use. To do this run `gameplay-encoder` with the required parameters.
+Now that your model has been exported to a known format, there is one more step to complete in order to get it ready for use. Your model needs to be converted from the exported interchange format `.FBX` into an efficient binary bundle format that the gameplay framework can use. To do this run `gameplay-encoder` with the required parameters.
 
 ### Encoding from FBX (.FBX)
 
