@@ -17,8 +17,8 @@
 - [Cmake](https://github.com/blackberry/GamePlay/wiki/CMake Setup - Linux) (Linux)
 - [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android, BlackBerry)
 
-<a name="Development_Guide"></a>
-## Development Guide
+<a name="Developer_Guide"></a>
+## Developer Guide
  - [Overview](https://github.com/blackberry/GamePlay/wiki/Overview)
  - [Compiling framework](https://github.com/blackberry/GamePlay/wiki/Compiling-framework)
  - [Assets and authoring](https://github.com/blackberry/GamePlay/wiki/Assets-and-authoring)
