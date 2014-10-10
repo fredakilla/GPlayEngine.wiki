@@ -141,7 +141,7 @@ Material* meshMaterial = model->setMaterial("res/scene.material");
 
 Once you have completed your model, it needs to be taken out of the modeling tool so that you can bring it into your game. The method of exporting models varies from tool to tool, but it's always a good idea to export it into a commonly used format. This way, you have the most flexibility in terms of using the object.
 
-Two commonly used exchange formats for digital assets are FBX and COLLADA. FBX is the interchange format between popular Autodesk tools like Maya and 3ds Max. COLLADA is a free, open source interchange format that is popular within the interactive gaming industry. Using Maya an example tool, we'll show you how to export StevieGee into both formats.
+FBX is the interchange format between popular Autodesk tools like Maya, 3ds Max, Blender and most other major DCC tools. Using Maya an example tool, we'll show you how to export StevieGee into both formats.
 
 ### FBX Export
 
@@ -161,17 +161,17 @@ Now that your model has been exported to a known format, there is one more step 
 
 ### Encoding from FBX (.FBX)
 
-To encode your FBX scene file(.dae) into the gameplay binary format (.gpb), run the following command:
+To encode your FBX scene file(.fbx) into the gameplay binary format (.gpb), run the following command:
 
 ```
 gameplay-encoder -g HIKCharacterNode_boy_Reference animations "../../gameplay-samples/sample-character/res/boy.fbx"
 ```
 
-Encoding your FBX file is quite similar to encoding your DAE file. Let's take a look at some of the extra parameters passed into the encoder.
+Encoding your FBX file is quite similar to encoding your FBX file. Let's take a look at some of the extra parameters passed into the encoder.
 
 The `-g` parameter says that you want to group all animations on `HIKCharacterNode_boy_reference`, and its children node into an animation called 'animations'.
 
-This encoding is necessary because the COLLADA, FBX, or, in the case of fonts, TrueType files are really just interchange formats, and are huge ascii files that are not recommended for runtime format. Encoding them packs them into a more efficient binary bundle and only takes the data that is needed by the gameplay framework.
+This encoding is necessary because the FBX, or in the case of fonts, TrueType files are really just interchange formats, and are huge ascii files that are not recommended for runtime format. Encoding them packs them into a more efficient binary bundle and only takes the data that is needed by the gameplay framework.
 
 ### .scene File
 
