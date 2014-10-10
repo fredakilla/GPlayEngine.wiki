@@ -39,14 +39,14 @@ This will print the available Android targets. Remember the id of the target you
 ```
 Available Android targets:
 ----------
-id: 1 or "android-10"
-     Name: Android 2.3.3
-     API level: 10
-     Revision: 2
+id: 1 or "android-15"
+     Name: Android 4.0.3
+     API level: 15
+     Revision: 1
 ----------
-id: 3 or "android-13"
-     Name: Android 3.2
-     API level: 13
+id: 3 or "android-20"
+     Name: Android 4.4
+     API level: 20
      Revision: 1
 ...
 ```
@@ -71,7 +71,7 @@ id: 3 or "android-13"
 
     `android.bat update project -t 1 -p . -s`
 
-    Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-10"`.
+    Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-20"`.
 1. Build the gameplay sample: 
 
     `ndk-build`
