@@ -34,7 +34,8 @@ Before you get started you will have to download the dependencies separately:
 android.bat list targets
 ```
 
-This will print the available Android targets. Remember the id of the target you wish to target (such as Android 2.3.3). You will need the id in the next part. Gameplay requires at least version 2.3.3.
+This will print the available Android targets. Remember the id of the target you wish to target (such as Android 4.0.3). You will need the id in the next part. Gameplay requires at least version 4.0.3.
+This currently gives you 87.9% coverage. These devices are much better suited for gaming too.
 
 ```
 Available Android targets:
