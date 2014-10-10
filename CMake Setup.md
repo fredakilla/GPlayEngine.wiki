@@ -1,4 +1,4 @@
-## Install Linux Dependencies
+## Install Ubuntu Dependencies
 
 ```bash
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev libgtk2.0-dev curl libpcrecpp0:i386 lib32z1-dev
