@@ -1,7 +1,3 @@
-## Install GIT on Ubuntu
-```
-sudo apt-get install git
-```
 ## Install External Dependencies
 
 ```bash
