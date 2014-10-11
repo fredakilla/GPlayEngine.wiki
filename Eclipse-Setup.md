@@ -8,11 +8,16 @@ Before you get started you will have to download the dependencies separately:
 ## Create Workspace
 
 Create your workspace one level above the GamePlay codebase
-Ex. /home/seanpaultaylor/code
+**Ex. /home/seanpaultaylor/code**
 
 ## Setup for Linux
 
-### Install Platform Dependencies
+### Install Linux Dependencies
+
+```bash
+sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev libgtk2.0-dev curl libpcrecpp0:i386 lib32z1-dev
+./install.sh
+```
 
 ## Setup for Android/BlackBerry
 
