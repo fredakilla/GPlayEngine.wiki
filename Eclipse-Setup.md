@@ -15,7 +15,7 @@ Create an Eclipse workspace one level above the GamePlay codebase
 * Click Help -> Install New Software
 * Click Work With: 'Add' button
 * Add the CDT plugin using location:
-`http://download.eclipse.org/tools/cdt/releases/indigo`
+* `http://download.eclipse.org/tools/cdt/releases/indigo`
 
 ## Setup for Linux
 
@@ -65,7 +65,7 @@ These are instruction for using Eclipse to build and debug on Android and BlackB
 * Click Help -> Install New Software
 * Click Work With: 'Add' button
 * Add the Android plugin using location:
-`https://dl-ssl.google.com/android/eclipse/`
+* `https://dl-ssl.google.com/android/eclipse/`
 
 ### Set the path to SDK and NDK:
 * Eclipse -> Window -> Preferences -> Android -> set path to SDK
@@ -107,4 +107,4 @@ For more Information:
 * Click Help -> Install New Software
 * Click Work With: 'Add' button
 * Add the Android plugin using location:
-`http://developer.blackberry.com/android/downloads/eclipseplugin/`
+* `http://developer.blackberry.com/android/downloads/eclipseplugin/`
