@@ -43,15 +43,10 @@ For each:
 * Select root directory for each of the paths listed above.
 * **DO NOT** select copy projects into workspace.
 
-- Build 
-- Run As/Debug As
+Build and Run As/Debug As
 
-## Setup for Android/BlackBerry
-* Open Eclipse
-* Click Help -> Install New Software
-* Click Work With: 'Add' button
-* Add the Android plugin using location:
-`https://dl-ssl.google.com/android/eclipse/ `
+## Setup for Android
+These are instruction for using Eclipse to build and debug on Android and BlackBerry devices.
 
 ### Install the Android SDK
 1. [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
@@ -66,3 +61,50 @@ For each:
 1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 ### Install Android plugins for Eclipse
+* Open Eclipse
+* Click Help -> Install New Software
+* Click Work With: 'Add' button
+* Add the Android plugin using location:
+`https://dl-ssl.google.com/android/eclipse/`
+
+### Set the path to SDK and NDK:
+* Eclipse -> Window -> Preferences -> Android -> set path to SDK
+* Eclipse -> Window -> Preferences -> Android -> NDK -> set path to the NDK
+
+### Import GamePlay Eclipse projects for Android/BlackBerry
+Import each of the following android eclipse projects:
+* GamePlay/gameplay/android
+* GamePlay/samples/browser/android
+* GamePlay/samples/character/android
+* GamePlay/samples/lua/android
+* GamePlay/samples/mesh/android
+* GamePlay/samples/particles/android
+* GamePlay/samples/racer/android
+* GamePlay/samples/spaceship/android
+
+For each:
+* Right-click the Project Explorer and click Import.
+* Click General -> Existing Project into Workspace.
+* Select root directory for each of the paths listed above.
+* **DO NOT** select copy projects into workspace.
+
+* Run 'ant' from the command-line of sample directory to copy asset for eclipse.
+`GamePlay/samples/browser/android> ant debug`
+
+* Build All
+* Debug As -> Android Native Application
+
+## Setup for BlackBerry
+
+Same instructions as Android. However you must install an addition BlackBerry Eclipse plugin. 
+This provides a proxy to be run before running. 
+For more Information:
+`http://developer.blackberry.com/android/documentation/install_bb_plugin_adt.html`
+* The maximum API level supported on BlackBerry 10 is Android 4.3 (API 18).
+
+### Install BlackBerry plugin for Eclipse
+* Open Eclipse
+* Click Help -> Install New Software
+* Click Work With: 'Add' button
+* Add the Android plugin using location:
+`http://developer.blackberry.com/android/downloads/eclipseplugin/`
