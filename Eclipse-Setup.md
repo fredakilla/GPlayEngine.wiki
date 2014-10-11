@@ -71,7 +71,7 @@ These are instruction for using Eclipse to build and debug on Android and BlackB
 * Eclipse -> Window -> Preferences -> Android -> set path to SDK
 * Eclipse -> Window -> Preferences -> Android -> NDK -> set path to the NDK
 
-### Import GamePlay Eclipse projects for Android/BlackBerry
+### Import GamePlay Eclipse projects for Android
 Import each of the following android eclipse projects:
 * GamePlay/gameplay/android
 * GamePlay/samples/browser/android
