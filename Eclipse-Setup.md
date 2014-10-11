@@ -2,13 +2,20 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Install Eclipse IDE for C/C++
-[Download Eclipse](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/junosr2)
+## Install Eclipse IDE for Java (JUNO)
+Download and install Eclipse
+* [Download Eclipse](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/junosr2)
 
 ## Create Workspace
-
 Create your Eclipse workspace one level above the GamePlay codebase
-`Ex. /home/seanpaultaylor/code`
+* `Ex. /home/seanpaultaylor/code`
+
+## Install Eclipse CDT (C/C++) plugin
+* Open Eclipse
+* Click Help -> Install New Software
+* Click Work With: 'Add' button
+* Add the CDT plugin using location:
+`http://download.eclipse.org/tools/cdt/releases/indigo`
 
 ## Setup for Linux
 
@@ -19,7 +26,32 @@ sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libop
 ./install.sh
 ```
 
+### Import GamePlay Eclipse projects for Linux
+Import each of the following linux eclipse projects:
+* GamePlay/gameplay
+* GamePlay/samples/browser
+* GamePlay/samples/character
+* GamePlay/samples/lua
+* GamePlay/samples/mesh
+* GamePlay/samples/particles
+* GamePlay/samples/racer
+* GamePlay/samples/spaceship
+
+For each:
+* Right-click the Project Explorer and click Import.
+* Click General -> Existing Project into Workspace.
+* Select root directory for each of the paths listed above.
+* **DO NOT** select copy projects into workspace.
+
+- Build 
+- Run As/Debug As
+
 ## Setup for Android/BlackBerry
+* Open Eclipse
+* Click Help -> Install New Software
+* Click Work With: 'Add' button
+* Add the Android plugin using location:
+`https://dl-ssl.google.com/android/eclipse/ `
 
 ### Install the Android SDK
 1. [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
@@ -34,5 +66,3 @@ sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libop
 1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 ### Install Android plugins for Eclipse
-
-
