@@ -49,7 +49,7 @@ For each:
 Build and Run As/Debug As
 
 ## Setup for Android
-These are instruction for using Eclipse to build and debug on Android and BlackBerry devices.
+Instructions for using Eclipse to build and debug on Android devices.
 
 ### Install the Android SDK
 1. [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
@@ -99,10 +99,10 @@ For each:
 
 ## Setup for BlackBerry
 
-Same instructions as Android. However you must install an addition BlackBerry Eclipse plugin. 
-This provides a proxy to be run before running. 
-For more Information:
-`http://developer.blackberry.com/android/documentation/install_bb_plugin_adt.html`
+Additional instructions for using Eclipse to build and debug on BlackBerry devices.
+Same instructions as Android. However you must install the BlackBerry Eclipse plugin for Android Player.
+This provides a proxy to be run before running. For more Information:
+* `http://developer.blackberry.com/android/documentation/install_bb_plugin_adt.html`
 * The maximum API level supported on BlackBerry 10 is Android 4.3 (API 18).
 
 ### Install BlackBerry plugin for Eclipse
