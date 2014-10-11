@@ -7,8 +7,8 @@ Before you get started you will have to download the dependencies separately:
 
 ## Create Workspace
 
-Create your workspace one level above the GamePlay codebase
-**Ex. /home/seanpaultaylor/code**
+Create your Eclipse workspace one level above the GamePlay codebase
+`Ex. /home/seanpaultaylor/code`
 
 ## Setup for Linux
 
