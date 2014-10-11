@@ -7,8 +7,11 @@ Download and install Eclipse
 * [Download Eclipse](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/junosr2)
 
 ## Create Workspace
-Create an Eclipse workspace one level above the GamePlay codebase
-* `Ex. /home/seanpaultaylor/code`
+Create an Eclipse workspace one level above the GamePlay codebase. Ex:
+* `/home/seanpaultaylor/code`
+
+Therefore your GamePlay repo would be cloned to:
+* `/home/seanpaultaylor/code/GamePlay`
 
 ## Install Eclipse CDT (C/C++) plugin
 * Open Eclipse
