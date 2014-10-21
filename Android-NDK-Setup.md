@@ -1,4 +1,4 @@
-This page explains how to compile gameplay for Android devices on Windows 7.
+This page explains how to compile gameplay for Android devices.
 
 ## Install the External Dependencies
 Before you get started you will have to download the dependencies separately:
