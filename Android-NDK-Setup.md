@@ -7,41 +7,31 @@ Before you get started you will have to download the dependencies separately:
 ## Install Tools
 
 ### Install the Android SDK
-1. [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
-1. Make sure `<android-sdk-path>/tools` and `<android-sdk-path>/platform-tools` are added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
+* [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
+* Make sure `<android-sdk-path>/tools` and `<android-sdk-path>/platform-tools` are added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 ### Install the Android NDK
-1. [Download and install the Android NDK](http://developer.android.com/tools/sdk/ndk/index.html).
-1. Make sure `<android-ndk-path>` is added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
+* [Download and install the Android NDK](http://developer.android.com/tools/sdk/ndk/index.html).
+* Make sure `<android-ndk-path>` is added to [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 ### Install Apache Ant
-1. [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
-1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
+* [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
+* Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 ### Building Library and Samples
 
-1. Change to the android directory for the sample you want to build:
-```
-cd samples/browser/android
-```
-
-1. Run the following command: 
-
-```
-    ant debug
-```
+Change to the android directory for the sample you want to build: ```cd samples/browser/android```
+* Run the following command: ```ant debug```
 
 ## Packaging/Installing a sample game
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
-1. Change directory to:
-
+* Change directory to:
 ``` 
 cd samples/browser/android
 ```
-
-1. Install the app: 
+* Install the app: 
 
 ```
 ant debug install
