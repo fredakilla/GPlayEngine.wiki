@@ -21,7 +21,10 @@ Before you get started you will have to download the dependencies separately:
 ### Building Library and Samples
 
 1. Change to the android directory for the sample you want to build:
-`cd samples/browser/android`
+```
+cd samples/browser/android
+```
+
 1. Run the following command: 
 
 ```
@@ -34,11 +37,15 @@ Make sure developer mode is enabled and USB debugging is turned on.
 
 1. Change directory to:
 
-`< cd samples/browser/android`
+``` 
+cd samples/browser/android
+```
 
 1. Install the app: 
 
-`ant debug install`
+```
+ant debug install
+```
 
 ## Troubleshooting
 
@@ -58,19 +65,5 @@ If your program crashed then the log file will contain the stack trace without s
 `-sym` points to the directory that contains the symbols while `-dump` points to the log file.
 
 ```html
-ndk-stack -sym C:\Git\gaming\GamePlay\samples\sample-mesh\android\obj\local\armeabi -dump d:\logcat.txt
+ndk-stack -sym C:\Git\gaming\GamePlay\samples\browser\android\obj\local\armeabi -dump d:\logcat.txt
 ```
-
-<a name="How_to_build_in_ARM_mode"></a>
-## How to build in ARM mode (instead of thumb mode)
-
-- Open `Android.mk` in [`gameplay/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/gameplay/android/jni/Android.mk)
-- Open `Android.mk` in each of the games you want to compile in ARM mode. 
-    
-    (Example: [`gameplay-samples/sample00-mesh/android/jni/Android.mk`](https://github.com/blackberry/GamePlay/blob/master/samples/sample-mesh/android/jni/Android.mk))
-- Below `LOCAL_STATIC_LIBRARIES`, add the following line:
-    ```
-    LOCAL_ARM_MODE := arm
-    ```
-
-Note: You will have to re-run android.bat update (....) to update the build settings. ([More information](http://www.gameplay3d.org/forums/viewtopic.php?f=7&t=464))
