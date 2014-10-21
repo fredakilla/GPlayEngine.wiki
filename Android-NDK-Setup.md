@@ -20,19 +20,24 @@ Before you get started you will have to download the dependencies separately:
 
 ### Building Library and Samples
 
-Change to the android directory for the sample you want to build: ```cd samples/browser/android```
-* Run the following command: ```ant debug```
+* Change to the android directory for the sample you want to build: 
+```
+cd samples/browser/android
+```
+* Run the following command: 
+```
+ant debug
+```
 
 ## Packaging/Installing a sample game
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
-* Change directory to:
+* Change directory to the sample you want to build, package and install:
 ``` 
 cd samples/browser/android
 ```
 * Install the app: 
-
 ```
 ant debug install
 ```
