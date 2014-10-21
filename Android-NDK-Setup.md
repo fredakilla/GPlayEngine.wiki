@@ -32,10 +32,12 @@ Before you get started you will have to download the dependencies separately:
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
-1. Change directory to
+1. Change directory to:
+
 `< cd samples/browser/android`
 
 1. Install the app: 
+
 `ant debug install`
 
 ## Troubleshooting
