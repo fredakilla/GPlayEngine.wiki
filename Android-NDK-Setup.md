@@ -20,73 +20,23 @@ Before you get started you will have to download the dependencies separately:
 
 ### Building Library and Samples
 
-1. Change directory to:
-`<gameplay-root>`
+1. Change to the android directory for the sample you want to build:
+`cd samples/browser/android`
 1. Run the following command: 
 
 ```
-    ant
+    ant debug
 ```
-
-## Customizing for a Target
-
-```
-android.bat list targets
-```
-
-This will print the available Android targets. Remember the id of the target you wish to target (such as Android 4.0.3). You will need the id in the next part. 
-
-Gameplay requires at least version 4.0.3.
-This currently gives you 87.9% coverage. These devices are much better suited for gaming too.
-[Android Device Dashboard](https://developer.android.com/about/dashboards/index.html)
-
-```
-Available Android targets:
-----------
-id: 1 or "android-15"
-     Name: Android 4.0.3
-     API level: 15
-     Revision: 1
-----------
-id: 3 or "android-20"
-     Name: Android 4.4
-     API level: 20
-     Revision: 1
-...
-```
-
-## Building for an specific Android Target:
-
-1. Change directory to 
-`<gameplay-root>/gameplay/android`
-1. Run the following command to generate the needed files to build the project: 
-
-    `android.bat update project -t 1 -p . -s`
-
-    Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-10"`.
-1. Build the gameplay library:
-
-    `ndk-build`
-
-## Building a sample game
-1. Change directory to
-`<gameplay-root/samples/sample-XXXXX>/android`
-1. Run this command to generate the needed files to build the project: 
-
-    `android.bat update project -t 1 -p . -s`
-
-    Where `-t 1` is the id of the target you picked in the previous step. You can also use `-t "android-20"`.
-1. Build the gameplay sample: 
-
-    `ndk-build`
 
 ## Packaging/Installing a sample game
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
 1. Change directory to
-`<gameplay-root/samples/sample-XXXXX>/android`
-1. Install the app: `ant debug install`
+`< cd samples/browser/android`
+
+1. Install the app: 
+`ant debug install`
 
 ## Troubleshooting
 
