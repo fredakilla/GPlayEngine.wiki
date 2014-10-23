@@ -50,6 +50,8 @@ Build and Run As/Debug As
 
 ## Setup for Android
 Instructions for using Eclipse to build and debug on Android devices.
+The Eclipse IDE setup for Android development works on 
+Linux, MacOSX and Windows desktop environments.
 
 ### Install the Android SDK
 1. [Download and install the Android SDK](http://developer.android.com/sdk/index.html).
