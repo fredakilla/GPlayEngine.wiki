@@ -2,7 +2,7 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Apple Xcode 6 (MacOS X, iOS)
+## Apple Xcode 6.1 (MacOS X, iOS)
 
 1. [Download and install Apple Xcode](https://developer.apple.com/xcode/)
 2. Open **gameplay.xcworkspace**.
