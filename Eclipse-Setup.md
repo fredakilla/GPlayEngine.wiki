@@ -65,6 +65,9 @@ Linux, MacOSX and Windows desktop environments.
 1. [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
 1. Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
+### Add Android SDK Package (API 16)
+1. [Run the SDK Manager](http://developer.android.com/tools/help/sdk-manager.html) to install SDK Platform for Android 4.1.2 (API 16)
+
 ### Install Android plugins for Eclipse
 * Open Eclipse
 * Click Help -> Install New Software
