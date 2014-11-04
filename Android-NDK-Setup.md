@@ -49,7 +49,7 @@ id: 2 or "android-21"
 android update project -t 1 -p . -s
 ```
 
-### Building Library and Samples
+### Build Library and Samples
 
 * Change to the android directory for the sample you want to build: 
 ```
@@ -60,7 +60,7 @@ cd samples/browser/android
 ant debug
 ```
 
-## Packaging/Installing a sample game
+## Package and Install a Game/Sample
 
 Make sure developer mode is enabled and USB debugging is turned on.
 
