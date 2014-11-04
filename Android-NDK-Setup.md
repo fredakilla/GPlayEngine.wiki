@@ -23,6 +23,32 @@ Before you get started you will have to download the dependencies separately:
 ### Add Android SDK Package (API 16)
 * [Run the SDK Manager](http://developer.android.com/tools/help/sdk-manager.html) to install SDK Platform for Android 4.1.2 (API 16)
 
+### Select a Build Target
+* Run the following command to list the available build targets and note the target id for 'android-16'
+```
+android list targets
+```
+* This will produce a list like this:
+```
+Available Android targets:
+----------
+id: 1 or "android-16"
+     Name: Android 4.1.2
+     API level: 16
+     Revision: 1
+----------
+id: 2 or "android-21"
+     Name: Android 5.0
+     API level: 21
+     Revision: 1
+...
+```
+
+* Run the following command to generate the property files for ant for the selected target id: 1 (android-16):
+```
+android update project -t 1 -p . -s
+```
+
 ### Building Library and Samples
 
 * Change to the android directory for the sample you want to build: 
