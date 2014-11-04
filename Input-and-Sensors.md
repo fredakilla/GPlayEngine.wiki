@@ -89,12 +89,15 @@ This will create two gamepads at startup.  A connected event will be triggered f
 
 ### Using XInput Gamepads in Windows
 
-Gamepad support in Windows is implemented using XInput.  By default, this functionality is not enabled, as building gameplay with XInput support turned on requires the [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812).  With that installed, you'll need to add a few things to the property pages of the 'gameplay' project.
+Gamepad support in Windows is implemented using XInput.  By default, this functionality is not enabled, as building gameplay with XInput support turned on requires Windows 7 + [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812). On Windows 8+ you must install the [Windows 8 SDK](http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx).
+ With that installed, you'll need to add a few things to the property pages of the 'gameplay' project.
 
-- Add `USE_XINPUT` to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`
+- Add `GP_USE_GAMEPAD` to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`
 - Under `Configuration Properties -> Librarian -> General`
     - Add `XInput.lib` as an Additional Dependency
     - Add the path to the DirectX SDK's `Lib\x86` directory (wherever you installed it) to Additional Library Directories. 
-        - Example: `C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Lib\x86`
+        - Windows 7 with DirectX SDK: `C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Lib\x86`
+        - Windows 8+ with Windows SDK: `C:\Program Files (x86)\Windows Kits\8.0\Lib\Win8\um\x64`
+
 
 Once you've done that, you should receive connect and disconnect events from XInput-compatible controllers.  You can poll the state of these using the Gamepad class just as you would a virtual gamepad or a gamepad on any other platform.
