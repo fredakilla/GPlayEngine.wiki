@@ -20,7 +20,7 @@ Before you get started you will have to download the dependencies separately:
 * [Download and install Apache Ant](http://ant.apache.org/manual/install.html).
 * Make sure `<ant-path>/bin` is added the [PATH](http://en.wikipedia.org/wiki/PATH_%28variable%29).
 
-### Add Android SDK Package (API 16)
+### Install Android SDK Package (API 16)
 * [Run the SDK Manager](http://developer.android.com/tools/help/sdk-manager.html) to install SDK Platform for Android 4.1.2 (API 16)
 
 ### Select a Build Target
