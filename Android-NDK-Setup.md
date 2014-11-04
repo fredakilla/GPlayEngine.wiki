@@ -23,7 +23,7 @@ Before you get started you will have to download the dependencies separately:
 ### Install Android SDK Package (API 16)
 * [Run the SDK Manager](http://developer.android.com/tools/help/sdk-manager.html) to install SDK Platform for Android 4.1.2 (API 16)
 
-### Configure Build Target
+## Configure Build Target
 * Run the following command to list the available build targets and note the target id for 'android-16'
 ```
 android list targets
