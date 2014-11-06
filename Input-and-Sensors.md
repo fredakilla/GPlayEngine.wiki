@@ -87,14 +87,26 @@ gamepad playerTwo
 
 This will create two gamepads at startup.  A connected event will be triggered for each virtual gamepad when it is created.  Both the Character and Racer samples make use of gamepad events, using virtual gamepads if no physical device is available, so you can take a look at their source code to see how we're currently handling input.
 
-### Using XInput Gamepads in Windows
+### Gamepads/Controller supported (and tested)
 
-Gamepad support in Windows is implemented using XInput.  
-By default, this functionality is not enabled, as building gameplay with XInput support turned on. 
-On Windows 7 you must install [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812).
-On Windows 8 you must install the [Windows 8 SDK](http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx).
-After you have installed the XInput libraries either from DirectX SDK or Windows SDK, you'll need to add a few things to the property pages of the 'gameplay' project and your game/samples.
+Gamepads are supported on all platforms except iOS (coming soon)
 
+* **Linux** - XBox360, PlayStation3, Logitech F310/F510/F710
+* **Windows** - XBox 360, Logitech F310/F510/F710  **(See details below to enable)**
+* **MacOSX** - XBox 360, PlayStation3, Logitech F310/F510
+* **Android** - XBox360, PlayStation3, Logitech F310/F510/F710, MOGA BT+HID, SteelSeries BT+HID
+* **iOS** - Coming soon.
+
+### Enabling Gamepad support on Windows
+Gamepad support in Windows is implemented with XInput which must be downloaded seperately. 
+By default, this functionality is not enabled. Here are the simple step to build gamepad support into gameplay:
+
+1. Download and install XInput library:
+**Windows 7** - Download and install [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812).
+**Windows 8** - Download and install the [Windows 8 SDK](http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx).
+
+2. Update the projects settings:
+After you have installed the XInput libraries either from DirectX SDK or Windows 8 SDK, you'll need to add a few things to the property pages of the 'gameplay' project and your game/samples.
 - Add `GP_USE_GAMEPAD` to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`
 - Under `Configuration Properties -> Librarian -> Input`
     - Add `XInput.lib` as an Additional Dependency
