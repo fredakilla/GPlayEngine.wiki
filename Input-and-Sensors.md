@@ -87,7 +87,7 @@ gamepad playerTwo
 
 This will create two gamepads at startup.  A connected event will be triggered for each virtual gamepad when it is created.  Both the Character and Racer samples make use of gamepad events, using virtual gamepads if no physical device is available, so you can take a look at their source code to see how we're currently handling input.
 
-### Gamepads/Controller supported (and tested)
+### Gamepads/Controllers supported (and tested)
 
 Gamepads are supported on all platforms except iOS (coming soon)
 
@@ -95,7 +95,7 @@ Gamepads are supported on all platforms except iOS (coming soon)
 * **Windows** - XBox 360, Logitech F310/F510/F710  **(See details below to enable)**
 * **MacOSX** - XBox 360, PlayStation3, Logitech F310/F510
 * **Android** - XBox360, PlayStation3, Logitech F310/F510/F710, MOGA BT+HID, SteelSeries BT+HID
-* **iOS** - Coming soon.
+* **iOS** - Coming soon...
 
 ### Enabling Gamepad support on Windows
 Gamepad support in Windows is implemented with XInput which must be downloaded seperately. 
@@ -115,4 +115,4 @@ After you have installed the XInput libraries either from DirectX SDK or Windows
         - Windows 7 with DirectX SDK: `C:\Program Files (x64)\Microsoft DirectX SDK (June 2010)\Lib\x64`
         - Windows 8+ with Windows SDK: `C:\Program Files (x64)\Windows Kits\8.0\Lib\Win8\um\x64`
 
-Once you've done that, you should receive connect and disconnect events from XInput-compatible controllers.  You can poll the state of these using the Gamepad class just as you would a virtual gamepad or a gamepad on any other platform.
+Once you've done that, you should receive connect and disconnect events from XInput-compatible controllers.  You can then poll the state of these using the Gamepad class just as you would a virtual gamepad or a gamepad on any other platform.
