@@ -26,7 +26,7 @@ These are the supported development environments for each specific operating sys
 </tr>
 <tr>
   <td>Linux Ubuntu</td>
-  <td>CMake</td>
+  <td>CMake,Eclipse CDT</td>
   <td>Linux</td>
 </tr>
 </table>
@@ -45,7 +45,7 @@ These are the supported development environments for each specific operating sys
 <tr>
   <td>Android/BlackBerry</td>
   <td>Android NDK or Eclipse</td>
-  <td>Windows, MacOS X</td>
+  <td>Linux, Windows, MacOS X</td>
 </tr>
 </table>
 
