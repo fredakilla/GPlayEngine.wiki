@@ -1,4 +1,4 @@
-The `gameplay::SpriteBatch` class is used to draw 2-D sprites for both 2-D and 3-D games.
+The `gameplay::SpriteBatch` class is used to draw 2D sprites for both 2D and 3D games.
 
 ## Drawing Sprites
 
