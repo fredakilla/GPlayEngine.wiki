@@ -6,66 +6,55 @@ The following is an example of running the `newproject.bat` script:
 
 ```
 1. Enter a name for the new project.
- 
+
    This name will be given to the project
    executable and a folder with this name
    will be created to store all project files.
- 
-Project name: test
- 
- 
+   Ex. foobar
+
+Project Name: test
+
+
 2. Enter a game title.
- 
+
    On some platforms, this title is used to
    identify the game during installation and
    on shortcuts/icons.
- 
+   Ex. Foo Bar
+
 Title: Test
- 
- 
-3. Enter a short game description.
- 
-Description: Test Game
- 
- 
-4. Enter a unique identifier for your project.
- 
+
+
+3. Enter a unique identifier for your project.
+
    This should be a human readable package name,
    containing at least two words separated by a
-   period (eg. com.surname.gamename).
- 
+   period.
+   Ex. com.example.foobar
+
 Unique ID: org.gameplay3d.test
- 
- 
-5. Enter author name.
- 
-   On BlackBerry targets, this is used for
-   signing and must match the developer name
-   of your development certificate.
- 
-Author: My Company
- 
- 
-6. Enter your game's main class name.
- 
+
+
+4. Enter your game's main class name.
+
    Your initial game header and source file
    will be given this name and a class with
    this name will be created in these files.
- 
+   Ex. FooBarGame
+
 Class name: TestGame
- 
- 
-7. Enter the project path.
- 
+
+
+5. Enter the project path.
+
    This can be a relative path, absolute path,
    or empty for the current folder. Note that
    a project folder named test will also
    be created inside this folder.
- 
-Path: samples
- 
-    1 file copied.
-    ...
+   Ex. ./samples
+
+Path: ./samples
+
 ```
 
 ## Adding and running the new project
