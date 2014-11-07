@@ -63,14 +63,11 @@ Path: ./samples
 
 The simplest way to run the project on Windows is to add the Visual Studio project to the existing `gameplay.sln` solution, set the "gameplay" project as a dependency (right-click on the new project, click "Project Dependencies…", and select the "gameplay" project), and then build and run.
 
-### Mac (Xcode)
+### MacOSX or iOS (Xcode)
 
-To run the project on Mac, simply open the Xcode project and build and run.
+To run the project on MacOSX desktop, simply open the Xcode project and build and run for either the macosx or ios configuration.
 
-### BlackBerry (Eclipse)
+### Android/BlackBerry (Eclipse)
 
-Similarly, the easiest way to run the project on BlackBerry is import the new project into a QNX Momentics IDE workspace that already contains the gameplay project, set the "gameplay" project as a dependency (right-click the new project, click "Properties", go to "Project References", and select the "gameplay" project), and then build and run. (Note: make sure that both projects are set to the same Build Configuration.) 
-
-### Android
-
-To run the project on Android from Windows, use the steps described above for running the samples.
+Similarly, the easiest way to run the project on Android/Blackberry is import the new project into eclipse workspace that already contains the gameplay project, set the "gameplay" project as a dependency (right-click the new project, click "Properties", go to "Project References", and select the "gameplay" project).
+Ensure you select the android folder that is inside the new project folder that is created. This will import the android eclipse project instead of the linux version. Then build and run. (Note: make sure that both projects are set to the same Build Configuration.)  For BlackBerry you must also ensure the BlackBerry ADP proxy is running.
