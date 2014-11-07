@@ -26,7 +26,7 @@ These are the supported development environments for each specific operating sys
 </tr>
 <tr>
   <td>Linux Ubuntu</td>
-  <td>CMake,Eclipse CDT</td>
+  <td>CMake,Eclipse</td>
   <td>Linux</td>
 </tr>
 </table>
