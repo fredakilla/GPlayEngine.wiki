@@ -8,9 +8,9 @@ sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libop
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Install QT 5.3 + QtCreator
-Download and install the latest Qt 5.3.x that comes with QtCreator:
-* [http://qt-project.org/downloads](Qt 5.3 + QtCreator)
+## Install QT 5.3.2 (includes QtCreator)
+Download and install the latest Qt 5.3.2 that comes with QtCreator:
+* [http://qt-project.org/downloads](Qt 5.3.2 + QtCreator)
 * Install to the default directory of ~/Qt
 
 ## Open and Configure (gameplay)
