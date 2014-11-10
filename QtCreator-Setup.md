@@ -13,21 +13,37 @@ Download and install the latest Qt 5.3.x that comes with QtCreator:
 * [http://qt-project.org/downloads](Qt 5.3 + QtCreator)
 * Install to the default directory of ~/Qt
 
-## Open Project and Configure Build Settings (for gameplay)
+## Open and Configure (gameplay)
 
 * Open gameplay/gameplay.pro
-* Under "Configure Project" select "Desktop Qt 5.3 GCC 64bit" exand and change the build paths for Debug and Release:
+* Under "Configure Project" tab select "Desktop Qt 5.3 GCC 64bit" and expand "Details" section.
+* Change the enormous default user based build paths for Debug and Release to:
+```
+Debug = "Debug"
+Release ="Release"
+```
 
-From:
-/home/<username>/<path>/GamePlay/build-gameplay-Desktop_Qt_5_3_GCC_64bit-Debug
-To:
-Debug
+## Open and Configure (sample-browser)
 
-From:
-/home/<username>/<path>/GamePlay/build-gameplay-Desktop_Qt_5_3_GCC_64bit-Release
-To:
-Release
+* Open samples/browser/sample-browser.pro
+* Under "Configure Project" tab select "Desktop Qt 5.3 GCC 64bit" and expand "Details" section.
+* Change the enormous default user based build paths for Debug and Release to:
+```
+Debug = "Debug"
+Release ="Release"
+```
+* Under Dependencies tab select "gameplay"
 
+## Build and Run
+
+* Build gameplay and sample-browser projects
+* To run the sample-browser, select the sample-browser project
+* Select the "Projects" section on the left to edit the project properties.
+* Chagne the run settings under the Desktop Qt 5.3 BCC 64bit kit by changing to the Run sub-tab.
+* Change the working directory to:
+```
+%{buildDir}/..
+```
 
 
 
