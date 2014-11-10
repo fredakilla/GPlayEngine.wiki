@@ -32,8 +32,6 @@ Release ="Release"
 Debug = "Debug"
 Release ="Release"
 ```
-* Under Dependencies tab select "gameplay"
-
 ## Build and Run
 
 * Build gameplay and sample-browser projects
