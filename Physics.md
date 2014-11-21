@@ -349,7 +349,7 @@ This is how gameplay determines which vehicle body the wheels belong to – by s
 The nodes do not need to be direct descendents of the group node; they just need to appear somewhere below it in the hierarchy. 
 The presence of other mesh nodes under the common node has no effect. All that matters is that the node of collision type VEHICLE shares a common ancestor with the nodes of collision type VEHICLE_WHEEL (details below):
 
-![Car model in Maya](https://raw.github.com/wiki/blackberry/GamePlay/img/maya_car.jpg)
+![Car model in Maya](https://raw.github.com/wiki/gameplay3d/GamePlay/img/maya_car.jpg)
 
 Then in your .scene file, designate collision objects for the car and its wheels, like this:
 
