@@ -19,7 +19,7 @@ Available for [Windows](http://developer.blackberry.com/native/download/?os=wind
 ## Get code signing keys and debug tokens
 Before you can deploy your game onto a device, you need to get signing keys. 
 
-* Read how to [sign and publish your app](http://developer.blackberry.com/native/documentation/core/com.qnx.doc.native_sdk.quickstart/topic/sign_and_publish_your_app.html) in the [Getting Started Guide](http://developer.blackberry.com/native/documentation/core/getting_started.html) for the full instructions. 
+* Read how to [sign and publish your app](http://developer.blackberry.com/native/documentation/core/com.qnx.doc.ide.userguide/topic/signing_and_publishing.html) in the [Getting Started Guide](http://developer.blackberry.com/native/documentation/core/getting_started.html) for the full instructions. 
 
 ## Run the Momentics IDE
 Import the gameplay projects: 
