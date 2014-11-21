@@ -126,7 +126,7 @@ Ensure that you test early on the physical devices. Depending on the type of gam
 
 ## API reference
 
-- [API Reference](http://blackberry.github.com/GamePlay/api/index.html)
+- [API Reference](http://gameplay3d.github.com/GamePlay/api/index.html)
 
 We firmly believe in making a very intuitive set of APIs that are as straight-forward and as consistent as possible. However, all of the classes in the framework have been well documented with Doxygen formatting. The classes will be updated and improved iteratively throughout each release. This is to help you learn about what classes or sets of functions can be used and the recommended practices in using them.
 
