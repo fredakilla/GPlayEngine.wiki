@@ -16,7 +16,7 @@ You must convert the TrueType font to a "GamePlay Bundle File" and include the `
 
 - Copy the `.gpb` file to your game's resource directory.
 
-**Note:** Pre-compiled versions of gameplay-encoder is available in GamePlay\bin after [Installing External Dependencies](Installing-External-Dependencies).
+**Note:** Pre-compiled versions of gameplay-encoder is available in GamePlay\bin after [[Installing External Dependencies]].
 
 ## Drawing text with a Font
 
