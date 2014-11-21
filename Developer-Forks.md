@@ -8,7 +8,7 @@ This branch contains the latest stable release of the software that has been rel
 This branch contains the next version we are working towards. This is the branch you will work off of.
 
 # Developer Fork setup
-To develop on an [issue or feature](https://github.com/blackberry/GamePlay/issues?milestone=&page=1&state=open) in a given [milestone](https://github.com/blackberry/GamePlay/issues/milestones) you must first setup your local fork.
+To develop on an [issue or feature](https://github.com/gameplay3d/GamePlay/issues?milestone=&page=1&state=open) in a given [milestone](https://github.com/gameplay3d/GamePlay/milestones) you must first setup your local fork.
 Here are the steps to create your development environment from our 'next' branch for development on the next release milestone:
 
 1. Create your own developer fork.
