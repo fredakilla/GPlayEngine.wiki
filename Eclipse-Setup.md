@@ -1,6 +1,6 @@
 ## Install the External Dependencies
 Before you get started you will have to download the dependencies separately:
-* [Installing External Dependencies](Installing-External-Dependencies)
+* [[Installing External Dependencies]]
 
 ## Install Eclipse IDE for Java (JUNO)
 Download and install Eclipse
