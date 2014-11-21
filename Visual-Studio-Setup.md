@@ -18,7 +18,7 @@ Before you get started you will have to download the dependencies separately:
 
 ## Troubleshooting
 
-<img align="right" src="https://raw.github.com/wiki/blackberry/GamePlay/img/setup/StartUpProject.png" alt="Set as StartUp Project" />
+<img align="right" src="https://raw.github.com/wiki/gameplay3d/GamePlay/img/setup/StartUpProject.png" alt="Set as StartUp Project" />
 
 ### Unable to start program
 
@@ -35,8 +35,6 @@ Make sure you install the external dependencies by running `install.bat`.
 ```bash
 base.h(123): fatal error C1083: Cannot open include file: 'btBulletDynamicsCommon.h': No such file or directory
 ```
-
-
 
 ### Assertion failure when I run an exe directly but it works in Visual Studio
 
