@@ -47,4 +47,4 @@ spriteBatch->getStateBlock()->setDepthTest(true);
 
 ## Example
 
-- [gameplay-tests/src/SpriteBatchTest.cpp](https://github.com/blackberry/GamePlay/blob/master/gameplay-tests/src/SpriteBatchTest.cpp)
+- [samples/browser/src/SpriteBatchSample.cpp](https://github.com/gameplay3d/GamePlay/blob/master/samples/browser/src/SpriteBatchSample.cpp)
