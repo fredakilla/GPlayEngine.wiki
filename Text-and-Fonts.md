@@ -8,7 +8,7 @@ You must convert the TrueType font to a "GamePlay Bundle File" and include the `
 
 - Find or create a TrueType font file (`.ttf`).
 
-- Pass the `.ttf` file to the [gameplay-encoder](https://github.com/blackberry/GamePlay/tree/master/gameplay-encoder) command line tool and specify the size you want.
+- Pass the `.ttf` file to the [gameplay-encoder](https://github.com/gameplay3d/GamePlay/tree/master/tools/encoder) command line tool and specify the size you want.
 
     `gameplay-encoder -s 28 myfont.ttf`
 
@@ -16,7 +16,7 @@ You must convert the TrueType font to a "GamePlay Bundle File" and include the `
 
 - Copy the `.gpb` file to your game's resource directory.
 
-**Note:** Pre-compiled versions of gameplay-encoder is available under [GamePlay/bin](https://github.com/blackberry/GamePlay/tree/master/bin).
+**Note:** Pre-compiled versions of gameplay-encoder is available in GamePlay\bin after [Installing External Dependencies](Installing-External-Dependencies).
 
 ## Drawing text with a Font
 
