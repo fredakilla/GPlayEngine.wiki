@@ -2,7 +2,7 @@ To build the gameplay library, tools, and samples as well as write your own game
 
 ## Install the Cross-platform Dependencies
 Before you get started you will have to download the dependencies separately:
-* [Installing External Dependencies](Installing-External-Dependencies)
+* [[Installing External Dependencies]]
 
 ## Development Environments
 
@@ -52,11 +52,11 @@ These are the supported development environments for each specific operating sys
 ## Setup instructions
 
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
-* [Visual Studio](https://github.com/blackberry/GamePlay/wiki/Visual-Studio-Setup) (Windows)
-* [Apple Xcode](https://github.com/blackberry/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
-* [Linux](https://github.com/blackberry/GamePlay/wiki/Linux-Setup) (Ubuntu)
-* [Android NDK](https://github.com/blackberry/GamePlay/wiki/Android-NDK-Setup) (Android)
-* [BlackBerry NDK](https://github.com/blackberry/GamePlay/wiki/BlackBerry-Setup) (BlackBerry)
+* [[Visual Studio|Visual-Studio-Setup]] (Windows)
+* [[Apple Xcode|Apple-Xcode-Setup]] (MacOS X, iOS)
+* [[Linux|CMake-Setup - Linux]] (Ubuntu)
+* [[Android NDK|Android-NDK-Setup]] (Android)
+* [[BlackBerry NDK|BlackBerry-Setup]] (BlackBerry)
 
 ## Project repository
 
