@@ -56,7 +56,7 @@ MyScriptGame.cpp
 MyScriptGame game;
 ```
 
-The sample does not require any other C++ implementation. For a complete sample game using the techniques described above, see [sample05-lua](https://github.com/blackberry/GamePlay/tree/master/gameplay-samples/sample05-lua) as one-to-one mapping of sample00-mesh with a box instead of a duck. It also has some additional scripting code showcasing AIAgent and AIStates.
+The sample does not require any other C++ implementation. For a complete sample game using the techniques described above, see [samples/lua](https://github.com/gameplay3d/GamePlay/tree/master/samples/lua) as one-to-one mapping of sample00-mesh with a box instead of a duck. It also has some additional scripting code showcasing AIAgent and AIStates.
 
 ## Extending ScriptTarget 
 
