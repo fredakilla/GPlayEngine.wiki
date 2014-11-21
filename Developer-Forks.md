@@ -18,14 +18,14 @@ Use the **Fork** button on the github website.
 `git checkout next`
 
 3. Add 'upstream' remote:
-`git remote add upstream https://github.com/blackberry/GamePlay.git`
+`git remote add upstream https://github.com/gameplay3d/GamePlay.git`
 
 # Pulling from 'upstream'
-To pull adhoc changes from the main blackberry/Gameplay 'next' branch into your developer fork:
+To pull adhoc changes from the main gameplay3d/Gameplay 'next' branch into your developer fork:
 `git pull upstream next`
 
 # Submitting changes (Pull Requests)
-All submitted changes should be from your forked next branch. Use the **Pull Request** page from the website to make a request to pull your requested changes into the blackberry/GamePlay 'next' branch. 
+All submitted changes should be from your forked next branch. Use the **Pull Request** page from the website to make a request to pull your requested changes into the gameplay3d/GamePlay 'next' branch. 
 
 # Patching
 If a major issue is found after the release is published to master. All changes need to be completed in developer forks on the 'master' branch. Once accepted and integrated as a patch, the change will be pulled by the integrator into the 'next' branch and merged if required in next.
