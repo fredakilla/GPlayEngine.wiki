@@ -14,7 +14,7 @@
   - <a href="#Form">Form</a>
   - <a href="#Theme">Theme</a>
 
-This is a work in progress. Please refer to the [PDF File Formats file](http://blackberry.github.com/GamePlay/docs/file-formats.pdf).
+This is a work in progress. Please refer to the [HTMLFile Formats file](http://gameplay3d.github.io/GamePlay/docs/file-formats.html).
   
 
 ## <a name="Legend"></a>Legend
