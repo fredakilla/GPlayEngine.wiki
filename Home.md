@@ -12,42 +12,42 @@
 
 <a name="Setup"></a>
 ## Setup
-- [Visual Studio](https://github.com/gameplay3d/GamePlay/wiki/Visual-Studio-Setup) (Windows)
-- [Apple Xcode](https://github.com/gameplay3d/GamePlay/wiki/Apple-Xcode-Setup) (MacOS X, iOS)
-- [Eclipse](https://github.com/gameplay3d/GamePlay/wiki/Eclipse-Setup) (Linux, Android)
-- [QtCreator](https://github.com/gameplay3d/GamePlay/wiki/QtCreator-Setup) (Linux)
-- [CMake](https://github.com/gameplay3d/GamePlay/wiki/CMake Setup - Linux) (Linux)
-- [Android NDK](https://github.com/gameplay3d/GamePlay/wiki/Android-NDK-Setup) (Android)
+- [[Visual Studio|Visual-Studio-Setup]] (Windows)
+- [[Apple Xcode|Apple-Xcode-Setup]] (MacOS X, iOS)
+- [[Eclipse|Eclipse-Setup]] (Linux, Android)
+- [[QtCreator|QtCreator-Setup]] (Linux)
+- [[CMake|CMake Setup - Linux]] (Linux)
+- [[Android NDK|Android-NDK-Setup]] (Android)
 
 <a name="Developer_Guide"></a>
 ## Developer Guide
- - [Overview](https://github.com/gameplay3d/GamePlay/wiki/Overview)
- - [Compiling framework](https://github.com/gameplay3d/GamePlay/wiki/Compiling-framework)
- - [Assets and authoring](https://github.com/gameplay3d/GamePlay/wiki/Assets-and-authoring)
- - [Game Class](https://github.com/gameplay3d/GamePlay/wiki/Game-Class)
- - [Input and sensors](https://github.com/gameplay3d/GamePlay/wiki/Input-and-Sensors)
- - [Text and Fonts](https://github.com/gameplay3d/GamePlay/wiki/Text-and-Fonts)
- - [Sprites](https://github.com/gameplay3d/GamePlay/wiki/Sprites)
- - [Scene and Nodes](https://github.com/gameplay3d/GamePlay/wiki/Scene-and-Nodes)
- - [Model and Mesh](https://github.com/gameplay3d/GamePlay/wiki/Model-and-Mesh)
- - [Lights](https://github.com/gameplay3d/GamePlay/wiki/Lights)
- - [Materials and Shaders](https://github.com/gameplay3d/GamePlay/wiki/Materials-and-Shaders)
- - [Particle emitters](https://github.com/gameplay3d/GamePlay/wiki/Particle-emitters)
- - [Physics](https://github.com/gameplay3d/GamePlay/wiki/Physics)
- - [Animation](https://github.com/gameplay3d/GamePlay/wiki/Animation)
- - [Audio](https://github.com/gameplay3d/GamePlay/wiki/Audio)
- - [User Interface](https://github.com/gameplay3d/GamePlay/wiki/User-Interface)
- - [Scripting with Lua](https://github.com/gameplay3d/GamePlay/wiki/Scripting)
+ - [[Overview]]
+ - [[Compiling framework]]
+ - [[Assets and authoring]]
+ - [[Game Class]]
+ - [[Input and sensors]]
+ - [[Text and Fonts]]
+ - [[Sprites]]
+ - [[Scene and Nodes]]
+ - [[Model and Mesh]]
+ - [[Lights]]
+ - [[Materials and Shaders]]
+ - [[Particle emitters]]
+ - [[Physics]]
+ - [[Animation]]
+ - [[Audio]]
+ - [[User Interface]]
+ - [[Scripting with Lua|Scripting]]
 
 <a name="Tutorials"></a>
 ## Tutorials
-- [Creating a new project](https://github.com/gameplay3d/GamePlay/wiki/Creating-a-new-project)
-- [Spaceship](https://github.com/gameplay3d/GamePlay/wiki/Tutorial:-Spaceship)
-- [Character](https://github.com/gameplay3d/GamePlay/wiki/Tutorial:-Character)
+- [[Creating a new project]]
+- [[Spaceship|Tutorial:-Spaceship]]
+- [[Character|Tutorial:-Character]]
 
 <a name="Contributing"></a>
 ## Contributing
-- [Developer Forks](https://github.com/gameplay3d/GamePlay/wiki/Developer Forks)
+- [[Developer Forks]]
 
 ## How to search this wiki
 
