@@ -1,4 +1,4 @@
-**Source Code:** [sample-spaceship](https://github.com/blackberry/GamePlay/tree/master/samples/spaceship/src)
+**Source Code:** [sample-spaceship](https://github.com/gameplay3d/GamePlay/tree/master/samples/spaceship/src)
 
 Have you ever wanted to fly a spaceship? Or better yet, fly a spaceship in a race against time? Imagine how this would look and feel as a game: what kind of ship would you create and how would a player interact with it? This tutorial takes you through one possible approach using the gameplay library.
 
@@ -34,7 +34,7 @@ Let's talk about one possible approach to these ideas.
 
 Before thinking about specific game elements, there needs to be an overall goal for the player to accomplish. It could be something as simple as getting the spaceship off the ground, or as complex as flying the ship through an obstacle course, collecting upgrades as it goes. For the purposes of this tutorial, the goal will be somewhere in between: pilot the spaceship through a challenging environment with a fixed distance in the shortest amount of time possible. 
 
-![Drawing of spaceship game](https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/drawing.png)
+![Drawing of spaceship game](https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/drawing.png)
 
 ### The cool-looking spaceship
 
@@ -46,7 +46,7 @@ The game needs a spaceship that looks good and feels fun to play with. To achiev
 
 The spaceship wireframe looks like this:
 
-![Wireframe spaceship model](https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/wireframe.png)
+![Wireframe spaceship model](https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/wireframe.png)
 
 The spaceship will also be textured and lighted such that it looks like a solid object and is pleasing to the eye.
 
@@ -56,13 +56,13 @@ For the ship to fly, there must be something to fly around in. Since this is a s
 
 For this tutorial, the spaceship will be travelling down a long corridor, such as an asteroid cavity or a wormhole. To make the game challenging, the roof and floor of the corridor will be "live" such that an impact will slow the ship down and force the player to adjust. The corridor itself will be shaped and textured to provide clear motion cues as the ship moves along it. The wireframe looks like this:
 
-![Maya screenshot](https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/maya.png)
+![Maya screenshot](https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/maya.png)
 
 To make things a little easier for the game designer, each roof and floor segment has been repeated several times to create a longer gaming area. The final element in the environment is the background, for which a simple PNG graphic will be used.
 
 Because the goal of the game is to reach the end of the corridor in the shortest amount of time, there needs to be some feedback showing how much time has elapsed since the game started. This will be provided using a timer that appears on the screen:
 
-![82sec.](https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/time.png)
+![82sec.](https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/time.png)
 
 Once the spaceship reaches the end of the playing area, the game will allow the user to start over again, hopefully to get a faster time! 
 
@@ -142,7 +142,7 @@ _stateBlock->setBlendDst(RenderState::BLEND_ONE_MINUS_SRC_ALPHA);
 
 The game scene contains all the visual objects in the game, including the spaceship and the corridor. The SpaceshipGame class has a member variable, `_scene` that stores all of the visual elements defined in the input graphics file. This is represented as a tree of graphics elements, or nodes, that are accessed by searching or traversing them.
 
-![maya scene hierarchy](https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/hierarchy.png)
+![maya scene hierarchy](https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/hierarchy.png)
 
 This variable is set as follows, where spaceship.gpb is the input file:
 
@@ -692,7 +692,7 @@ void SpaceshipGame::drawText()
 }
 ```
 
-![Click to play again](https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/play_again.png)
+![Click to play again](https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/play_again.png)
 
 ## Ending the game
 
@@ -720,4 +720,4 @@ After you've run the game a few times, try changing a few things in the code. Se
 - Use different shaders and textures to mix up the look of the game.
 - Explore the different types of inputs (for example, inverting the controls can provide a different challenge or using a finger press can stop the spaceship completely). 
 
-**Source Code:** [sample-spaceship](https://github.com/blackberry/GamePlay/tree/master/samples/spaceship/src)
+**Source Code:** [sample-spaceship](https://github.com/gameplay3d/GamePlay/tree/master/samples/spaceship/src)
