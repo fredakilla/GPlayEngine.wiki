@@ -1,5 +1,7 @@
 # Branches
-The project repository has 2 developer branches, 'master' and 'next'. The 'gh_pages' branch is only used for doxygen api-docs.
+The project repository has 2 developer branches, 'master' and 'next'. 
+
+The 'gh_pages' branch is only used for doxygen api-docs.
 
 ## 'master' branch
 This branch contains the latest stable release of the software that has been released.
