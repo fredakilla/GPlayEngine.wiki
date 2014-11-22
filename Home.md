@@ -13,7 +13,7 @@
 <a name="Setup"></a>
 ## Setup
 - [[Visual Studio|Visual-Studio-Setup]] (Windows)
-- [[Apple Xcode|Apple-Xcode-Setup]] (MacOS X, iOS)
+- [[Apple Xcode|Apple-Xcode-Setup]] (MacOSX, iOS)
 - [[CMake|CMake Setup - Linux]] (Linux)
 - [[QtCreator|QtCreator-Setup]] (Linux)
 - [[Eclipse|Eclipse-Setup]] (Linux, Android)
