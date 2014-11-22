@@ -23,7 +23,7 @@ The `gameplay::Game` class can be accessed from anywhere in your game code. It i
 
 ## Graphics and audio devices
 
-After your game has started, the underlying graphics and audio devices will automatically initialize. This happens prior to the `Game::initialize()` method being called and readies any classes that use OpenGL (ES) 2.0 or Open AL 1.1. The graphics devices of your Game will be set up with a default 32-bit color frame buffer, a 24-bit depth buffer, and an 8-bit stencil buffer ready for your use. These are the active graphics hardware buffers, which are rendered into from your rendering code.
+After your game has started, the underlying graphics and audio devices will automatically initialize. This happens prior to the `Game::initialize()` method being called and readies any classes that use OpenGL or OpenAL. The graphics devices of your Game will be set up with a default 32-bit color frame buffer, a 24-bit depth buffer, and an 8-bit stencil buffer ready for your use. These are the active graphics hardware buffers, which are rendered into from your rendering code.
 
 For more advanced usage, you can apply alternative frame buffers using the `gameplay::FrameBuffer` class. Immediately after the `Game::render()` method, the frame buffer is swapped/presented to the physical display for the user to see. You can invoke the `Game::clear()` method to clear the buffers through any of the methods. You can also call `Game::renderOnce()` from code, such as from the `Game::initialize()` method, to callback onto a method that will be called only once and then swapped/presented to the display. This is useful for presenting ad-hoc updates to the screen during initialization for rendering, such as loading screens.
 
