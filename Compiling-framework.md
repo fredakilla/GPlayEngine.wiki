@@ -55,8 +55,7 @@ Listed below are the basic setup instructions for downloading and installing the
 * [[Visual Studio|Visual-Studio-Setup]] (Windows)
 * [[Apple Xcode|Apple-Xcode-Setup]] (MacOS X, iOS)
 * [[Linux|CMake-Setup - Linux]] (Ubuntu)
-* [[Android NDK|Android-NDK-Setup]] (Android)
-* [[BlackBerry NDK|BlackBerry-Setup]] (BlackBerry)
+* [[Android NDK|Android-NDK-Setup]] (Android/BlackBerry)
 
 ## Project repository
 
