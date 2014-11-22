@@ -2,7 +2,7 @@
 
 Have you ever wanted to fly a spaceship? Or better yet, fly a spaceship in a race against time? Imagine how this would look and feel as a game: what kind of ship would you create and how would a player interact with it? This tutorial takes you through one possible approach using the gameplay library.
 
-<p align="left"><img src="https://raw.github.com/wiki/blackberry/GamePlay/img/spaceship/playbook.png" alt="PlayBook with spaceship screenshot" /></p>
+<p align="left"><img src="https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/playbook.png"/></p>
 
 This tutorial looks at the key steps of the game development life cycle, from initial design and requirements to implementation and coding, using the SpaceshipGame sample. A significant resource for developing games on mobile and desktop platforms is the gameplay library, and it's used extensively here as the glue between the application and the underlying OS. 
 
