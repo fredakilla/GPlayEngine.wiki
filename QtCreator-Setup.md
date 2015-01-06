@@ -31,7 +31,7 @@ Release ="Release"
 * Build gameplay and sample-browser projects
 * To run the sample-browser, select the sample-browser project
 * Select the "Projects" section on the left to edit the project properties.
-* Chagne the run settings under the Desktop Qt 5.4 xxx 64bit kit by changing to the Run sub-tab.
+* Chagne the run settings under the Desktop Qt 5.4 xxx 64bit kit by changing to the Run sub-section tab.
 * Change the working directory to:
 ```
 %{buildDir}/..
