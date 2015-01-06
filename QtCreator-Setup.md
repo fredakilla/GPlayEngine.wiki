@@ -4,7 +4,7 @@ Before you get started you will have to download the dependencies separately:
 
 ## Install QT 5.4 (includes QtCreator)
 Download and install the latest Qt 5.4 that comes with QtCreator:
-* [http://qt-project.org/downloads](Qt 5.4 + QtCreator)
+* [https://www.qt.io/download-open-source/](Qt 5.4 + QtCreator)
 * Install to the default directory of ~/Qt
 
 ## Open and Configure (gameplay)
