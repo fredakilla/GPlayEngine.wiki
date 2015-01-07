@@ -112,7 +112,7 @@ After you have installed the XInput libraries either from DirectX SDK or Windows
     - Add `XInput.lib` as an Additional Dependency
 - Under `Configuration Properties -> Librarian -> General`
     - Add the path to where the Xinput.lib is installed
-        - Windows 7 with DirectX SDK: `C:\Program Files (x64)\Microsoft DirectX SDK (June 2010)\Lib\x64`
-        - Windows 8+ with Windows SDK: `C:\Program Files (x64)\Windows Kits\8.0\Lib\Win8\um\x64`
+        - Windows 7 with DirectX SDK: `C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Lib\x64`
+        - Windows 8 with Windows 8.1 SDK: `C:\Program Files (x86)\Windows Kits\8.1\Lib\Win8\um\x64`
 
 Once you've done that, you should receive connect and disconnect events from XInput-compatible controllers.  You can then poll the state of these using the Gamepad class just as you would a virtual gamepad or a gamepad on any other platform.
