@@ -5,6 +5,10 @@ Before you get started you will have to download the dependencies separately:
 ## Install Visual Studio 2013
 - [Install Visual Studio Express 2013 for Windows Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-express)
 
+## Install Windows SDK (for Windows 7, 8+, 10)
+- [Install Windows SDK for Windows 8.1]
+(http://msdn.microsoft.com/en-us/windows/desktop/bg162891.aspx)
+
 ## Building
 - Open `gameplay.sln`
 - `Build > Build Solution` (F7)
