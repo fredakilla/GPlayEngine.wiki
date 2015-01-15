@@ -92,27 +92,7 @@ This will create two gamepads at startup.  A connected event will be triggered f
 Gamepads are supported on all platforms except iOS (coming soon)
 
 * **Linux** - XBox360, PlayStation3, Logitech F310/F510/F710
-* **Windows** - XBox 360, Logitech F310/F510/F710  **(See details below to enable)**
+* **Windows** - XBox 360, Logitech F310/F510/F710 
 * **MacOSX** - XBox 360, PlayStation3, Logitech F310/F510
-* **Android** - XBox360, PlayStation3, Logitech F310/F510/F710, MOGA BT+HID, SteelSeries BT+HID
+* **Android** - XBox360, PlayStation3, Logitech F310/F510/F710, MOGA, SteelSeries
 * **iOS** - Coming soon...
-
-### Enabling Gamepad support on Windows
-Gamepad support in Windows is implemented with XInput which must be downloaded seperately. 
-By default, this functionality is not enabled. Here are the simple step to build gamepad support into gameplay:
-
-1. Download and install XInput library:
-**Windows 7** - Download and install [DirectX SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=6812).
-**Windows 8** - Download and install the [Windows 8 SDK](http://msdn.microsoft.com/en-us/windows/desktop/hh852363.aspx).
-
-2. Update the projects settings:
-After you have installed the XInput libraries either from DirectX SDK or Windows 8 SDK, you'll need to add a few things to the property pages of the 'gameplay' project and your game/samples.
-- Add `GP_USE_GAMEPAD` to your list of pre-processor definitions in `Configuration Properties -> C/C++ -> Preprocessor`
-- Under `Configuration Properties -> Librarian -> Input`
-    - Add `XInput.lib` as an Additional Dependency
-- Under `Configuration Properties -> Librarian -> General`
-    - Add the path to where the Xinput.lib is installed
-        - Windows 7 with DirectX SDK: `C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Lib\x64`
-        - Windows 8 with Windows 8.1 SDK: `C:\Program Files (x86)\Windows Kits\8.1\Lib\Win8\um\x64`
-
-Once you've done that, you should receive connect and disconnect events from XInput-compatible controllers.  You can then poll the state of these using the Gamepad class just as you would a virtual gamepad or a gamepad on any other platform.
