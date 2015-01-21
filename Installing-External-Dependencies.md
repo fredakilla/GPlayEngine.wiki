@@ -13,3 +13,7 @@ Run the following command-line from the top-level directory of your GamePlay rep
     ./install.sh
 
 This script requires curl. See the setup instructions for [Linux](Linux-Setup) and [Mac](Apple-Xcode-Setup).
+
+### Source
+
+The install scripts pull down a zip archive.  This zip archive is created by compiling the http://github.com/gameplay3d/GamePlay-deps project.
