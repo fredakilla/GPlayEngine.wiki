@@ -5,10 +5,11 @@ Before you get started you will have to download the dependencies separately:
 ## Install Visual Studio 2013
 - [Install Visual Studio Express 2013 for Windows Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-express)
 
-## Install Windows SDK 8.1 (for Windows 7, 8+, 10)
-- [Install Windows SDK for Windows 8.1]
-(http://msdn.microsoft.com/en-us/windows/desktop/bg162891.aspx)
-
+## Install DirectX SDK - June 10
+- [Install Direct SDK] (http://www.microsoft.com/en-ca/download/details.aspx?id=6812)
+- Use the default installation path which the project are setup for:
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)
+ 
 ## Building
 - Open `gameplay.sln`
 - `Build > Build Solution` (F7)
