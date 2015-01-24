@@ -1,6 +1,6 @@
 # GamePlay Wiki
 
-<img align="right" src="https://raw.github.com/wiki/gameplay3d/GamePlay/img/logo.png" alt="gameplay3d" />
+<img align="right" src="https://raw.githubusercontent.com/gameplay3d/GamePlay/master/gameplay/res/icon.png"/>
 
 - [Website](http://gameplay3d.org)
 - [Forums](http://www.gameplay3d.org/forums/)
