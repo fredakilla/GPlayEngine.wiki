@@ -3,8 +3,8 @@ The gameplay-encoder comes pre-built for Windows, MacOS X and Linux Ubuntu in th
 To build the gameplay-encoder yourself, follow the instructions on this page.
 
 ## Building with FBX Support on Windows using Visual Studio
-- Download and install the FBX SDK: http://www.autodesk.com/fbx
-- The gameplay-encoder has been setup to look for the FBX SDK in the default installing directory `C:/Program Files/Autodesk/FBX/FBX SDK/2015.1`
+- Download and install the FBX SDK: http://www.autodesk.com/fb
+- The gameplay-encoder has been setup to look for the FBX SDK in the default installing directory `C:\Program Files\Autodesk\FBX\FBX SDK\2015.1`
   * Update the paths in `gameplay-encoder.vcxproj` if you did not install the FBX SDK in the default installation directory
 - Open `gameplay-encoder.sln` in Visual Studio
 - Build gameplay-encoder
