@@ -15,7 +15,7 @@
 - [[Visual Studio|Visual-Studio-Setup]] (Windows)
 - [[Apple Xcode|Apple-Xcode-Setup]] (MacOSX, iOS)
 - [[CMake|CMake Setup - Linux]] (Linux)
-- [[QtCreator|QtCreator-Setup]] (Linux,MacOSX)
+- [[QtCreator|QtCreator-Setup]] (Linux, MacOSX, Windows)
 - [[Eclipse|Eclipse-Setup]] (Linux, Android)
 - [[Android NDK|Android-NDK-Setup]] (Android)
 
