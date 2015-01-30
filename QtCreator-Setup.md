@@ -3,7 +3,7 @@ Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
 ## Install Qt 5.4 (includes QtCreator)
-Download and install the latest Qt 5.4 that comes with QtCreator:
+Download and install the latest Qt 5.4 64-bit for Linux, MacOSX or Windows that comes with QtCreator:
 * [Qt 5.4 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
