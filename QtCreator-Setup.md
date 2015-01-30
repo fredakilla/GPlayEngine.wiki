@@ -37,7 +37,11 @@ Release ="Release"
 %{buildDir}/..
 ```
 
+## Debugging
 
+* Linux and MacOSX should be setup to Debug without any additional software.
+* On Windows you need to install the additional "Standalone Debugging Tools for Windows (WinDbg)"
+https://msdn.microsoft.com/en-us/windows/hardware/hh852365
 
 
 
