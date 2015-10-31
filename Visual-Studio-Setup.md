@@ -5,7 +5,7 @@ Before you get started you will have to download the dependencies separately:
 ## Install Visual Studio 2013
 - [Install Visual Studio Express 2013 for Windows Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-express)
 
-## Install DirectX SDK - June 10
+## Install DirectX SDK
 - [Install Direct SDK] (http://www.microsoft.com/en-ca/download/details.aspx?id=6812)
 - Use the default installation path which the project are setup for:
 C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)
