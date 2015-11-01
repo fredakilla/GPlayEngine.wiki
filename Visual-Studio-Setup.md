@@ -8,6 +8,7 @@ Before you get started you will have to download the dependencies separately:
 ## Install DirectX SDK
 - [Install Direct SDK] (http://www.microsoft.com/en-ca/download/details.aspx?id=6812)
 - Use the default installation path which the project are setup for:
+
 C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)
  
 ## Building
