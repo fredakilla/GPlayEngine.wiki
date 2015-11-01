@@ -13,10 +13,10 @@
 <a name="Setup"></a>
 ## Setup
 - [[Visual Studio|Visual-Studio-Setup]] (Windows)
-- [[Apple Xcode|Apple-Xcode-Setup]] (MacOSX, iOS)
+- [[Apple Xcode|Apple-Xcode-Setup]] (MacOSX)
 - [[CMake|CMake-Linux-Setup]] (Linux)
 - [[QtCreator|QtCreator-Setup]] (Linux, MacOSX, Windows)
-- [[Android NDK|Android-NDK-Setup]] (Android)
+- [[Android NDK|Android-NDK-Setup]] (Linux, MacOSX, Windows)
 
 <a name="Developer_Guide"></a>
 ## Developer Guide
