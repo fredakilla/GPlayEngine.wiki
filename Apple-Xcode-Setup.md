@@ -1,8 +1,14 @@
-## Install External Dependencies
-Before you get started you will have to download the dependencies separately:
-* [Installing External Dependencies](Installing-External-Dependencies)
+## Install MacOS X
+- MacOS X 10.8 (Mountain Lion)
+- MacOS X 10.9 (Mavericks)
+- MacOS X 10.10 (El Capitan)
 
-## Apple Xcode 6.1 (MacOS X, iOS)
+## Install External Dependencies
+Run the following command-line from the top-level directory of your GamePlay repository:
+
+    ./install.sh
+
+## Apple Xcode 6+ (MacOS X, iOS)
 
 1. [Download and install Apple Xcode](https://developer.apple.com/xcode/)
 2. Open **gameplay.xcworkspace**.
