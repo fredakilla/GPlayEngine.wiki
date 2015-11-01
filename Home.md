@@ -22,17 +22,17 @@ These are the supported development environments for each specific operating sys
 </tr>
 <tr>
   <td>Microsoft Windows</td>
-  <td>Visual Studio</td>
+  <td>Visual Studio, QTCreator</td>
   <td>Windows</td>
 </tr>
 <tr>
   <td>Apple MacOS X</td>
-  <td>Xcode</td>
+  <td>Xcode, QTCreator</td>
   <td>MacOS X</td>
 </tr>
 <tr>
   <td>Linux Ubuntu</td>
-  <td>CMake</td>
+  <td>CMake, QTCreator</td>
   <td>Linux</td>
 </tr>
 </table>
