@@ -1,7 +1,7 @@
 ## Install Linux
 - Ubuntu 12.04
 - Ubuntu 14.04
-- Other distributions should work too.
+- Other distributions are working too.
 
 ## Install Linux Dependencies
 
