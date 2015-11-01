@@ -10,14 +10,58 @@
 - [API Reference](http://gameplay3d.github.com/GamePlay/api/index.html)
 - [File Formats Reference](http://gameplay3d.github.com/GamePlay/docs/file-formats.html)
 
-<a name="Setup"></a>
-## Setup
-- [[Visual Studio|Visual-Studio-Setup]] (Windows)
-- [[Apple Xcode|Apple-Xcode-Setup]] (MacOSX, iOS)
-- [[CMake|CMake-Linux-Setup]] (Linux)
-- [[QtCreator|QtCreator-Setup]] (Linux, MacOSX, Windows)
-- [[Android NDK|Android-NDK-Setup]] (Android)
+## Development Environments
 
+These are the supported development environments for each specific operating system as a target platform.
+
+<table width="90%">
+<tr>
+  <th align="left" width="33%">Desktop OS</th>
+  <th align="left" width="33%">Tool</th>
+  <th align="left">Development environment</th>
+</tr>
+<tr>
+  <td>Microsoft Windows</td>
+  <td>Visual Studio</td>
+  <td>Windows</td>
+</tr>
+<tr>
+  <td>Apple MacOS X</td>
+  <td>Xcode</td>
+  <td>MacOS X</td>
+</tr>
+<tr>
+  <td>Linux Ubuntu</td>
+  <td>CMake</td>
+  <td>Linux</td>
+</tr>
+</table>
+
+<table width="90%">
+<tr>
+  <th align="left" width="33%">Mobile OS</th>
+  <th align="left" width="33%">Tool</th>
+  <th align="left">Development environment</th>
+</tr>
+<tr>
+  <td>iOS</td>
+  <td>Xcode</td>
+  <td>MacOS X</td>
+</tr>
+<tr>
+  <td>Android</td>
+  <td>Android NDK</td>
+  <td>Linux, Windows, MacOS X</td>
+</tr>
+</table>
+
+## Setup instructions
+
+Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
+* [[Visual Studio|Visual-Studio-Setup]] (Windows)
+* [[Apple Xcode|Apple-Xcode-Setup]] (MacOS X, iOS)
+* [[Linux|CMake-Linux-Setup]] (Ubuntu)
+* [[Android NDK|Android-NDK-Setup]] (Android)
 <a name="Developer_Guide"></a>
 ## Developer Guide
  - [[Overview]]
