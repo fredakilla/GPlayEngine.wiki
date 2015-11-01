@@ -70,7 +70,7 @@ Listed below are the basic setup instructions for downloading and installing the
  - [[Overview]]
  - [[Compiling framework]]
  - [[Assets and authoring]]
- - [[Game Class]]
+ - [[Game class]]
  - [[Input and sensors]]
  - [[Text and Fonts]]
  - [[Sprites]]
