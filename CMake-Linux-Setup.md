@@ -9,12 +9,11 @@
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev libgtk2.0-dev curl libpcrecpp0:i386 lib32z1-dev
 ```
 ## Install External Dependencies
+Run the following command-line from the top-level directory of your GamePlay repository:
 
-Before you compile gameplay, you will have to download the dependencies separately:
+    ./install.sh
 
-* [Installing External Dependencies](Installing-External-Dependencies)
-
-## Building on Ubuntu
+## Building
 Run the following from the top-level directory of your GamePlay repository:
 ```
 mkdir build
