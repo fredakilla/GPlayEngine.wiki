@@ -17,8 +17,8 @@ These are the supported development environments for each specific operating sys
 <table width="90%">
 <tr>
   <th align="left" width="33%">Desktop OS</th>
-  <th align="left" width="33%">Tool</th>
-  <th align="left">Development environment</th>
+  <th align="left" width="33%">Tools</th>
+  <th align="left">Development Environment</th>
 </tr>
 <tr>
   <td>Microsoft Windows</td>
