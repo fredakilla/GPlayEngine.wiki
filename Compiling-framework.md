@@ -43,7 +43,7 @@ These are the supported development environments for each specific operating sys
   <td>MacOS X</td>
 </tr>
 <tr>
-  <td>Android/BlackBerry</td>
+  <td>Android</td>
   <td>Android NDK or Eclipse</td>
   <td>Linux, Windows, MacOS X</td>
 </tr>
