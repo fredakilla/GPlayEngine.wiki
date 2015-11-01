@@ -4,9 +4,9 @@ Game assets are extremely important for the quality of a good game. Not only do 
 
 A very practical way to ensure that you're being efficient is to always bundle and load all your game assets as binary formats. Common assets include images, fonts, audio, and 3-D scenes. Most game engines will always include some sort of authoring tool to allow developers to encode and process their content to be game-ready. The gameplay framework also includes an executable tool for this called the gameplay-encoder.
 
-## Using fonts and 3-D scenes
+## Using fonts and 3D scenes
 
-For fonts and 3-D scenes, you will want to support industry-standard file formats, such as [TrueType](http://en.wikipedia.org/wiki/TrueType) for fonts and popular 3-D scene formats such as [FBX](http://usa.autodesk.com/fbx/) formats. 
+For fonts and 3D scenes, you will want to support industry-standard file formats, such as [TrueType](http://en.wikipedia.org/wiki/TrueType) for fonts and popular 3-D scene formats such as [FBX](http://usa.autodesk.com/fbx/) formats. 
 
 Although these formats are popular and have the widest support in tooling options, they are not considered efficient runtime formats. The gameplay library requires that you convert these formats to its documented [gameplay bundle format](https://github.com/gameplay3d/GamePlay/blob/master/tools/encoder/gameplay-bundle.txt) (.gpb) using the [gameplay-encoder](https://github.com/gameplay3d/GamePlay/tree/master/tools/encoder) executable.
 
