@@ -16,5 +16,5 @@ This script requires curl on Linux and MacOS X. Ensure you have installed first.
 
 ### Source
 
-The install scripts pull down a zip archive with all the precompiled third-party libraries used.
+The install scripts pull down a zip archive with all the precompiled third-party libraries required.
 However, if you think you need to compile the source for some variation, it can be created by compiling the http://github.com/gameplay3d/GamePlay-deps project.
