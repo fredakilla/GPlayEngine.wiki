@@ -16,7 +16,6 @@
 - [[Apple Xcode|Apple-Xcode-Setup]] (MacOSX, iOS)
 - [[CMake|CMake-Linux-Setup]] (Linux)
 - [[QtCreator|QtCreator-Setup]] (Linux, MacOSX, Windows)
-- [[Eclipse|Eclipse-Setup]] (Linux, Android)
 - [[Android NDK|Android-NDK-Setup]] (Android)
 
 <a name="Developer_Guide"></a>
