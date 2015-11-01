@@ -1,5 +1,4 @@
 ## Install MacOS X
-- MacOS X 10.8 (Mountain Lion)
 - MacOS X 10.9 (Mavericks)
 - MacOS X 10.10 (El Capitan)
 
