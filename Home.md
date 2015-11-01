@@ -41,7 +41,7 @@ These are the supported development environments for each specific operating sys
 <tr>
   <th align="left" width="33%">Mobile OS</th>
   <th align="left" width="33%">Tool</th>
-  <th align="left">Development environment</th>
+  <th align="left">Development Environment</th>
 </tr>
 <tr>
   <td>iOS</td>
