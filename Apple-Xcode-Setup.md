@@ -7,7 +7,7 @@ Run the following command-line from the top-level directory of your GamePlay rep
 
     ./install.sh
 
-## Apple Xcode 6+ (MacOS X, iOS)
+## Apple Xcode (MacOS X, iOS)
 
 1. [Download and install Apple Xcode](https://developer.apple.com/xcode/)
 2. Open **gameplay.xcworkspace**.
