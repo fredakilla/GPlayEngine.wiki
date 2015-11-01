@@ -1,5 +1,7 @@
 ## Install Windows
-- Windows 7, 8, 10
+- Windows 7
+- Windows 8.1
+- Windows 10
 
 ## Install External Dependencies
 
