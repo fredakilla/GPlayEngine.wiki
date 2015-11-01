@@ -2,8 +2,11 @@
 - Windows 7, 8, 10
 
 ## Install External Dependencies
-Before you get started you will have to download the dependencies separately:
-* [Installing External Dependencies](Installing-External-Dependencies)
+Before you get started you will have to install the dependencies:
+
+* Run the following command-line from the top-level directory of your GamePlay repository:
+
+    install.bat
 
 ## Install Visual Studio 2013
 - [Install Visual Studio 2013 for Windows Desktop](https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx)
