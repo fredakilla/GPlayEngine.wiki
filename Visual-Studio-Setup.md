@@ -28,7 +28,7 @@ C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)
 
 ### Unable to start program
 
-`Unable to start program 'C:\Git\gaming\GamePlay\windows\x86\Release\gameplay.lib'`
+`Unable to start program 'C:\Git\gaming\GamePlay\windows\x64\Release\gameplay.lib'`
 
 This error occurs when the gameplay library is set as the StartUp Project.
 
