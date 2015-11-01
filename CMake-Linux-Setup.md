@@ -1,3 +1,7 @@
+## Install Linux
+- Ubuntu 12.04 (Tested)
+- Ubuntu 14.04 (Tested)
+
 ## Install Linux Dependencies
 
 ```bash
