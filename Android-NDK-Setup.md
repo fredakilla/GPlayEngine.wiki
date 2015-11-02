@@ -1,6 +1,4 @@
-This page explains how to compile gameplay for Android devices.
-
-Android NDK development works on Linux, MacOSX and Windows desktop environments.
+Android NDK development works on Linux, MacOSX and Windows development environments.
 
 ## Install External Dependencies
 Before you get started you will have to download the dependencies separately:
