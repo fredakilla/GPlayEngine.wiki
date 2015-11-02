@@ -14,12 +14,15 @@ To develop on an [issue or feature](https://github.com/gameplay3d/GamePlay/issue
 Here are the steps to create your development environment from our 'next' branch for development on the next release milestone:
 
 1. Create your own developer fork.
+
 Use the **Fork** button on the github website.
 
 2. Checkout the 'next' branch:
+
 `git checkout next`
 
 3. Add 'upstream' remote:
+
 `git remote add upstream https://github.com/gameplay3d/GamePlay.git`
 
 # Pulling from 'upstream'
