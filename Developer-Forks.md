@@ -27,6 +27,7 @@ Use the **Fork** button on the github website.
 
 # Pulling from 'upstream'
 To pull adhoc changes from the main gameplay3d/Gameplay 'next' branch into your developer fork:
+
 `git pull upstream next`
 
 # Submitting changes (Pull Requests)
