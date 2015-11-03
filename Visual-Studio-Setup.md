@@ -9,8 +9,8 @@ Run the following command-line from the top-level directory of your GamePlay rep
 
     install.bat
 
-## Install Visual Studio 2013
-- [Install Visual Studio 2013 for Windows Desktop](https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx)
+## Install Visual Studio 2013 (master) and 2015 (next)
+- [Install Visual Studio Community](https://www.visualstudio.com/downloads/download-visual-studio-vs)
 
 ## Install DirectX SDK
 - [Install Direct SDK] (http://www.microsoft.com/en-ca/download/details.aspx?id=6812)
