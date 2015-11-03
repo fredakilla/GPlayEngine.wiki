@@ -1,4 +1,4 @@
-## Install Windows
+## Install Windows (64-bit)
 - Windows 7
 - Windows 8.1
 - Windows 10
