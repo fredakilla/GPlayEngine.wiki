@@ -1,5 +1,5 @@
 ## Install Linux
-- Ubuntu 14.04
+- Ubuntu 14.04 64-bit
 - Other distributions have been known to be working.
 
 ## Install Linux Dependencies
