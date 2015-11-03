@@ -1,4 +1,4 @@
-## Install MacOS X
+## Install MacOS X (64-bit)
 - MacOS X 10.9 (Mavericks)
 - MacOS X 10.10 (El Capitan)
 
