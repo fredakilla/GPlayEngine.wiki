@@ -22,7 +22,7 @@ These are the supported development environments for each specific operating sys
 </tr>
 <tr>
   <td>Microsoft Windows</td>
-  <td>Visual Studio, QTCreator</td>
+  <td>Visual Studio</td>
   <td>Windows</td>
 </tr>
 <tr>
