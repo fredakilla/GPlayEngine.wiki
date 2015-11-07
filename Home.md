@@ -62,7 +62,7 @@ Listed below are the basic setup instructions for downloading and installing the
 * [[Visual Studio|Visual-Studio-Setup]] (Windows)
 * [[Xcode|Xcode-Setup]] (MacOS X, iOS)
 * [[CMake|CMake-Linux-Setup]] (Linux)
-* [[QtCreator|QtCreator-Setup]] (Windows, MacOS X, Linux)
+* [[QtCreator|QtCreator-Setup]] (Linux, MacOS X, Windows)
 * [[Android NDK|Android-NDK-Setup]] (Android)
 
 
