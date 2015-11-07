@@ -7,12 +7,13 @@ Download and install the latest Qt 5.5.1 64-bit for Linux, MacOSX or Windows tha
 * [Qt 5.5 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
-**Note:** Qt 5.5.1 on Windows only supports prebuilts up to VS2013. GamePlay is now using VS2015. Therefore if you  want to use QtCreator on Windows you will need to build Qt 5.5.1 from source and configured with win32-msvc2015 -opengl desktop.
+**Note:** Qt 5.5.1 on Windows only supports pre-builts up to VS2013 with ANGLE. 
+However, GamePlay is now setup to use VS2015. Therefore, on Windows you will need to build Qt 5.5.1 from source yourself using configure with win32-msvc2015 -opengl desktop.
 
 ## Open and Configure (gameplay)
 
 * Open gameplay/gameplay.pro
-* Under "Configure Project" tab select "Desktop Qt 5.5 xxx 64bit" and expand "Details" section.
+* Under "Configure Project" tab select "Desktop Qt 5.5.1 xxx 64bit" and expand "Details" section.
 * Change the enormous default user based build paths for Debug and Release to:
 ```
 Debug = "Debug"
@@ -22,7 +23,7 @@ Release ="Release"
 ## Open and Configure (sample-browser)
 
 * Open samples/browser/sample-browser.pro
-* Under "Configure Project" tab select "Desktop Qt 5.5 xxx 64bit" and expand "Details" section.
+* Under "Configure Project" tab select "Desktop Qt 5.5.1 xxx 64bit" and expand "Details" section.
 * Change the enormous default user based build paths for Debug and Release to:
 ```
 Debug = "Debug"
@@ -33,7 +34,7 @@ Release ="Release"
 * Build gameplay and sample-browser projects
 * To run the sample-browser, select the sample-browser project
 * Select the "Projects" section on the left to edit the project properties.
-* Chagne the run settings under the Desktop Qt 5.5 xxx 64bit kit by changing to the Run sub-section tab.
+* Chagne the run settings under the Desktop Qt 5.5.1 xxx 64bit kit by changing to the Run sub-section tab.
 * Change the working directory to:
 ```
 %{buildDir}/..
@@ -42,7 +43,7 @@ Release ="Release"
 ## Debugging
 
 * Linux and MacOSX should be setup to Debug without any additional software.
-* On Windows you need to install the additional "Standalone Debugging Tools for Windows (WinDbg)"
+* Windows needs to install the additional "Standalone Debugging Tools for Windows (WinDbg)"
 https://msdn.microsoft.com/en-us/windows/hardware/hh852365
 
 
