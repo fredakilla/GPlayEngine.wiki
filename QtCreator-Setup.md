@@ -7,7 +7,7 @@ Download and install the latest Qt 5.5 64-bit for Linux, MacOSX or Windows that 
 * [Qt 5.5 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
-Note: Qt 5.5 only support up to VS 2013. GamePlay is now default to VS 2015. 
+**Note:** Qt 5.5 only support up to VS 2013. GamePlay is now default to VS 2015. 
 Therefore you will need to build Qt 5.5.1 from source configured with OpenGL and creating a custom vs2015 mkspec.
 
 ## Open and Configure (gameplay)
