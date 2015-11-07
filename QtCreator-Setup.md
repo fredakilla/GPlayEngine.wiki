@@ -2,12 +2,12 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Install Qt 5.5 (includes QtCreator)
-Download and install the latest Qt 5.5 64-bit for Linux, MacOSX or Windows that comes with QtCreator:
+## Install Qt 5.5.1 (includes QtCreator)
+Download and install the latest Qt 5.5.1 64-bit for Linux, MacOSX or Windows that comes with QtCreator:
 * [Qt 5.5 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
-**Note:** Qt 5.5 on Windows only supports up to VS 2013. GamePlay is now using VS 2015. Therefore if you really want to use QtCreator on Windows you will need to build Qt 5.5.1 from source and configured with -OpenGL and create your own custom vs2015 mkspec by copying the vs2013 and changing for vs2015.
+**Note:** Qt 5.5.1 on Windows only supports prebuilts up to VS2013. GamePlay is now using VS2015. Therefore if you  want to use QtCreator on Windows you will need to build Qt 5.5.1 from source and configured with win32-msvc2015 -opengl desktop.
 
 ## Open and Configure (gameplay)
 
