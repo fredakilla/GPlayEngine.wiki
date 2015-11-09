@@ -27,3 +27,10 @@
 `configure -developer-build -opensource -nomake examples -nomake tests -opengl desktop`
 
 `nmake`
+
+* Add the following to your system environment variables:
+`QTDIR = C:\Qt\qt5\qtbase`
+
+`QT_QPA_PLATFORM_PLUGIN_PATH = %QTDIR%\plugins\platforms\`
+
+* Run QtCreator.ext and add your Qt 5.6 Kit.
