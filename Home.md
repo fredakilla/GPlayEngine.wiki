@@ -22,17 +22,17 @@ These are the supported development environments for each specific operating sys
 </tr>
 <tr>
   <td>Microsoft Windows</td>
-  <td>Visual Studio, QtCreator</td>
+  <td>Visual Studio, Qt Creator</td>
   <td>Windows</td>
 </tr>
 <tr>
   <td>Apple MacOS X</td>
-  <td>Xcode, QTCreator</td>
+  <td>Xcode, QT Creator</td>
   <td>MacOS X</td>
 </tr>
 <tr>
   <td>Linux Ubuntu</td>
-  <td>CMake, QTCreator</td>
+  <td>CMake, QT Creator</td>
   <td>Linux</td>
 </tr>
 </table>
@@ -62,7 +62,7 @@ Listed below are the basic setup instructions for downloading and installing the
 * [[Visual Studio|Visual-Studio-Setup]] (Windows)
 * [[Xcode|Xcode-Setup]] (MacOS X, iOS)
 * [[CMake|CMake-Linux-Setup]] (Linux)
-* [[QtCreator|QtCreator-Setup]] (Linux, MacOS X, Windows)
+* [[Qt Creator|QtCreator-Setup]] (Linux, MacOS X, Windows)
 * [[Android NDK|Android-NDK-Setup]] (Android)
 
 
