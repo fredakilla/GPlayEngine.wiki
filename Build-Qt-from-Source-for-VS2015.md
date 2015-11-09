@@ -34,4 +34,4 @@
 
 `QT_QPA_PLATFORM_PLUGIN_PATH = %QTDIR%\plugins\platforms\`
 
-* Run QtCreator.ext and add your Qt 5.6 Kit.
+* Run QtCreator.exe and add your Qt 5.6 Kit.
