@@ -7,8 +7,10 @@ Download and install the latest Qt 5.5.1 64-bit for Linux, MacOSX or Windows tha
 * [Qt 5.5 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
-**Note:** Qt 5.5.1 on Windows only supports pre-builts up to VS2013 with ANGLE. 
-However, GamePlay is now setup to use VS2015. Therefore, on Windows you will need to build Qt 5.5.1 from source yourself using configure with win32-msvc2015 -opengl desktop.
+**Note:** Qt 5.5.1 on Windows only supports pre-builts up to VS2013.
+However, GamePlay is prebuilt dependencies for VS2015. 
+On Windows you will need to build Qt 5.6 from git sources using a
+configure with win32-msvc2015 -opengl desktop.
 
 ## Open and Configure (gameplay)
 
