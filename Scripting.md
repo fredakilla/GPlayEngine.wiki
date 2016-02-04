@@ -142,32 +142,40 @@ The template argument corresponds to the return type of the callback function, t
     end
     ```
     **Note:** you can't pass an enumeration value to a function that doesn't explicitly take an enumeration type (i.e. Control::setTextColor, which takes an unsigned char). In these cases, you need to look up the enumeration values and pass them directly.
-* On any function that returns a pointer that is owned by the user calling that function (i.e. a create() function), add `@script{create}` as the last line of its Doxygen comments.
-* On any function, variable, class, struct, enum, etc. that should not be accessible from Lua (except for things that are static to a .cpp file, which are already ignored), add `@script{ignore}` to its Doxygen comments.
-* On any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.
 
 ## Generating user defined script bindings
 
-The following instructions detail how to generate Lua script bindings for your own project. Note: this requires doxygen to be installed.
+The gameplay-luagen tool is used to automatically generate all of gameplay's built-in Lua script bindings. This tool takes doxygen xml files as in input and therefore requires doxygen to be installed.
+
+Prior to generating custom script bindings for your project, check the following:
+* For any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.
+* For any remaining function, variable, class, struct, enum, etc. that should not be accessible from Lua, add `@script{ignore}` to its Doxygen comments.
+* For any function that allocates or returns an object that is owned (i.e. created/allocated) by the user calling that function, add `@script{create}` to its Doxygen comments. This ensures that Lua will automatically garbage collect the object when it goes out of scope, by calling `Ref::release` for an object that derives from Ref, or `delete` for all other objects.
+
+To generate custom Lua script bindings for your own project:
 
 1. Copy the gameplay-luagen.doxyfile file to your project's root directory (and rename it). Then, either manually using a text editor or using the Doxywizard tool, go to the INPUT section and ensure both that the path to gameplay's 'src' folder is valid (relative to where the doxyfile is) and that your own source folder is added.
-2. Run doxygen using the above doxyfile from your project's root directory. For example, run `doxygen my-project.doxyfile` from the command line or run Doxygen using the Doxywizard application.
+2. Run doxygen using the above doxyfile from your project's root directory. For example, run `doxygen my-project.doxyfile` from the command line or run Doxygen using the Doxywizard application. This will generate an 'xml' folder containing xml doxygen files to be used by the script generator.
 3. Create a 'lua' folder inside your source folder.
 4. Run gameplay-luagen using the following command (make sure you have a trailing '/' for the output directory (second) parameter):
-```
-path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml/ path-to-your-source/lua/ <your-project-name-here>
-```
-Note: the parameter <your-project-name-here> is used as the namespace that the bindings are generated within. This can be anything you want except for "gameplay".
-5. Ensure that your project has `path-to-gameplay/gameplay/src/lua` in its include path.
-6. Add the generated Lua script bindings (.h/.cpp) files from path-to-your-source/lua to your project.
-7. Compile and run - now you can use your own classes from Lua scripts.
+    ```
+    path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml/ path-to-your-source/lua/ <your-namespace>
+    ```
+    Note: the parameter <your-namespace> is used as the namespace that the bindings are generated within. This can be anything you want except for "gameplay".
+
+5. Ensure your project has its 'src' folders in its include path to allow generated script bindings in the 'lua' folder to correctly resolve includes.
+6. Add the generated Lua script binding (.h/.cpp) files from `path-to-your-source/lua` to your project.
+7. From your Game class, #include the generated `path-to-your-source/lua/lua_all_bindings.h` and add a call to `<your-namespace>::lua_RegisterAllBindings()` in your Game's initialize method.
+8. Compile and run - now you can use your own classes from Lua scripts.
+
+Note: Some complex code is not supported by the generator. If your custom bindings do not compile, review the problematic bindings and consider adding `@script{ignore}` to the original source and re-build the bindings.
 
 ## Disabling the lua bindings
 
-You can disable the lua bindings by adding the `#define` directive `NO_LUA_BINDINGS` and deleting the directory `gameplay/src/lua`.
+You can disable the built-in lua bindings by adding the `#define` directive `NO_LUA_BINDINGS` and deleting the directory `gameplay/src/lua`.
 
 * Add `NO_LUA_BINDINGS` to the Preprocessor Definitions for the gameplay project
 * Delete `gameplay/src/lua`
 * Remove `gameplay/src/lua` from your project (in Visual Studio and/or Xcode)
 
-This will prevent the gameplay lua binding functions from being registered on startup. However, lua will still be running. If you want to completely remove lua, you can remove `_lua = luaL_newstate();` from `ScriptController.cpp` and resolve any compilation errors.
+This will prevent the gameplay lua binding functions from being registered on startup. However, the lua runtime will still be loaded and initialized. If you want to completely remove lua, you can remove `_lua = luaL_newstate();` from `ScriptController.cpp` and resolve any compilation errors.
