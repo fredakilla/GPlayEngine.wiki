@@ -2,15 +2,15 @@
 Before you get started you will have to download the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
-## Install Qt 5.6.0 (includes QtCreator)
-Download and install the latest Qt 5.6.0 64-bit for Linux, MacOSX or Windows that comes with QtCreator:
+## Install Qt 5.6 (includes QtCreator)
+Download and install the latest Qt 5.6 64-bit for Linux, MacOSX or Windows that comes with QtCreator:
 * [Qt 5.6 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
 ## Open and Configure (gameplay)
 
 * Open gameplay/gameplay.pro
-* Under "Configure Project" tab select "Desktop Qt 5.5.1 xxx 64bit" and expand "Details" section.
+* Under "Configure Project" tab select "Desktop Qt 5.6.0 xxx 64bit" and expand "Details" section.
 * Change the enormous default user based build paths for Debug and Release to:
 ```
 Debug = "Debug"
