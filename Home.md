@@ -95,7 +95,6 @@ Listed below are the basic setup instructions for downloading and installing the
 <a name="Contributing"></a>
 ## Contributing
 - [[Contributing]]
-- [[Developer Forks]]
 
 ## How to search this wiki
 
