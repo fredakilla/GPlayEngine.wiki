@@ -28,7 +28,7 @@ These are the supported development environments for each specific operating sys
 <tr>
   <td>Apple MacOS</td>
   <td>Xcode, QT Creator</td>
-  <td>MacOS X</td>
+  <td>MacOS</td>
 </tr>
 <tr>
   <td>Linux Ubuntu</td>
