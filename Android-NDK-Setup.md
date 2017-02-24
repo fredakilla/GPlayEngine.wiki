@@ -1,4 +1,4 @@
-Android NDK development works on Windows, MacOSX and Linux development environments.
+Android NDK development works on Windows, MacOS and Linux development environments.
 
 ## Install External Dependencies
 Before you get started you will have to download the dependencies separately:
