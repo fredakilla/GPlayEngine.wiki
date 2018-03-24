@@ -1,4 +1,4 @@
-# GamePlay Wiki
+# GPlay3D Wiki
 
 <img align="right" src="https://raw.githubusercontent.com/gameplay3d/GamePlay/master/gameplay/res/icon.png"/>
 
