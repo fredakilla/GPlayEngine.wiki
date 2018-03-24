@@ -1,5 +1,5 @@
 ## Install the External Dependencies
-Before you get started you will have to innstall the dependencies separately:
+Before you get started you will have to install the dependencies separately:
 * [Installing External Dependencies](Installing-External-Dependencies)
 
 ## Install Qt 5.8 (includes QtCreator)
