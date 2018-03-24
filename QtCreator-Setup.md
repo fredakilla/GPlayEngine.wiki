@@ -7,9 +7,9 @@ Download and install the latest Qt 5.8 64-bit for Linux, MacOS or Windows that c
 * [Qt 5.8 + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
-## Open and Configure (gameplay)
+## Open and Configure
 
-* Open gameplay/gameplay.pro
+* Open GPlay3D/gplay3d-all.pro
 * Under "Configure Project" tab select "Desktop Qt 5.8.0 xxx 64bit" and expand "Details" section.
 * Change the enormous default user based build paths for Debug and Release to:
 ```
@@ -17,25 +17,10 @@ Debug = "Debug"
 Release ="Release"
 ```
 
-## Open and Configure (sample-browser)
-
-* Open samples/browser/sample-browser.pro
-* Under "Configure Project" tab select "Desktop Qt 5.8.0 xxx 64bit" and expand "Details" section.
-* Change the enormous default user based build paths for Debug and Release to:
-```
-Debug = "Debug"
-Release ="Release"
-```
 ## Build and Run
 
-* Build gameplay and sample-browser projects
-* To run the sample-browser, select the sample-browser project
-* Select the "Projects" section on the left to edit the project properties.
-* Chagne the run settings under the Desktop Qt 5.8.0 xxx 64bit kit by changing to the Run sub-section tab.
-* Change the working directory to:
-```
-%{buildDir}/..
-```
+* Build all (this will build GPlay3D library, samples and demos)
+* To run the samples, select and run.
 
 ## Debugging
 
