@@ -15,19 +15,19 @@ These are the supported development environments for each specific operating sys
   <th align="left">Development Environment</th>
 </tr>
 <tr>
+  <td>Linux Ubuntu</td>
+  <td>CMake, QtCreator</td>
+  <td>Linux</td>
+</tr>
+<tr>
   <td>Microsoft Windows</td>
-  <td>Visual Studio, Qt Creator</td>
+  <td>CMake, Visual Studio, QtCreator</td>
   <td>Windows</td>
 </tr>
 <tr>
   <td>Apple MacOS</td>
-  <td>Xcode, QT Creator</td>
+  <td>Xcode, QtCreator</td>
   <td>MacOS</td>
-</tr>
-<tr>
-  <td>Linux Ubuntu</td>
-  <td>CMake, QT Creator</td>
-  <td>Linux</td>
 </tr>
 </table>
 
@@ -52,10 +52,10 @@ These are the supported development environments for each specific operating sys
 ## Setup instructions
 
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
-* [[Xcode|Xcode-Setup]] (MacOS, iOS)
 * [[CMake|CMake-Linux-Setup]] (Linux)
 * [[CMake|CMake-Windows-Setup]] (Windows)
-* [[Qt Creator|QtCreator-Setup]] (Linux, Windows, MacOS)
+* [[QtCreator|QtCreator-Setup]] (Linux, Windows, MacOS)
+* [[Xcode|Xcode-Setup]] (MacOS, iOS)
 * [[Android NDK|Android-NDK-Setup]] (Android)
 
 ## Project repository
