@@ -52,7 +52,6 @@ These are the supported development environments for each specific operating sys
 ## Setup instructions
 
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
-* [[Visual Studio|Visual-Studio-Setup]] (Windows)
 * [[Xcode|Xcode-Setup]] (MacOS, iOS)
 * [[CMake|CMake-Linux-Setup]] (Linux)
 * [[CMake|CMake-Windows-Setup]] (Windows)
