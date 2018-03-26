@@ -79,8 +79,8 @@ Included in the project repository are the following notable folder and files:
   <td>External dependency libraries</td>
 </tr>
 <tr>
-  <td>/gameplay</td>
-  <td>The gameplay library</td>
+  <td>/gplay3d</td>
+  <td>The gplay3d library</td>
 </tr>
 <tr>
   <td>/samples</td>
@@ -106,10 +106,11 @@ Included in the project repository are the following notable folder and files:
 
 ## Getting started on desktop
 
-The quickest way to get started using the gameplay framework and tools is to simply start working in one of the desktop environments. 
+The quickest way to get started using the gplay3d framework and tools is to simply start working in one of the desktop environments. 
 
 You could use:
 
+- Qt Creator on Linux, Windows
 - Microsoft Visual Studio Express or Professional on a Windows
 - Xcode on Apple MacOS X
 
