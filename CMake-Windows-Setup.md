@@ -1,4 +1,11 @@
-## Install Visual-Studio 2015 or next versions.
+## Install Windows (64-bit)
+- Windows 7
+- Windows 8.1
+- Windows 10
+
+## Install Visual Studio 2015
+- [Install Visual Studio 2015 Community](https://www.visualstudio.com/downloads/download-visual-studio-vs)
+
 
 ## Install GPlay3D External Dependencies
 
@@ -20,3 +27,8 @@ Go to the BUILD directory.
 Open GPlay3D.sln.
 Build Solution.
 ```
+
+## Running a sample
+- Right click the sample you want to run
+- `Set as StartUp Project`
+- `Debug > Start Debugging` (F5)
