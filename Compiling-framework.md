@@ -11,22 +11,22 @@ These are the supported development environments for each specific operating sys
 <table width="90%">
 <tr>
   <th align="left" width="33%">Desktop OS</th>
-  <th align="left" width="33%">Tool</th>
-  <th align="left">Development environment</th>
+  <th align="left" width="33%">Tools</th>
+  <th align="left">Development Environment</th>
 </tr>
 <tr>
   <td>Microsoft Windows</td>
-  <td>Visual Studio</td>
+  <td>Visual Studio, Qt Creator</td>
   <td>Windows</td>
 </tr>
 <tr>
-  <td>Apple MacOS X</td>
-  <td>Xcode</td>
-  <td>MacOS X</td>
+  <td>Apple MacOS</td>
+  <td>Xcode, QT Creator</td>
+  <td>MacOS</td>
 </tr>
 <tr>
   <td>Linux Ubuntu</td>
-  <td>CMake</td>
+  <td>CMake, QT Creator</td>
   <td>Linux</td>
 </tr>
 </table>
@@ -35,17 +35,17 @@ These are the supported development environments for each specific operating sys
 <tr>
   <th align="left" width="33%">Mobile OS</th>
   <th align="left" width="33%">Tool</th>
-  <th align="left">Development environment</th>
+  <th align="left">Development Environment</th>
 </tr>
 <tr>
   <td>iOS</td>
   <td>Xcode</td>
-  <td>MacOS X</td>
+  <td>MacOS</td>
 </tr>
 <tr>
   <td>Android</td>
   <td>Android NDK</td>
-  <td>Linux, Windows, MacOS X</td>
+  <td>Linux, Windows, MacOS</td>
 </tr>
 </table>
 
@@ -53,8 +53,9 @@ These are the supported development environments for each specific operating sys
 
 Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
 * [[Visual Studio|Visual-Studio-Setup]] (Windows)
-* [[Apple Xcode|Apple-Xcode-Setup]] (MacOS X, iOS)
-* [[Linux|CMake-Linux-Setup]] (Ubuntu)
+* [[Xcode|Xcode-Setup]] (MacOS, iOS)
+* [[CMake|CMake-Linux-Setup]] (Linux)
+* [[Qt Creator|QtCreator-Setup]] (Linux, Windows, MacOS)
 * [[Android NDK|Android-NDK-Setup]] (Android)
 
 ## Project repository
