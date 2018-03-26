@@ -111,11 +111,11 @@ The quickest way to get started using the gplay3d framework and tools is to simp
 
 You could use:
 
-- Qt Creator on Linux, Windows
+- QtCreator on Linux, Windows, MacOS
 - Microsoft Visual Studio Express or Professional on a Windows
 - Xcode on Apple MacOS X
 
-Just open either `gameplay.sln` or `gameplay.xcworkspace`.These solutions/workspaces are set up by default to build all the projects needed and to run the samples you have selected as active.
+Generate project files using cmake or open the gplay3d-all.pro QtCreator file project.
 
 ## Getting started on mobile
 
