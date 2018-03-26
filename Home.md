@@ -44,4 +44,4 @@
 ## How to search this wiki
 
 To search this wiki using Google, include this string in your search:
-[`site:https://github.com/gameplay3d/GamePlay/wiki`](http://www.google.ca/#hl=en&output=search&q=site:%2F%2Fhttps%3A%2F%2Fgithub.com%2Fgameplay3d%2FGamePlay%2Fwiki)
+[`site:https://github.com/fredakilla/GPlay3D/wiki`](http://www.google.com/#hl=en&output=search&q=site:%2F%2Fhttps%3A%2F%2Fgithub.com%2Ffredakilla%2FGPlay3D%2Fwiki)
