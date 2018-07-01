@@ -2,32 +2,36 @@ Game assets are extremely important for the quality of a good game. Not only do 
 
 ## Binary game assets
 
-A very practical way to ensure that you're being efficient is to always bundle and load all your game assets as binary formats. Common assets include images, fonts, audio, and 3-D scenes. Most game engines will always include some sort of authoring tool to allow developers to encode and process their content to be game-ready. The gameplay framework also includes an executable tool for this called the gameplay-encoder.
+A very practical way to ensure that you're being efficient is to always bundle and load all your game assets as binary formats. Common assets include images, fonts, audio, and 3-D scenes. Most game engines will always include some sort of authoring tool to allow developers to encode and process their content to be game-ready. The gplay framework also includes an executable tool for this called the gplay-encoder.
 
 ## Using fonts and scenes
 
 For fonts and scenes, you will want to support industry-standard file formats, such as [TrueType](http://en.wikipedia.org/wiki/TrueType) for fonts and popular 3D formats such as [FBX](http://usa.autodesk.com/fbx/) formats. 
 
-Although these formats are popular and have the widest support in tooling options, they are not considered efficient runtime formats. The gameplay library requires that you convert these formats to its documented [gameplay bundle format](https://github.com/gameplay3d/GamePlay/blob/master/tools/encoder/gameplay-bundle.txt) (.gpb) using the [gameplay-encoder](https://github.com/gameplay3d/GamePlay/tree/master/tools/encoder) executable.
+Although these formats are popular and have the widest support in tooling options, they are not considered efficient runtime formats. The gplay library requires that you convert these formats to its documented [gplay bundle format](https://github.com/gameplay3d/GamePlay/blob/master/tools/encoder/gameplay-bundle.txt) (.gpb) using the [gplay-encoder](https://github.com/gameplay3d/GamePlay/tree/master/tools/encoder) executable.
 
-## Pre-built gameplay-encoder tool
+## Pre-built gplay-encoder tool
 
-The gameplay-encoder executable tool comes pre-built for Windows, MacOS X and Linux. They can be found in the `<gameplay-root>/bin folders`. The general usage is:
+The gplay-encoder executable tool comes pre-built for Windows, MacOS X and Linux. They can be found in the `<gplay-root>/bin folders`. The general usage is:
 
 ```
-Usage: gameplay-encoder [options] <file(s)>
+Usage: gplay-encoder [options] <file(s)>
 ```
 
-## Building gameplay-encoder
+## Building gplay-encoder
 
-Even though the gameplay-encoder tool comes pre-built, you make want to customize it and built it again yourself. To build the gameplay-encoder project, open the gameplay-encoder project in Visual Studio or XCode and build the executable. 
+Even though the gplay-encoder tool comes pre-built, you may want to customize it and built it again yourself.
+To build the gplay-encoder project :
+
+1. Download and install the FBX SDK on your system.
+2. Open the gplay-encoder project in QtCreator and build the executable.
 
 ## Content pipeline
 
 The content pipeline for fonts and scenes works like this:
 
 1. Take any TrueType fonts or FBX scene files.            
-2. Run the gameplay-encoder executable passing in the font or scene file path and optional parameters to produce a gameplay binary version for the file (.gpb).          
+2. Run the gplay-encoder executable passing in the font or scene file path and optional parameters to produce a gameplay binary version for the file (.gpb).          
 3. Bundle your game and include the gameplay binary file as a binary game asset.
 4. Load any binary game assets using the `gameplay::Bundle` class.                    
 
