@@ -1,53 +1,13 @@
-To build the GPlay3D library, tools, and samples as well as write your own games, you will have to install and use the platform specific tools. 
+GPlayEngine use CMake as main build system.  
+QtCreator is also used as alternative to build the engine library, tools and samples.
 
-## Install the Cross-platform Dependencies
-Before you get started you will have to download the dependencies separately:
-* [[Installing External Dependencies]]
+## Install submodules dependencies
 
-## Development Environments
-
-These are the supported development environments for each specific operating system as a target platform.
-
-<table width="90%">
-<tr>
-  <th align="left" width="33%">Desktop OS</th>
-  <th align="left" width="33%">Tools</th>
-  <th align="left">Development Environment</th>
-</tr>
-<tr>
-  <td>Linux Ubuntu</td>
-  <td>CMake, QtCreator</td>
-  <td>Linux</td>
-</tr>
-<tr>
-  <td>Microsoft Windows</td>
-  <td>CMake, Visual Studio, QtCreator</td>
-  <td>Windows</td>
-</tr>
-<tr>
-  <td>Apple MacOS</td>
-  <td>Xcode, QtCreator</td>
-  <td>MacOS</td>
-</tr>
-</table>
-
-<table width="90%">
-<tr>
-  <th align="left" width="33%">Mobile OS</th>
-  <th align="left" width="33%">Tool</th>
-  <th align="left">Development Environment</th>
-</tr>
-<tr>
-  <td>iOS</td>
-  <td>Xcode</td>
-  <td>MacOS</td>
-</tr>
-<tr>
-  <td>Android</td>
-  <td>Android NDK</td>
-  <td>Linux, Windows, MacOS</td>
-</tr>
-</table>
+Some external dependency libraries are registered as submodules, you need to install them before compiling.
+```
+git submodule init
+git submodule update
+```
 
 ## Setup instructions
 
@@ -66,72 +26,28 @@ Included in the project repository are the following notable folder and files:
 <tr>
   <th align="left">Folder/Files</th>
   <th align="left">Description</th>
-</tr>
+</tr>The thirdparty dependencies
 <tr>
-  <td>/api</td>
-  <td>Doxygen API Reference</td>
-</tr>
-<tr>
-  <td>/bin</td>
-  <td>Precompiled binary tools</td>
-</tr>
-<tr>
-  <td>/external-deps</td>
+  <td>/thirdparty</td>
   <td>External dependency libraries</td>
 </tr>
 <tr>
-  <td>/gplay3d</td>
-  <td>The gplay3d library</td>
+  <td>/res</td>
+  <td>The resources data folder</td>
+</tr>
+<tr>
+  <td>/src</td>
+  <td>The gplay3d library sources</td>
 </tr>
 <tr>
   <td>/samples</td>
   <td>Game samples</td>
 </tr>
 <tr>
-  <td>/template</td>
-  <td>Game samples template project files</td>
-</tr>
-<tr>
   <td>/tools</td>
-  <td>content authoring encoder and lua binding generator</td>
-</tr>
-<tr>
-  <td>install.bat/.sh</td>
-  <td>Needed to download external-deps and bin files for developing.</td>
-</tr>
-<tr>
-  <td>newproject.bat/.sh</td>
-  <td>New cross-platform project script</td>
+  <td>Content authoring encoder and lua binding generator</td>
 </tr>
 </table>
-
-## Getting started on desktop
-
-The quickest way to get started using the gplay3d framework and tools is to simply start working in one of the desktop environments. 
-
-You could use:
-
-- QtCreator on Linux, Windows, MacOS
-- Microsoft Visual Studio Express or Professional on a Windows
-- Xcode on Apple MacOS X
-
-Generate project files using cmake or open the gplay3d-all.pro QtCreator file project.
-
-## Getting started on mobile
-
-Now that you are up and running on one of the desktop environments, we recommend you take this seriously and go mobile! In today's mobile game market, cross-platform development is a reality. It is quite simple and easy to use the gameplay framework to target a wider device audience. Start by downloading the native development kit for one of the various supported mobile operating system targets or set them all up.
-
-## Mobile platform considerations
-
-Ensure that you test early on the physical devices. Depending on the type of game you want to write and on your design ideas, you'll want to get some idea of what type of performance you'll get with the game plan and prototypes you are working towards. Be careful and do not to rely on desktop and mobile simulators as an indicator of performance or mobile device capabilities.
-
-## API reference
-
-- [API Reference](http://gameplay3d.github.com/GamePlay/api/index.html)
-
-We firmly believe in making a very intuitive set of APIs that are as straight-forward and as consistent as possible. However, all of the classes in the framework have been well documented with Doxygen formatting. The classes will be updated and improved iteratively throughout each release. This is to help you learn about what classes or sets of functions can be used and the recommended practices in using them.
-
-You should consider reading the latest versions of the API reference from the pre-generated HTML Doxygen API documentation in the gameplay-api folder. This will give you a deeper understanding of the C++ gameplay framework.
 
 ## Creating new projects
 
