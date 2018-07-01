@@ -23,7 +23,7 @@ Usage: gplay-encoder [options] <file(s)>
 Even though the gplay-encoder tool comes pre-built, you may want to customize it and built it again yourself.
 To build the gplay-encoder project :
 
-1. Download and install the FBX SDK on your system.
+1. Download and install the [FBX SDK](https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2019-0) on your system.
 2. Open the gplay-encoder project in QtCreator and build the executable.
 
 ## Content pipeline
