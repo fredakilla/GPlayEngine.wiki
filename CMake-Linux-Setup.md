@@ -5,24 +5,21 @@
 ## Install Linux Dependencies
 
 ```bash
-sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libogg-dev libopenal-dev libgtk2.0-dev curl libpcrecpp0:i386 lib32z1-dev
+sudo apt-get install build-essential gcc cmake libglu1-mesa-dev
 ```
-## Install GPlay3D External Dependencies
-
-See: [Installing external dependencies](https://github.com/fredakilla/GPlay3D/wiki/Installing-External-Dependencies)
 
 ## Building
 Run the following from the top-level directory of your GPlay3D repository:
 ```
-mkdir build
-cd build
+mkdir BUILD
+cd BUILD
 cmake ..
 make
 ```
 
 ## Running a sample (Ex. sample-browser)
-Run the following from the top-level directory of your GPlay3D repository:
+Run the following from the top-level directory of your GPlayEngine repository:
 ```
-cd build/bin
+cd BUILD/bin
 ./sample-browser
 ```
