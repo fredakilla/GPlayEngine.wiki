@@ -32,12 +32,3 @@
 - [[Spaceship|Tutorial:-Spaceship]]
 - [[Character|Tutorial:-Character]]
 
-<a name="Contributing"></a>
-## Contributing
-- [[Contributing]]
-
-## How to search this wiki
-
-To search this wiki using Google, include this string in your search:
-[`site:https://github.com/fredakilla/GPlay3D/wiki`](http://www.google.com/#hl=en&output=search&q=site:%2F%2Fhttps%3A%2F%2Fgithub.com%2Ffredakilla%2FGPlay3D%2Fwiki)
-
