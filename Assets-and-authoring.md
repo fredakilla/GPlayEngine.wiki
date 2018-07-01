@@ -37,7 +37,7 @@ The content pipeline for fonts and scenes works like this:
 
 ## Using binary bundles
 
-Use the `gameplay::Bundle` class from your C++ game source code to load your encoded binary files as bundles. The class offers methods to load both fonts and scenes. Scenes are loaded as a hierarchical structure of nodes, with various entities attached to them. These entities include things like mesh geometry or groups of meshes, and cameras and lights. The `gameplay::Bundle` class also has methods to filter only the parts of a scene that you want to load.
+Use the `gplay::Bundle` class from your C++ game source code to load your encoded binary files as bundles. The class offers methods to load both fonts and scenes. Scenes are loaded as a hierarchical structure of nodes, with various entities attached to them. These entities include things like mesh geometry or groups of meshes, and cameras and lights. The `gplay::Bundle` class also has methods to filter only the parts of a scene that you want to load.
 
 ## Release mode assets
 
