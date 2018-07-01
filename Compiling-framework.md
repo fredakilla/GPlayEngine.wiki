@@ -1,5 +1,5 @@
-GPlayEngine use CMake as main build system.  
-QtCreator is also used as alternative to build the engine library, tools and samples.
+GPlayEngine use **CMake** as main build system.  
+**QtCreator** is also used as alternative or complement to build the engine library, tools and samples.
 
 ## Install submodules dependencies
 
