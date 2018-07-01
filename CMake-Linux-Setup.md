@@ -14,7 +14,7 @@ Run the following from the top-level directory of your GPlay3D repository:
 mkdir BUILD
 cd BUILD
 cmake ..
-make
+make -j12 (X number should be 1.5x the number of cores you have)
 ```
 
 ## Running a sample (Ex. sample-browser)
