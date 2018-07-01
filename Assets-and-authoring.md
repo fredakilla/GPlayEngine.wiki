@@ -31,9 +31,9 @@ To build the gplay-encoder project :
 The content pipeline for fonts and scenes works like this:
 
 1. Take any TrueType fonts or FBX scene files.            
-2. Run the gplay-encoder executable passing in the font or scene file path and optional parameters to produce a gameplay binary version for the file (.gpb).          
-3. Bundle your game and include the gameplay binary file as a binary game asset.
-4. Load any binary game assets using the `gameplay::Bundle` class.                    
+2. Run the gplay-encoder executable passing in the font or scene file path and optional parameters to produce a gplay binary version for the file (.gpb).          
+3. Bundle your game and include the gplay binary file as a binary game asset.
+4. Load any binary game assets using the `gplay::Bundle` class.                    
 
 ## Using binary bundles
 
