@@ -1,9 +1,16 @@
-GPlayEngine use **CMake** as main build system.  
-**QtCreator** is also used as alternative or complement to build the engine library, tools and samples.
+Compiling framework consists to build :
+- Third-party libraries
+- GPlay engine library
+- Samples
+- Tools
+
+Cmake is necessary to build third-party libraries but by default it build the entire framework.  
+
+QtCreator can be used as alternative to build the engine, samples and tools. But you need to use cmake before, to build thirdparty libraries.
 
 ## Install submodules dependencies
 
-Some external dependency libraries are registered as submodules, you need to install them before compiling.
+Some thirdparty libraries are registered as submodules, you need to install them before compiling.
 ```
 git submodule init
 git submodule update
