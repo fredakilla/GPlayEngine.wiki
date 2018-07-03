@@ -1,6 +1,6 @@
 Compiling framework consists to build :
-- Third-party libraries
-- GPlay engine library
+- Third-party libraries (amalgamated to a single GPlay-deps static library)
+- GPlay engine library (GPlay static library)
 - Samples
 - Tools
 
@@ -33,7 +33,7 @@ Included in the project repository are the following notable folder and files:
 <tr>
   <th align="left">Folder/Files</th>
   <th align="left">Description</th>
-</tr>The thirdparty dependencies
+</tr>
 <tr>
   <td>/thirdparty</td>
   <td>External dependency libraries</td>
@@ -53,6 +53,33 @@ Included in the project repository are the following notable folder and files:
 <tr>
   <td>/tools</td>
   <td>Content authoring encoder and lua binding generator</td>
+</tr>
+</table>
+
+## Build directory
+
+The build directory is organized as follow: 
+
+<table>
+<tr>
+  <th align="left">Folder</th>
+  <th align="left">Description</th>
+</tr>
+<tr>
+  <td>/bin</td>
+  <td>Output directory for samples</td>
+</tr>
+<tr>
+  <td>/include</td>
+  <td>Include directory that you need to add to your projects</td>
+</tr>
+<tr>
+  <td>/lib</td>
+  <td>The GPlay and thirdparty/GPlay-deps libraries to link to your projects</td>
+</tr>
+<tr>
+  <td>/libtmp</td>
+  <td>Temp directory for thirdparty libraries before amalgamation</td>
 </tr>
 </table>
 
