@@ -9,8 +9,8 @@ source emsdk_env.sh
 ```
 
 ## First step  : Building third-party libraries
-Third-party libraries are built independently of GPlayEngine and must be builded before anything.
-This step is also necessary to prepare output directories.
+Third-party libraries are built independently of GPlayEngine and must be builded before anything.   
+This step is also necessary to prepare output directories.   
 Run the following from the top-level directory of your GPlayEngine repository:
 ```
 cd thirdparty
