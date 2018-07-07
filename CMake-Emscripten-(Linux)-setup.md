@@ -4,7 +4,7 @@ todo
 # Set emscripten build environment
 Open a terminal:
 ```
-cd EMSCRIPTEN_INSTALL_DIR
+cd EMSCRIPTEN_INSTALL_DIR (your emscripten root directory)
 source emsdk_env.sh
 ```
 
