@@ -56,9 +56,9 @@ Included in the project repository are the following notable folder and files:
 </tr>
 </table>
 
-## Build directory
+## Output directory
 
-The build directory is organized as follow: 
+Cmake will create and populate the output directory, this directory is organized as follow: 
 
 <table>
 <tr>
@@ -67,22 +67,15 @@ The build directory is organized as follow:
 </tr>
 <tr>
   <td>/bin</td>
-  <td>Output directory for samples</td>
+  <td>The output directory for samples binaries</td>
 </tr>
 <tr>
   <td>/include</td>
-  <td>Include directory that you need to add to your projects</td>
+  <td>The GPlayEngine include directory that contains engine headers to add to your project</td>
 </tr>
 <tr>
   <td>/lib</td>
-  <td>The GPlay and thirdparty/GPlay-deps libraries to link to your projects</td>
-</tr>
-<tr>
-  <td>/libtmp</td>
-  <td>Temp directory for thirdparty libraries before amalgamation</td>
+  <td>Contains the GPlay and GPlay-deps libraries to link to your projects</td>
 </tr>
 </table>
 
-## Creating new projects
-
-- [Tutorial: Creating a new project](Creating-a-new-project)
