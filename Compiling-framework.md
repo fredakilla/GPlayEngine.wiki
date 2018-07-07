@@ -76,5 +76,4 @@ Listed below are the basic setup instructions for downloading and installing the
 * [[CMake|CMake-Linux-Setup]] (Linux)
 * [[CMake|CMake-Windows-Setup]] (Windows)
 * [[QtCreator|QtCreator-Setup]] (Linux, Windows, MacOS)
-* [[Xcode|Xcode-Setup]] (MacOS, iOS)
-* [[Android NDK|Android-NDK-Setup]] (Android)
+* [CMake-Emscripten-(Linux)-setup] (Emscripten - linux)
