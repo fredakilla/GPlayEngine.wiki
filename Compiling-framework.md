@@ -16,15 +16,6 @@ git submodule init
 git submodule update
 ```
 
-## Setup instructions
-
-Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
-* [[CMake|CMake-Linux-Setup]] (Linux)
-* [[CMake|CMake-Windows-Setup]] (Windows)
-* [[QtCreator|QtCreator-Setup]] (Linux, Windows, MacOS)
-* [[Xcode|Xcode-Setup]] (MacOS, iOS)
-* [[Android NDK|Android-NDK-Setup]] (Android)
-
 ## Project repository
 
 Included in the project repository are the following notable folder and files: 
@@ -79,3 +70,11 @@ Cmake will create and populate the output directory, this directory is organized
 </tr>
 </table>
 
+## Setup instructions
+
+Listed below are the basic setup instructions for downloading and installing the supported  platform and development environments for gameplay.
+* [[CMake|CMake-Linux-Setup]] (Linux)
+* [[CMake|CMake-Windows-Setup]] (Windows)
+* [[QtCreator|QtCreator-Setup]] (Linux, Windows, MacOS)
+* [[Xcode|Xcode-Setup]] (MacOS, iOS)
+* [[Android NDK|Android-NDK-Setup]] (Android)
