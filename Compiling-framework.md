@@ -76,4 +76,4 @@ Listed below are the basic setup instructions for downloading and installing the
 * [[CMake|CMake-Linux-Setup]] (Linux)
 * [[CMake|CMake-Windows-Setup]] (Windows)
 * [[QtCreator|QtCreator-Setup]] (Linux, Windows, MacOS)
-* [[CMake|CMake-Emscripten-(Linux)-setup] (Emscripten - linux)
+* [[CMake|CMake-Emscripten-(Linux)-setup]] (Emscripten - linux)
