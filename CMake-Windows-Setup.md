@@ -6,29 +6,52 @@
 ## Install Visual Studio 2015
 - [Install Visual Studio 2015 Community](https://www.visualstudio.com/downloads/download-visual-studio-vs)
 
+## First step  : Building third-party libraries
+Third-party libraries are built independently of GPlayEngine and must be builded before anything.   
+This step is also necessary to prepare output directories.   
+Open a terminal and run the following from the top-level directory of your GPlayEngine repository:
 
-## Install GPlay3D External Dependencies
-
-See: [Installing external dependencies](https://github.com/fredakilla/GPlay3D/wiki/Installing-External-Dependencies)
-
-## Generate project
-Run the following from the top-level directory of your GPlay3D repository:
+Generate project
 ```
-cd GPlay3D
+cd thirdparty
 mkdir BUILD
 cd BUILD
 cmake -G "Visual Studio 14 Win64" -D CMAKE_BUILD_TYPE=Debug ..
 ```
 
-## Building
+Build third-party
+``` 
+# using command line
+cmake --build . --config Debug
 
+# or using visual studio editor
+Go to the thirdparty/BUILD directory
+Open gplay-thirdparty.sln
+Build Solution
 ```
-Go to the BUILD directory.
-Open GPlay3D.sln.
-Build Solution.
+
+
+## Second step : Building GPlayEngine library and samples
+Run the following from the top-level directory of your GPlayEngine repository:
+```
+mkdir BUILD
+cd BUILD
+cmake -G "Visual Studio 14 Win64" -D CMAKE_BUILD_TYPE=Debug ..
+```
+
+Build engine and samples
+``` 
+# using command line
+cmake --build . --config Debug
+
+# or using visual studio editor
+Go to the BUILD directory
+Open GPlayEngine.sln
+Build Solution
 ```
 
 ## Running a sample
-- Right click the sample you want to run
-- `Set as StartUp Project`
-- `Debug > Start Debugging` (F5)
+Samples binaries need the game ressources at the same directory level
+- Samples binaries are generated into output/bin directory
+- Copy res directory into output/bin
+- Copy thirdparty/BUILD/lib/Debug/OpenAL32.dll into output/bin
