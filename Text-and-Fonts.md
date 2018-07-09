@@ -1,22 +1,22 @@
-The `gameplay::Font` class is used to draw 2D ASCII text. 
+The `gplay::Font` class is used to draw 2D ASCII text. 
 
 **Note:** Unicode is currently not supported.
 
-##Converting a TrueType font to a "GamePlay Bundle" file
+##Converting a TrueType font to a "gplay Bundle" file
 
-You must convert the TrueType font to a "GamePlay Bundle File" and include the `.gpb` file in your project. The `.ttf` file does not need to be included.
+You must convert the TrueType font to a "gplay Bundle File" and include the `.gpb` file in your project. The `.ttf` file does not need to be included.
 
 - Find or create a TrueType font file (`.ttf`).
 
-- Pass the `.ttf` file to the [gameplay-encoder](https://github.com/gameplay3d/GamePlay/tree/master/tools/encoder) command line tool and specify the size you want.
+- Pass the `.ttf` file to the gplay-encoder command line tool and specify the size you want.
 
-    `gameplay-encoder -s 28 myfont.ttf`
+    `gplay-encoder -s 28 myfont.ttf`
 
-- The gameplay-encoder will output a `.gpb` file.
+- The gplay-encoder will output a `.gpb` file.
 
 - Copy the `.gpb` file to your game's resource directory.
 
-**Note:** Pre-compiled versions of gameplay-encoder is available in GamePlay\bin after [[Installing External Dependencies]].
+**Note:** Pre-compiled versions of gplay-encoder is available in tools/bin.
 
 ## Drawing text with a Font
 
