@@ -1,4 +1,4 @@
-You can integrate 3-D audio into your game using the audio services supported by gameplay. The framework uses a very traditional way of representing audio. The `gameplay::AudioController` manages all of the playing audio sources.
+You can integrate 3-D audio into your game using the audio services supported by gplay. The framework uses a very traditional way of representing audio. The `gplay::AudioController` manages all of the playing audio sources.
 
 ## Creating an AudioSource
 
@@ -18,11 +18,11 @@ wheelsSound->play();
 
 ## Updating the AudioListener
 
-By default, the `AudioListener` is bound to the active camera of the scene. You can manually bind the camera to the `gameplay::AudioListener` using `gameplay::AudioListener::setCamera()`.
+By default, the `AudioListener` is bound to the active camera of the scene. You can manually bind the camera to the `gplay::AudioListener` using `gplay::AudioListener::setCamera()`.
 
 ## Audio Properties
 
-The `gameplay::AudioSource` class has methods for modifying the properties of the AudioSource, such as pitch, gain, and velocity.
+The `gplay::AudioSource` class has methods for modifying the properties of the AudioSource, such as pitch, gain, and velocity.
 
 Audio sources can be loaded from `.audio` property files to make it easier to set these properties.
 ```
