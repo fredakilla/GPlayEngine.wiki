@@ -1,8 +1,8 @@
-By creating your game and extending `gameplay::Game`, you'll be able to add all the required handlers of input events. Additionally, there are methods on `gameplay::Game` to poll for the current sensor data. This architecture insulates you, as a developer, from the platform-specific details on handling keyboard, touch and mouse events, and from polling the accelerometer state. The following illustrates overridden methods to handle input events:
+By creating your game and extending `gplay::Game`, you'll be able to add all the required handlers of input events. Additionally, there are methods on `gplay::Game` to poll for the current sensor data. This architecture insulates you, as a developer, from the platform-specific details on handling keyboard, touch and mouse events, and from polling the accelerometer state. The following illustrates overridden methods to handle input events:
 
 ```c++
-#include "gameplay.h"
-using namespace gameplay;
+#include "gplay-engine.h"
+using namespace gplay;
 class MyGame : public Game
 {
     // Input events
@@ -67,7 +67,7 @@ and device rotation rate, the current plan is to introduce separate functions fo
 
 ## Gamepad
 
-You can listen for gamepad events via `Game::gamepadEvent(Gamepad::GamepadEvent evt, Gamepad* gamepad)`.  This will return you a pointer to a `gameplay::Gamepad` instance that has been connected or disconnected.  You can then poll the gamepad's state each frame within your game's `update()` method.
+You can listen for gamepad events via `Game::gamepadEvent(Gamepad::GamepadEvent evt, Gamepad* gamepad)`.  This will return you a pointer to a `gplay::Gamepad` instance that has been connected or disconnected.  You can then poll the gamepad's state each frame within your game's `update()` method.
 
 You can also use a game.config file to define one or more virtual gamepads from a UI form.  These virtual gamepads are typically used on mobile devices when a gamepad is not connected -- instead, a touch screen is used to interact with the form.  The form contains joystick and button controls with data bindings to the appropriate button mappings defined in the Gamepad class.
 
