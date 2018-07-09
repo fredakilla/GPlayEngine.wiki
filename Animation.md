@@ -1,17 +1,17 @@
-Animation is a key component to bringing your game to life. Within gameplay, there is support to create both property animations and character animations. The `gameplay::Animation` class provides factory methods for creating animations on properties of classes that extend `gameplay::AnimationTarget`. Character animations from within the scene file are imported and stored on the `gameplay::AnimationTarget` they target. All animations on a `gameplay::AnimationTarget` can be obtained by ID.
+Animation is a key component to bringing your game to life. Within gplay, there is support to create both property animations and character animations. The `gplay::Animation` class provides factory methods for creating animations on properties of classes that extend `gplay::AnimationTarget`. Character animations from within the scene file are imported and stored on the `gplay::AnimationTarget` they target. All animations on a `gplay::AnimationTarget` can be obtained by ID.
 
 ## AnimationTargets
 
-`gameplay::Transform`, `gameplay::Node`, and `gameplay::MaterialParameter` are animation targets.
+`gplay::Transform`, `gplay::Node`, and `gplay::MaterialParameter` are animation targets.
 
-Animations can be created on the scale, rotation and translation properties of the `gameplay::Transform`. Animations can also target any `gameplay::Node`, which extends `gameplay::Transform`.
+Animations can be created on the scale, rotation and translation properties of the `gplay::Transform`. Animations can also target any `gplay::Node`, which extends `gplay::Transform`.
 
-Also, animations can target instances of `gameplay::MaterialParameter`. Any parameters on a material of type float, integer, or 2-, 3-, and 4-dimensional vectors can be animated.
+Also, animations can target instances of `gplay::MaterialParameter`. Any parameters on a material of type float, integer, or 2-, 3-, and 4-dimensional vectors can be animated.
 
 
 ## Creating property animations
 
-Animations are created from the `gameplay::AnimationTarget`. AnimationTarget provides methods to create simple two key frame animations using createAnimationFromTo(), and createAnimationFromBy(). Multiple key frame sequences can be created from createAnimation().
+Animations are created from the `gplay::AnimationTarget`. AnimationTarget provides methods to create simple two key frame animations using createAnimationFromTo(), and createAnimationFromBy(). Multiple key frame sequences can be created from createAnimation().
 
 Here is an example of how to create a multiple key frame animation on a node’s translation properties:
 
@@ -28,7 +28,7 @@ Animation* sampleAnim = enemyNode->createAnimation("sample", Transform::ANIMATE_
                                                    keyCount, keyTimes, keyValues, Curve::LINEAR);  
 ```
 
-Here is the same animation specified in a .animation file that can also be loaded by the `gameplay::AnimationTarget`:
+Here is the same animation specified in a .animation file that can also be loaded by the `gplay::AnimationTarget`:
 
 ```
 animation sample
@@ -49,11 +49,11 @@ Animation* sampleAnim = enemyNode->createAnimation("sample", "sample.animation")
 
 ## Curves
 
-There are many different interpolation types defined within the `gameplay::Curve` class that can be used to interpolate through the animation data.
+There are many different interpolation types defined within the `gplay::Curve` class that can be used to interpolate through the animation data.
 
 ## Character animations
 
-Character animations are complex because they can be composed of multiple animations targeting numerous joints within a character model. For this reason, character animations are usually included within the scene file and are imported when the .gpb file is loaded. To simplify and optimize all animations under single animation. The gameplay-encoder supports grouping all the animation on joints leading up to a common root joint under a single animation. This is an option in the gameplay-encoder using the -groupAnimations or -g option. This groups them under a single animation called ‘animations’.
+Character animations are complex because they can be composed of multiple animations targeting numerous joints within a character model. For this reason, character animations are usually included within the scene file and are imported when the .gpb file is loaded. To simplify and optimize all animations under single animation. The gplay-encoder supports grouping all the animation on joints leading up to a common root joint under a single animation. This is an option in the gplay-encoder using the -groupAnimations or -g option. This groups them under a single animation called ‘animations’.
 
  
 
@@ -61,7 +61,7 @@ These animations can be obtained by calling AnimationTarget::getAnimation() spec
 
 ## AnimationClips
 
-A `gameplay::AnimationClip` is created from the `gameplay::Animation` class and is a snapshot of the animation that can be played back, manipulated with speed and repeated.
+A `gplay::AnimationClip` is created from the `gplay::Animation` class and is a snapshot of the animation that can be played back, manipulated with speed and repeated.
 
 Here is an AnimationClip that has been created from a character animation of an elf:
 
@@ -112,9 +112,9 @@ Animations can be played back by calling `Animation::play()`, passing a clip ID,
 
 ## Animation blending
 
-The `gameplay::AnimationClip` class has a blend weight property that can be used to blend multiple animations. There is also a method called AnimationClip::crossFade() that conveniently provides the ability to fade the currently playing clip out and fade in the specified clip over a given period of time.
+The `gplay::AnimationClip` class has a blend weight property that can be used to blend multiple animations. There is also a method called AnimationClip::crossFade() that conveniently provides the ability to fade the currently playing clip out and fade in the specified clip over a given period of time.
 
 
 ## AnimationClip listeners
 
-Animation events can be triggered on a `gameplay::AnimationClip` by registering instances of `gameplay::AnimationClip::Listener` with the clip. The listeners can be registered to be called back at the beginning or end of the clip, or at any specific time throughout the playback of the clip. This can be useful for starting a particle emitter when a character’s foot hits the ground in an animation, or to play back a sound of a gun firing during an animation of an enemy shooting.
+Animation events can be triggered on a `gplay::AnimationClip` by registering instances of `gplay::AnimationClip::Listener` with the clip. The listeners can be registered to be called back at the beginning or end of the clip, or at any specific time throughout the playback of the clip. This can be useful for starting a particle emitter when a character’s foot hits the ground in an animation, or to play back a sound of a gun firing during an animation of an enemy shooting.
