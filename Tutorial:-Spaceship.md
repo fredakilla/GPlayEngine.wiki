@@ -1,10 +1,10 @@
-**Source Code:** [sample-spaceship](https://github.com/gameplay3d/GamePlay/tree/master/samples/spaceship/src)
+**Source Code:** [sample-spaceship](https://github.com/fredakilla/GPlayEngine/tree/master/samples/spaceship/src)
 
-Have you ever wanted to fly a spaceship? Or better yet, fly a spaceship in a race against time? Imagine how this would look and feel as a game: what kind of ship would you create and how would a player interact with it? This tutorial takes you through one possible approach using the gameplay library.
+Have you ever wanted to fly a spaceship? Or better yet, fly a spaceship in a race against time? Imagine how this would look and feel as a game: what kind of ship would you create and how would a player interact with it? This tutorial takes you through one possible approach using the gplay library.
 
 <p align="left"><img src="https://raw.github.com/wiki/gameplay3d/GamePlay/img/spaceship/playbook.png"/></p>
 
-This tutorial looks at the key steps of the game development life cycle, from initial design and requirements to implementation and coding, using the SpaceshipGame sample. A significant resource for developing games on mobile and desktop platforms is the gameplay library, and it's used extensively here as the glue between the application and the underlying OS. 
+This tutorial looks at the key steps of the game development life cycle, from initial design and requirements to implementation and coding, using the SpaceshipGame sample. A significant resource for developing games on mobile and desktop platforms is the gplay library, and it's used extensively here as the glue between the application and the underlying OS. 
 
 ### You will learn to
 
@@ -16,7 +16,7 @@ This tutorial looks at the key steps of the game development life cycle, from in
 - Reset the game
 
 
-This tutorial also explains how the relevant pieces of the gameplay library work and give you some information on creating and importing graphics into the application. It is suggested that readers follow along with the code in the SpaceshipGame sample.
+This tutorial also explains how the relevant pieces of the gplay library work and give you some information on creating and importing graphics into the application. It is suggested that readers follow along with the code in the SpaceshipGame sample.
 
 ## Designing the game
 
@@ -95,7 +95,7 @@ Reviewing the game design, you can probably see a few elements that need to be c
 - The corridor, including the roof, floor, and background
 - The pleasing sound
 
-Gameplay supports the FBX digital asset exchange format and provides a tool to encode/convert FBX assets into the .gpb format that the framework understands. For the purposes of this tutorial, the spaceship and environment scene are included in one file (created in Maya) and the font used for the timer is in another file (using a standard TrueType font). The gameplay-encoder tool is used to convert these source files into the .gpb format, which can then be used programmatically from the game code, like this:
+gplay supports the FBX digital asset exchange format and provides a tool to encode/convert FBX assets into the .gpb format that the framework understands. For the purposes of this tutorial, the spaceship and environment scene are included in one file (created in Maya) and the font used for the timer is in another file (using a standard TrueType font). The gplay-encoder tool is used to convert these source files into the .gpb format, which can then be used programmatically from the game code, like this:
 
 ```c++
 _font = Font::create("res/airstrip.gpb");
@@ -103,7 +103,7 @@ _font = Font::create("res/airstrip.gpb");
 _font->drawText("Click to Play Again", getWidth()/2 - 175, getHeight()/2 - 40, Vector4::one(), _font->getSize());
 ```
 
-You can use your own shaders and textures for object materials in the game, or you can use the ones that gameplay provides. These are located in gameplay-resources\res and can be used programmatically like this:
+You can use your own shaders and textures for object materials in the game, or you can use the ones that gplay provides. These are located in gplay-resources\res and can be used programmatically like this:
 
 ```c++
 material = _shipNode->getModel()->setMaterial("res/shaders/colored.vert", "res/shaders/colored.frag", "SPECULAR; ...
@@ -117,17 +117,17 @@ _spaceshipSound = AudioSource::create("res/spaceship.wav");
 _spaceshipSound->setPitch(_throttle * SOUND_PITCH_SCALE);
 ```
 
-Most game applications execute a standard series of steps: get inputs, update data, and render output. To get this working, the application needs to set up the input devices, initialize the necessary data, and prepare the output devices. This process is no different when using the gameplay library.
+Most game applications execute a standard series of steps: get inputs, update data, and render output. To get this working, the application needs to set up the input devices, initialize the necessary data, and prepare the output devices. This process is no different when using the gplay library.
 
-### What you get with gameplay
+### What you get with gplay
 
-The gameplay library gives you access to all the core functionality of the platform without having to worry about setting up graphics libraries, event handling, and sensor interfaces. As long as you extend your application class from the gameplay Game class, all of this functionality is provided. For the purposes of this game, all of the underlying graphics, audio, and file system functionality is provided by the gameplay library and you don't have to worry about it. Another benefit of gameplay is that base service support is provided by different platform implementations, supporting both mobile and desktop environments with no change to your application code.
+The gplay library gives you access to all the core functionality of the platform without having to worry about setting up graphics libraries, event handling, and sensor interfaces. As long as you extend your application class from the gplay Game class, all of this functionality is provided. For the purposes of this game, all of the underlying graphics, audio, and file system functionality is provided by the gplay library and you don't have to worry about it. Another benefit of gplay is that base service support is provided by different platform implementations, supporting both mobile and desktop environments with no change to your application code.
 
 Assuming you're comfortable with creating your application class and constructor, the first method to look at in creating this game is `SpaceshipGame::initialize()`. The main goals of this method are to set the initial render state, load the game scene with the ship and environment graphics, and initialize the application state. 
 
 ### Initialize the render state
 
-Gameplay provides the `RenderState::StateBlock` class that is used to set up the render parameters that are reused across all materials in the application. This is the first thing we set up in `initialize()`:
+gplay provides the `RenderState::StateBlock` class that is used to set up the render parameters that are reused across all materials in the application. This is the first thing we set up in `initialize()`:
 
 ```c++
 _stateBlock = RenderState::StateBlock::create();
@@ -160,7 +160,7 @@ _scene->getActiveCamera()->setAspectRatio((float)getWidth() / (float)getHeight()
 
 ### Initialize the spaceship
 
-`SpaceshipGame::initialize()` calls `SpaceshipGame::initializeSpaceship()` to prepare the spaceship for display. The first thing to do is find the spaceship in the scene and apply the appropriate properties to it. Part of the game's requirements was that the ship should look good and be able to collide with the roof and floor of the corridor. A bounding shape determines the area around the object that's used for detecting collisions between it and other objects. Gameplay calculates a bounding sphere for all nodes by default; this is what is used for the spaceship in this case. The visual properties are applied by traversing through all the ship-related nodes in `_scene` and setting values for shader, color, and reflection. In `SpaceShipGame::initializeSpaceship()`, this looks like:
+`SpaceshipGame::initialize()` calls `SpaceshipGame::initializeSpaceship()` to prepare the spaceship for display. The first thing to do is find the spaceship in the scene and apply the appropriate properties to it. Part of the game's requirements was that the ship should look good and be able to collide with the roof and floor of the corridor. A bounding shape determines the area around the object that's used for detecting collisions between it and other objects. gplay calculates a bounding sphere for all nodes by default; this is what is used for the spaceship in this case. The visual properties are applied by traversing through all the ship-related nodes in `_scene` and setting values for shader, color, and reflection. In `SpaceShipGame::initializeSpaceship()`, this looks like:
 
 ```c++
 _shipGroupNode = _scene->findNode("gSpaceShip");
@@ -357,7 +357,7 @@ With the game set up and initialized, the focus turns to getting player inputs, 
 
 ### Get player inputs
 
-The only input that this game cares about is the player touching the screen. Even simpler than that, the only types of touches that are relevant are press, move, and release. Gameplay provides a callback method called `touchEvent()` that is called when a touch event is received. This method is overridden in the game as:
+The only input that this game cares about is the player touching the screen. Even simpler than that, the only types of touches that are relevant are press, move, and release. gplay provides a callback method called `touchEvent()` that is called when a touch event is received. This method is overridden in the game as:
 
 ```c++
 void SpaceshipGame::touchEvent(Touch::TouchEvent evt, int x, int y, unsigned int contactIndex)
@@ -391,9 +391,9 @@ For the three types of touch events listed, the game performs the following:
 
 ### Update game data
 
-Gameplay provides another callback method, `update()`, which is called once per frame while the game is running. It is here where the game modifies the data needed to track the state of objects, such as spaceship position, throttle, velocity, and time. For every frame, the same steps are performed to update the game.
+gplay provides another callback method, `update()`, which is called once per frame while the game is running. It is here where the game modifies the data needed to track the state of objects, such as spaceship position, throttle, velocity, and time. For every frame, the same steps are performed to update the game.
 
-The gameplay framework provides the elapsed game time as a parameter to `update()`, so the first thing to do is convert it to seconds for use in rendering the timer to the display.
+The gplay framework provides the elapsed game time as a parameter to `update()`, so the first thing to do is convert it to seconds for use in rendering the timer to the display.
 
 ```c++
 float t = elapsedTime / 1000.0f;
@@ -636,7 +636,7 @@ _shipSpecularParameter->setValue(SPECULAR - ((SPECULAR-2.0f) * _throttle));
 
 ## Rendering the game
 
-The `SpaceshipGame::update()` method does all the heavy lifting to modify game data based on player inputs. After all its work is done, the results are displayed on the screen. Gameplay lets you do this fairly quickly and easily, so you can keep your render code tight and efficient. The entire method looks like this:
+The `SpaceshipGame::update()` method does all the heavy lifting to modify game data based on player inputs. After all its work is done, the results are displayed on the screen. gplay lets you do this fairly quickly and easily, so you can keep your render code tight and efficient. The entire method looks like this:
 
 ```c++
 void SpaceshipGame::render(float elapsedTime)
@@ -654,7 +654,7 @@ void SpaceshipGame::render(float elapsedTime)
 }
 ```
 
-After clearing the color and depth buffers, each node in the scene is traversed to draw the opaque objects first, such as the top part of the spaceship, then the transparent objects next, such as the exhaust glow. The `_scene->visit()` method provides an easy way to invoke a method pointer with a user-defined parameter (in this case, 0 or 1 to indicate opaque or transparent drawing) on every object in the scene. For this game, the method called is `SpaceshipGame::drawScene()` and its purpose is to call the `Model::draw()` method from the gameplay library to update the display. `SpaceshipGame::drawScene()` looks like:
+After clearing the color and depth buffers, each node in the scene is traversed to draw the opaque objects first, such as the top part of the spaceship, then the transparent objects next, such as the exhaust glow. The `_scene->visit()` method provides an easy way to invoke a method pointer with a user-defined parameter (in this case, 0 or 1 to indicate opaque or transparent drawing) on every object in the scene. For this game, the method called is `SpaceshipGame::drawScene()` and its purpose is to call the `Model::draw()` method from the gplay library to update the display. `SpaceshipGame::drawScene()` looks like:
 
 ```c++
 bool SpaceshipGame::drawScene(Node* node, void* cookie)
@@ -674,7 +674,7 @@ bool SpaceshipGame::drawScene(Node* node, void* cookie)
 }
 ```
 
-The remainder of the `render()` method calls the `drawText()` method which updates the display with the game's frame rate and the game time. If the _finished flag was set to true in `SpaceshipGame::handleCollisions()`, then a prompt is given for the player to play again. You must always bookend any font drawing with `_font->begin()` and `_font->end()` in order to let the gameplay library know when to flush the data out to the screen. `SpaceshipGame::drawText()` looks like:
+The remainder of the `render()` method calls the `drawText()` method which updates the display with the game's frame rate and the game time. If the _finished flag was set to true in `SpaceshipGame::handleCollisions()`, then a prompt is given for the player to play again. You must always bookend any font drawing with `_font->begin()` and `_font->end()` in order to let the gplay library know when to flush the data out to the screen. `SpaceshipGame::drawText()` looks like:
 
 ```c++
 void SpaceshipGame::drawText()
