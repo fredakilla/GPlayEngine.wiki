@@ -1,4 +1,4 @@
-The gameplay framework has a full set of Lua script bindings allowing users to write the majority of their game completely from scripts. Also included is an open-source tool that can be used to generate bindings for user-defined classes (including classes that depend on features and technology of the gameplay framework itself).
+The gplay framework has a full set of Lua script bindings allowing users to write the majority of their game completely from scripts. Also included is an open-source tool that can be used to generate bindings for user-defined classes (including classes that depend on features and technology of the gplay framework itself).
 
 ## Writing Lua scripts
 
@@ -10,7 +10,7 @@ To generate your own bindings, you will need to download and install [Doxygen](h
 
 For an introductory look at scripting with Lua, including basic language features, visit http://www.lua.org/pil/. Note that the documentation available at this link is aimed at Lua 5.0 and will contain some outdated APIs. However, the basic usage of the language remains the same.
 
-There are two conventions that gameplay uses within its Lua script bindings. First, in order to create a new object, the user calls the **new** function on the class and passes the correct arguments for the corresponding C++ constructor. e.g.
+There are two conventions that gplay uses within its Lua script bindings. First, in order to create a new object, the user calls the **new** function on the class and passes the correct arguments for the corresponding C++ constructor. e.g.
 
 ```lua
 -- Create a new Vector2 object.
@@ -60,7 +60,7 @@ The sample does not require any other C++ implementation. For a complete sample 
 
 ## Extending ScriptTarget 
 
-To add scriptable events to your own class, you simply derive from the class `gameplay::ScriptTarget` and add the required function calls. First, to define the scriptable events that are supported for the class, we call `addScriptEvent` with the name of the event and, optionally (depending on if the callback takes arguments or not), the parameter string for a valid script callback function for that event (the parameter string follows the format of the parameter string argument to `ScriptController::executeFunction`). For example, to add a ‘notify' event that passes an integer to the callback, we would do the following:
+To add scriptable events to your own class, you simply derive from the class `gplay::ScriptTarget` and add the required function calls. First, to define the scriptable events that are supported for the class, we call `addScriptEvent` with the name of the event and, optionally (depending on if the callback takes arguments or not), the parameter string for a valid script callback function for that event (the parameter string follows the format of the parameter string argument to `ScriptController::executeFunction`). For example, to add a ‘notify' event that passes an integer to the callback, we would do the following:
 
 ```lua
 addScriptEvent("notify", "i");
@@ -113,13 +113,13 @@ This step is usually done either in the constructor of the class or in a class i
 fireScriptEvent<void>("notify", 14);
 ```
 
-The template argument corresponds to the return type of the callback function, the first parameter is the name of the event to fire, and the remaining arguments are the parameters to the actual callback function: in this case, the integer that is passed to the notify callback. To see a full example of a class that derives from `gameplay::ScriptTarget` within gameplay, take a look at the `gameplay::Control` class.
+The template argument corresponds to the return type of the callback function, the first parameter is the name of the event to fire, and the remaining arguments are the parameters to the actual callback function: in this case, the integer that is passed to the notify callback. To see a full example of a class that derives from `gplay::ScriptTarget` within gplay, take a look at the `gplay::Control` class.
 
-## Tips using Lua with gameplay
+## Tips using Lua with gplay
 
 * To do integer like comparisons or casts on a number variable x in Lua, use math.floor(x).
 * Make sure all your member function calls use ':' instead of '.'
-* Remember to access all gameplay variables, including static and global variables with '()' on the end of the name.
+* Remember to access all gplay variables, including static and global variables with '()' on the end of the name.
 * Primitive data type arrays and object arrays are both inefficient when created in Lua and passed to C++, so try to minimize this.
 * There is no reasonable way to unload a Lua script; thus, the recommended usage pattern is to put each script's variables and functions inside a table (see Lua technical note 7 at <a href="http://www.lua.org/notes/ltn007.html">http://www.lua.org/notes/ltn007.html</a>). i.e.
     ```lua
@@ -145,7 +145,7 @@ The template argument corresponds to the return type of the callback function, t
 
 ## Generating user defined script bindings
 
-The gameplay-luagen tool is used to automatically generate all of gameplay's built-in Lua script bindings. This tool takes doxygen xml files as in input and therefore requires doxygen to be installed.
+The gplay-luagen tool is used to automatically generate all of gplay's built-in Lua script bindings. This tool takes doxygen xml files as in input and therefore requires doxygen to be installed.
 
 Prior to generating custom script bindings for your project, check the following:
 * For any functions, variables, classes, structs, enums, etc. that are local to a .cpp file, declare them as static 1) because it is good practice and 2) so that Lua does not generate bindings for them.
@@ -154,14 +154,14 @@ Prior to generating custom script bindings for your project, check the following
 
 To generate custom Lua script bindings for your own project:
 
-1. Copy the gameplay-luagen.doxyfile file to your project's root directory (and rename it). Then, either manually using a text editor or using the Doxywizard tool, go to the INPUT section and ensure both that the path to gameplay's 'src' folder is valid (relative to where the doxyfile is) and that your own source folder is added.
+1. Copy the gplay-luagen.doxyfile file to your project's root directory (and rename it). Then, either manually using a text editor or using the Doxywizard tool, go to the INPUT section and ensure both that the path to gplay's 'src' folder is valid (relative to where the doxyfile is) and that your own source folder is added.
 2. Run doxygen using the above doxyfile from your project's root directory. For example, run `doxygen my-project.doxyfile` from the command line or run Doxygen using the Doxywizard application. This will generate an 'xml' folder containing xml doxygen files to be used by the script generator.
 3. Create a 'lua' folder inside your source folder.
-4. Run gameplay-luagen using the following command (make sure you have a trailing '/' for the output directory (second) parameter):
+4. Run gplay-luagen using the following command (make sure you have a trailing '/' for the output directory (second) parameter):
     ```
-    path-to-gameplay/bin/your-platform/gameplay-luagen.exe ./xml/ path-to-your-source/lua/ <your-namespace>
+    path-to-gplay/bin/your-platform/gplay-luagen.exe ./xml/ path-to-your-source/lua/ <your-namespace>
     ```
-    Note: the parameter <your-namespace> is used as the namespace that the bindings are generated within. This can be anything you want except for "gameplay".
+    Note: the parameter <your-namespace> is used as the namespace that the bindings are generated within. This can be anything you want except for "gplay".
 
 5. Ensure your project has its 'src' folders in its include path to allow generated script bindings in the 'lua' folder to correctly resolve includes.
 6. Add the generated Lua script binding (.h/.cpp) files from `path-to-your-source/lua` to your project.
@@ -172,10 +172,10 @@ Note: Some complex code is not supported by the generator. If your custom bindin
 
 ## Disabling the lua bindings
 
-You can disable the built-in lua bindings by adding the `#define` directive `NO_LUA_BINDINGS` and deleting the directory `gameplay/src/lua`.
+You can disable the built-in lua bindings by adding the `#define` directive `NO_LUA_BINDINGS` and deleting the directory `gplay/src/lua`.
 
-* Add `NO_LUA_BINDINGS` to the Preprocessor Definitions for the gameplay project
-* Delete `gameplay/src/lua`
-* Remove `gameplay/src/lua` from your project (in Visual Studio and/or Xcode)
+* Add `NO_LUA_BINDINGS` to the Preprocessor Definitions for the gplay project
+* Delete `gplay/src/lua`
+* Remove `gplay/src/lua` from your project (in Visual Studio and/or Xcode)
 
-This will prevent the gameplay lua binding functions from being registered on startup. However, the lua runtime will still be loaded and initialized. If you want to completely remove lua, you can remove `_lua = luaL_newstate();` from `ScriptController.cpp` and resolve any compilation errors.
+This will prevent the gplay lua binding functions from being registered on startup. However, the lua runtime will still be loaded and initialized. If you want to completely remove lua, you can remove `_lua = luaL_newstate();` from `ScriptController.cpp` and resolve any compilation errors.
