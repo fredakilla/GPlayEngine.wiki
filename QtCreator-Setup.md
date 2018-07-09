@@ -5,14 +5,14 @@
 Before compiling the engine with QtCreator, it's necessary to build the third-party dependencies using cmake.
 See : [[Compiling framework]] and follow cmake instructions for third-party.
 
-## Install Qt 5.8 (includes QtCreator)
-Download and install the latest Qt 5.8 64-bit for Linux, MacOS or Windows that comes with QtCreator:
-* [Qt 5.8 + QtCreator](https://www.qt.io/download-open-source/)
+## Install Qt 5.xx (includes QtCreator)
+Download and install the latest Qt 5.xx 64-bit for Linux, MacOS or Windows that comes with QtCreator:
+* [Qt 5.xx + QtCreator](https://www.qt.io/download-open-source/)
 * Install to the default directory or ~/Qt
 
 ## Open and Configure
 * Open GPlayEngine/gplay-all.pro
-* Under "Configure Project" tab select "Desktop Qt 5.8.0 xxx 64bit" and expand "Details" section.
+* Under "Configure Project" tab select "Desktop Qt 5.X.X xxx 64bit" and expand "Details" section.
 * Change the enormous default user based build paths for Debug and Release to:
 ```
 Debug = "Debug"
