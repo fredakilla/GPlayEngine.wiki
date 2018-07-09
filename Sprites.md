@@ -1,4 +1,4 @@
-The `gameplay::SpriteBatch` class is used to draw 2D sprites for both 2D and 3D games.
+The `gplay::SpriteBatch` class is used to draw 2D sprites for both 2D and 3D games.
 
 ## Drawing Sprites
 
@@ -47,4 +47,4 @@ spriteBatch->getStateBlock()->setDepthTest(true);
 
 ## Example
 
-- [samples/browser/src/SpriteBatchSample.cpp](https://github.com/gameplay3d/GamePlay/blob/master/samples/browser/src/SpriteBatchSample.cpp)
+- [samples/browser/src/SpriteBatchSample.cpp](https://github.com/fredakilla/GPlayEngine/blob/master/samples/browser/src/SpriteBatchSample.cpp)
