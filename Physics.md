@@ -1,8 +1,8 @@
-The gameplay framework supports 3-D physics using the game service/controller `gameplay::PhysicsController`. The `gameplay::PhysicsController` class maintains a physics world that has gravity, and will simulate the objects you add to it.
+The gplay framework supports 3-D physics using the game service/controller `gplay::PhysicsController`. The `gplay::PhysicsController` class maintains a physics world that has gravity, and will simulate the objects you add to it.
 
-The gameplay physics system supports 3-D rigid body dynamics, including collision shapes, constraints, and a physics character class. 
-To simulate objects within the physics world, you need to create a `gameplay::PhysicsCollisionObject` object representing the geometry, or `gameplay::Model`. 
-By attaching a collision object to a `gameplay::Node`, the rigid body will be added to the physics world and the simulation will automatically update the node's transformation.
+The gplay physics system supports 3-D rigid body dynamics, including collision shapes, constraints, and a physics character class. 
+To simulate objects within the physics world, you need to create a `gplay::PhysicsCollisionObject` object representing the geometry, or `gplay::Model`. 
+By attaching a collision object to a `gplay::Node`, the rigid body will be added to the physics world and the simulation will automatically update the node's transformation.
 
 
 ## PhysicsCollisionObject
@@ -23,7 +23,7 @@ A rigid body is an idealized, infinitely hard, non-deformable solid object. Rigi
 
 A PhysicsRigidBody can be set to be a kinematic rigid body. A kinematic rigid body is an object that is not simulated by the physics system, and instead has its transform driven manually.
 
-A note regarding the **mass** of a rigid body: In GamePlay, a mass value of zero causes the object to be immovable. This value is reserved by the underlying physics engine for making objects static, (albeit admittedly counter-intuitive).
+A note regarding the **mass** of a rigid body: In gplay, a mass value of zero causes the object to be immovable. This value is reserved by the underlying physics engine for making objects static, (albeit admittedly counter-intuitive).
 
 ### Create a PhysicsRigidBody
 
@@ -208,8 +208,8 @@ collisionObject <string>
 
 ## Creating a PhysicsContraint
 
-The gameplay framework supports various types of constraints between two rigid bodies (or one rigid body and the physics world), including hinge, fixed, generic (six-degree-of-freedom), socket, and spring. 
-Constraints can be created programmatically using one of the create functions on `gameplay::PhysicsController`, or they can be specified within the physics section of the .scene file. 
+The gplay framework supports various types of constraints between two rigid bodies (or one rigid body and the physics world), including hinge, fixed, generic (six-degree-of-freedom), socket, and spring. 
+Constraints can be created programmatically using one of the create functions on `gplay::PhysicsController`, or they can be specified within the physics section of the .scene file. 
 For example, to create a hinge constraint from within a .scene file between the rigid body attached to the node with id door and the physics world:
 
 **game.scene:**
@@ -295,15 +295,15 @@ constraint <string>
 
 ## Handling collisions
 
-The gameplay framework allows you to register to be notified whenever a collision occurs between two rigid bodies (and also when two rigid bodies stop colliding). 
-In order to do this, you must define a class that derives from `gameplay::PhysicsRigidBody::Listener` and implements the function `collisionEvent()`. 
+The gplay framework allows you to register to be notified whenever a collision occurs between two rigid bodies (and also when two rigid bodies stop colliding). 
+In order to do this, you must define a class that derives from `gplay::PhysicsRigidBody::Listener` and implements the function `collisionEvent()`. 
 Then, you must add an instance of the class as a listener on a given rigid body using the `PhysicsRigidBody::addCollisionListener` function. 
 For example, to print all information for all collisions with the door and for collisions between the character and the wall:
 
 **MyGame.h**
 
 ```c++
-class MyGame: public gameplay::PhysicsRigidBody::Listener
+class MyGame: public gplay::PhysicsRigidBody::Listener
 {
 public:
     /// ...
@@ -343,9 +343,9 @@ void MyGame::collisionEvent(PhysicsRigidBody::Listener::EventType type,
 
 The PhysicsVehicle and PhysicsVehicleWheel classes give you access to vehicle physics for racing games. 
 You designate a VEHICLE type collision object for the node in your scene representing the vehicle body or chassis, and VEHICLE_WHEEL for the nodes representing the wheels. 
-When gameplay loads the scene, it attempts to automatically bind the wheels to the associated vehicle chassis. 
+When gplay loads the scene, it attempts to automatically bind the wheels to the associated vehicle chassis. 
 In the hierarchy of your scene be sure to locate the wheel nodes and the vehicle chassis under a common group node. 
-This is how gameplay determines which vehicle body the wheels belong to – by searching for a common ancestor in the hierarchy. 
+This is how gplay determines which vehicle body the wheels belong to – by searching for a common ancestor in the hierarchy. 
 The nodes do not need to be direct descendents of the group node; they just need to appear somewhere below it in the hierarchy. 
 The presence of other mesh nodes under the common node has no effect. All that matters is that the node of collision type VEHICLE shares a common ancestor with the nodes of collision type VEHICLE_WHEEL (details below):
 
@@ -504,13 +504,13 @@ brakingForce   = <float>    // braking force at full braking
 drivingForce   = <float>    // driving force at full throttle
 ```
 
-This is an over-simplification of vehicle handling, and therefore gameplay provides further refinement as follows.
+This is an over-simplification of vehicle handling, and therefore gplay provides further refinement as follows.
 
 ### Steering Reduction at High Speed
 
 Turning the steering wheel of a real car by 1 degree has a much different effect at 100 km/h than it does at 10 km/h. (Please do not attempt this). 
 In a real vehicle, the "feel" of a steering wheel tends to stiffen as speed increases. In a racing game, we can approximate this effect by reducing the amount of authority at higher speeds. 
-gameplay provides the following properties to control this effect:
+gplay provides the following properties to control this effect:
 
 ```
 // Steering gain reduction with speed (optional)
@@ -522,7 +522,7 @@ The gain at zero speed is always 1. The properties steerdownSpeed and steerdownG
 
 ### Brake Reduction at High Speed
 
-Due to imperfections in the simulated physics, full braking at high speeds can cause unexpected behavior. gameplay provides the following properties to reduce braking above a certain threshold speed:
+Due to imperfections in the simulated physics, full braking at high speeds can cause unexpected behavior. gplay provides the following properties to reduce braking above a certain threshold speed:
 
 ```
 // Brake force reduction at high speeds (optional)
@@ -535,7 +535,7 @@ Above that speed, braking fades and reaches zero at the speed specified by brake
 
 ### Vehicle Acceleration, All-out Speed, and Aerodynamic Downforce
 
-Driving force is currently simplified down to a single value that lumps together the engine and drivetrain. In the absence of a proper gearbox simulation gameplay provides the following properties for affecting all-out speed and bottom-end acceleration:
+Driving force is currently simplified down to a single value that lumps together the engine and drivetrain. In the absence of a proper gearbox simulation gplay provides the following properties for affecting all-out speed and bottom-end acceleration:
 
 ```
 // Driving force reduction at high speeds (optional)
@@ -551,7 +551,7 @@ The first 2 properties allow you to reduce driving force at high speeds which li
 
 The last 2 properties allow you to increase acceleration at low speeds. boostGain specifies the gain at zero speed, so a value greater than 1 will increase vehicle acceleration from a standing start. This supplemental gain then fades to 1 at the speed specified by boostSpeed. A boostGain of 1 effectively disables this feature.
 
-Racing cars typically make use of airfoils to produce a downward force at high speeds. This improves handling and performance. gameplay provides the following property to simulate this effect:
+Racing cars typically make use of airfoils to produce a downward force at high speeds. This improves handling and performance. gplay provides the following property to simulate this effect:
 
 ```
 // Aerodynamic downforce effect (optional)
@@ -585,7 +585,7 @@ collisionObject <wheelID>
 }
 ```
 
-gameplay automatically determines a default location on the chassis for the strut connection point based on the position of the wheel nodes relative to the car body. The strutConnectionOffset property allows you to specify an offset from the default. This is useful, for example, if the origin of the car body is not located at the center of the mesh:
+gplay automatically determines a default location on the chassis for the strut connection point based on the position of the wheel nodes relative to the car body. The strutConnectionOffset property allows you to specify an offset from the default. This is useful, for example, if the origin of the car body is not located at the center of the mesh:
 
 ```
 strutConnectionOffset = 0.0, 0.0, 1.4
