@@ -1,11 +1,10 @@
 ## Install Linux (64-bit)
-- Ubuntu 16.04
-- Other distributions have been known to be working.
+- Tested on Ubuntu 16, Linux Mint 19.
+- Other distributions should works too.
 
 ## Install Linux dependencies
-
 ```
-sudo apt-get install build-essential gcc cmake libglu1-mesa-dev
+sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libsndio-dev libpulse-dev
 ```
 
 ## First step  : Building third-party libraries
