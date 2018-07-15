@@ -28,7 +28,15 @@ emcmake cmake ..
 make -j12 (X number should be 1.5x the number of cores you have)
 ```
 
-## Second step : Building GPlayEngine library and samples
+## Second step : Prepare game data for emscripten
+Game data need to be embedded in a file that will be preloaded into Emscripten’s virtual file system. Game data file is created at build time from content of "emdata" directory:
+
+- Before compiling, in the output/bin directory, create a new dir named "emdata"
+- Copy inside the GPlayEngine "res" directory
+- Remove default data directory and create a new one.
+- Copy inside only required assets your game need.
+
+## Final step : Building GPlayEngine library and samples
 Run the following from the top-level directory of your GPlayEngine repository:
 ```
 mkdir BUILD
