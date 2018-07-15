@@ -7,6 +7,14 @@
 sudo apt-get install build-essential gcc cmake libglu1-mesa-dev libsndio-dev libpulse-dev
 ```
 
+## Install submodules dependencies
+Some thirdparty libraries are registered as submodules, you need to install them before compiling.
+```
+cd GPlayEngine
+git submodule init
+git submodule update
+```
+
 ## First step  : Building third-party libraries
 Third-party libraries are built independently of GPlayEngine and must be builded before anything.
 This step is also necessary to prepare output directories.
