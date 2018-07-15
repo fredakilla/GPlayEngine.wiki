@@ -1,7 +1,7 @@
 ## Install Emscripten
-todo
+See: https://kripken.github.io/emscripten-site/docs/getting_started/downloads.html
 
-# Set emscripten build environment
+## Set emscripten build environment
 Open a terminal:
 ```
 cd EMSCRIPTEN_INSTALL_DIR (your emscripten root directory)
