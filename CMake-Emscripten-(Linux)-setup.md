@@ -29,7 +29,7 @@ make -j12 (X number should be 1.5x the number of cores you have)
 ```
 
 ## Second step : Prepare game data for emscripten
-Game data need to be embedded in a file that will be preloaded into Emscripten’s virtual file system. Game data file is created at build time from content of "emdata" directory:
+Game data need to be embedded in a file that will be preloaded into Emscripten’s virtual file system. Game data file is created at build time from content of "emdata" directory: (or adjust path in CMakeList.txt)
 
 - Before compiling, in the output/bin directory, create a new dir named "emdata"
 - Copy inside the GPlayEngine "res" directory
